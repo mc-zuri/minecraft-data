@@ -983,7 +983,7 @@
                             [
                               {
                                 "name": "inventory_id",
-                                "type": "varint"
+                                "type": "zigzag32"
                               }
                             ]
                           ],
