@@ -1257,7 +1257,7 @@
                         },
                         {
                           "name": "network_id",
-                          "type": "zigzag32"
+                          "type": "varint"
                         }
                       ]
                     ],
@@ -1302,7 +1302,7 @@
                         },
                         {
                           "name": "network_id",
-                          "type": "zigzag32"
+                          "type": "varint"
                         }
                       ]
                     ],
@@ -1347,7 +1347,7 @@
                         },
                         {
                           "name": "network_id",
-                          "type": "zigzag32"
+                          "type": "varint"
                         }
                       ]
                     ],
@@ -1406,7 +1406,7 @@
                         },
                         {
                           "name": "network_id",
-                          "type": "zigzag32"
+                          "type": "varint"
                         }
                       ]
                     ],
@@ -1465,7 +1465,7 @@
                         },
                         {
                           "name": "network_id",
-                          "type": "zigzag32"
+                          "type": "varint"
                         }
                       ]
                     ],
@@ -1516,7 +1516,7 @@
                         },
                         {
                           "name": "network_id",
-                          "type": "zigzag32"
+                          "type": "varint"
                         }
                       ]
                     ]
