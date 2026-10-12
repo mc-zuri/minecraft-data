@@ -1541,7 +1541,7 @@
         },
         {
           "name": "data",
-          "type": "string"
+          "type": "ByteArray"
         }
       ]
     ],
@@ -1604,7 +1604,7 @@
         },
         {
           "name": "premium",
-          "type": "string"
+          "type": "bool"
         },
         {
           "name": "persona",
