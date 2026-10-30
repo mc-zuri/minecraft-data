@@ -1090,7 +1090,7 @@ ItemStackRequestInstanceDescriptor:
       if item_tag:
          tag: string
       default: void
-   count: li16
+   count: lu16
    block_runtime_id: varint
    # A shield's data ends with its blocking tick, as ItemLegacy's does for the ShieldItemID.
    extra: name ?
