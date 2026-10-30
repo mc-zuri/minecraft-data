@@ -64,6 +64,14 @@
         "description": "Whether the item is component-based, as the item registry the server sends has it (Bedrock edition)",
         "type": "boolean"
       },
+      "tags": {
+        "description": "The item's tags, each named as a recipe's tag ingredient names it, namespace included (Bedrock edition: minecraft:planks)",
+        "type": "array",
+        "uniqueItems": true,
+        "items": {
+          "type": "string"
+        }
+      },
       "nbt": {
         "description": "Default NBT data associated with this item (Bedrock edition)",
         "type": "object"

@@ -1209,6 +1209,10 @@
     "displayName": "Pale Oak Wood",
     "blockStateId": 8534,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:logs_that_burn"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -1223,6 +1227,10 @@
     "displayName": "Stripped Pale Oak Wood",
     "blockStateId": 3607,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:logs_that_burn"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -1304,6 +1312,9 @@
     "displayName": "Pale Oak Slab",
     "blockStateId": 6380,
     "componentBased": false,
+    "tags": [
+      "minecraft:wooden_slabs"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -1332,6 +1343,9 @@
     "displayName": "Pale Oak Planks",
     "blockStateId": 5269,
     "componentBased": false,
+    "tags": [
+      "minecraft:planks"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -1346,6 +1360,10 @@
     "displayName": "Pale Oak Log",
     "blockStateId": 11623,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:logs_that_burn"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -1360,6 +1378,10 @@
     "displayName": "Stripped Pale Oak Log",
     "blockStateId": 6374,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:logs_that_burn"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -1373,6 +1395,10 @@
     "name": "pale_oak_hanging_sign",
     "displayName": "Pale Oak Hanging Sign",
     "componentBased": false,
+    "tags": [
+      "minecraft:hanging_sign",
+      "minecraft:sign"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -1414,6 +1440,9 @@
     "name": "pale_oak_door",
     "displayName": "Pale Oak Door",
     "componentBased": false,
+    "tags": [
+      "minecraft:door"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -1997,6 +2026,9 @@
     "displayName": "Red Sand",
     "blockStateId": 2733,
     "componentBased": false,
+    "tags": [
+      "minecraft:sand"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -3041,6 +3073,9 @@
     "displayName": "Chiseled Stone Bricks",
     "blockStateId": 348,
     "componentBased": false,
+    "tags": [
+      "minecraft:stone_bricks"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -3055,6 +3090,9 @@
     "displayName": "Cracked Stone Bricks",
     "blockStateId": 5086,
     "componentBased": false,
+    "tags": [
+      "minecraft:stone_bricks"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -3069,6 +3107,9 @@
     "displayName": "Mossy Stone Bricks",
     "blockStateId": 5309,
     "componentBased": false,
+    "tags": [
+      "minecraft:stone_bricks"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -3685,6 +3726,10 @@
     "displayName": "Stripped Dark Oak Wood",
     "blockStateId": 7949,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:logs_that_burn"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -3699,6 +3744,10 @@
     "displayName": "Stripped Acacia Wood",
     "blockStateId": 1350,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:logs_that_burn"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -3713,6 +3762,10 @@
     "displayName": "Stripped Jungle Wood",
     "blockStateId": 1760,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:logs_that_burn"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -3727,6 +3780,10 @@
     "displayName": "Stripped Birch Wood",
     "blockStateId": 6735,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:logs_that_burn"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -3741,6 +3798,10 @@
     "displayName": "Stripped Spruce Wood",
     "blockStateId": 2705,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:logs_that_burn"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -3755,6 +3816,10 @@
     "displayName": "Stripped Oak Wood",
     "blockStateId": 7511,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:logs_that_burn"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -3769,6 +3834,10 @@
     "displayName": "Dark Oak Wood",
     "blockStateId": 10,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:logs_that_burn"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -3783,6 +3852,10 @@
     "displayName": "Acacia Wood",
     "blockStateId": 12785,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:logs_that_burn"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -3797,6 +3870,10 @@
     "displayName": "Jungle Wood",
     "blockStateId": 2746,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:logs_that_burn"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -3811,6 +3888,10 @@
     "displayName": "Birch Wood",
     "blockStateId": 2730,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:logs_that_burn"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -3825,6 +3906,10 @@
     "displayName": "Spruce Wood",
     "blockStateId": 14437,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:logs_that_burn"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -3904,6 +3989,9 @@
     "displayName": "Dark Oak Slab",
     "blockStateId": 1882,
     "componentBased": false,
+    "tags": [
+      "minecraft:wooden_slabs"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -3918,6 +4006,9 @@
     "displayName": "Acacia Slab",
     "blockStateId": 14417,
     "componentBased": false,
+    "tags": [
+      "minecraft:wooden_slabs"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -3932,6 +4023,9 @@
     "displayName": "Jungle Slab",
     "blockStateId": 5899,
     "componentBased": false,
+    "tags": [
+      "minecraft:wooden_slabs"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -3946,6 +4040,9 @@
     "displayName": "Birch Slab",
     "blockStateId": 5807,
     "componentBased": false,
+    "tags": [
+      "minecraft:wooden_slabs"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -3960,6 +4057,9 @@
     "displayName": "Spruce Slab",
     "blockStateId": 13082,
     "componentBased": false,
+    "tags": [
+      "minecraft:wooden_slabs"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -4141,6 +4241,9 @@
     "name": "waxed_oxidized_copper_door",
     "displayName": "Waxed Oxidized Copper Door",
     "componentBased": false,
+    "tags": [
+      "minecraft:door"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -4154,6 +4257,9 @@
     "name": "waxed_weathered_copper_door",
     "displayName": "Waxed Weathered Copper Door",
     "componentBased": false,
+    "tags": [
+      "minecraft:door"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -4167,6 +4273,9 @@
     "name": "waxed_exposed_copper_door",
     "displayName": "Waxed Exposed Copper Door",
     "componentBased": false,
+    "tags": [
+      "minecraft:door"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -4180,6 +4289,9 @@
     "name": "waxed_copper_door",
     "displayName": "Waxed Copper Door",
     "componentBased": false,
+    "tags": [
+      "minecraft:door"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -4193,6 +4305,9 @@
     "name": "oxidized_copper_door",
     "displayName": "Oxidized Copper Door",
     "componentBased": false,
+    "tags": [
+      "minecraft:door"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -4206,6 +4321,9 @@
     "name": "weathered_copper_door",
     "displayName": "Weathered Copper Door",
     "componentBased": false,
+    "tags": [
+      "minecraft:door"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -4219,6 +4337,9 @@
     "name": "exposed_copper_door",
     "displayName": "Exposed Copper Door",
     "componentBased": false,
+    "tags": [
+      "minecraft:door"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -4232,6 +4353,9 @@
     "name": "copper_door",
     "displayName": "Copper Door",
     "componentBased": false,
+    "tags": [
+      "minecraft:door"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -4803,6 +4927,9 @@
     "displayName": "Dark Oak Planks",
     "blockStateId": 5024,
     "componentBased": false,
+    "tags": [
+      "minecraft:planks"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -4817,6 +4944,9 @@
     "displayName": "Acacia Planks",
     "blockStateId": 6634,
     "componentBased": false,
+    "tags": [
+      "minecraft:planks"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -4831,6 +4961,9 @@
     "displayName": "Jungle Planks",
     "blockStateId": 12491,
     "componentBased": false,
+    "tags": [
+      "minecraft:planks"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -4845,6 +4978,9 @@
     "displayName": "Birch Planks",
     "blockStateId": 8652,
     "componentBased": false,
+    "tags": [
+      "minecraft:planks"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -4859,6 +4995,9 @@
     "displayName": "Spruce Planks",
     "blockStateId": 14782,
     "componentBased": false,
+    "tags": [
+      "minecraft:planks"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -6537,6 +6676,9 @@
     "displayName": "Black Carpet",
     "blockStateId": 11622,
     "componentBased": false,
+    "tags": [
+      "minecraft:vibration_damper"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -6551,6 +6693,9 @@
     "displayName": "Red Carpet",
     "blockStateId": 14239,
     "componentBased": false,
+    "tags": [
+      "minecraft:vibration_damper"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -6565,6 +6710,9 @@
     "displayName": "Green Carpet",
     "blockStateId": 5311,
     "componentBased": false,
+    "tags": [
+      "minecraft:vibration_damper"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -6579,6 +6727,9 @@
     "displayName": "Brown Carpet",
     "blockStateId": 3235,
     "componentBased": false,
+    "tags": [
+      "minecraft:vibration_damper"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -6593,6 +6744,9 @@
     "displayName": "Blue Carpet",
     "blockStateId": 1045,
     "componentBased": false,
+    "tags": [
+      "minecraft:vibration_damper"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -6607,6 +6761,9 @@
     "displayName": "Purple Carpet",
     "blockStateId": 14643,
     "componentBased": false,
+    "tags": [
+      "minecraft:vibration_damper"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -6621,6 +6778,9 @@
     "displayName": "Cyan Carpet",
     "blockStateId": 5136,
     "componentBased": false,
+    "tags": [
+      "minecraft:vibration_damper"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -6635,6 +6795,9 @@
     "displayName": "Light Gray Carpet",
     "blockStateId": 15777,
     "componentBased": false,
+    "tags": [
+      "minecraft:vibration_damper"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -6649,6 +6812,9 @@
     "displayName": "Gray Carpet",
     "blockStateId": 1273,
     "componentBased": false,
+    "tags": [
+      "minecraft:vibration_damper"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -6663,6 +6829,9 @@
     "displayName": "Pink Carpet",
     "blockStateId": 14586,
     "componentBased": false,
+    "tags": [
+      "minecraft:vibration_damper"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -6677,6 +6846,9 @@
     "displayName": "Lime Carpet",
     "blockStateId": 12590,
     "componentBased": false,
+    "tags": [
+      "minecraft:vibration_damper"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -6691,6 +6863,9 @@
     "displayName": "Yellow Carpet",
     "blockStateId": 11025,
     "componentBased": false,
+    "tags": [
+      "minecraft:vibration_damper"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -6705,6 +6880,9 @@
     "displayName": "Light Blue Carpet",
     "blockStateId": 7514,
     "componentBased": false,
+    "tags": [
+      "minecraft:vibration_damper"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -6719,6 +6897,9 @@
     "displayName": "Magenta Carpet",
     "blockStateId": 1313,
     "componentBased": false,
+    "tags": [
+      "minecraft:vibration_damper"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -6733,6 +6914,9 @@
     "displayName": "Orange Carpet",
     "blockStateId": 13152,
     "componentBased": false,
+    "tags": [
+      "minecraft:vibration_damper"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -7082,6 +7266,10 @@
     "displayName": "Dark Oak Log",
     "blockStateId": 3990,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:logs_that_burn"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -7096,6 +7284,10 @@
     "displayName": "Jungle Log",
     "blockStateId": 1260,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:logs_that_burn"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -7110,6 +7302,10 @@
     "displayName": "Birch Log",
     "blockStateId": 2536,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:logs_that_burn"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -7124,6 +7320,10 @@
     "displayName": "Spruce Log",
     "blockStateId": 6315,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:logs_that_burn"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -7165,6 +7365,10 @@
     "displayName": "Pink Wool",
     "blockStateId": 5369,
     "componentBased": false,
+    "tags": [
+      "minecraft:vibration_damper",
+      "minecraft:wool"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -7179,6 +7383,10 @@
     "displayName": "Magenta Wool",
     "blockStateId": 3424,
     "componentBased": false,
+    "tags": [
+      "minecraft:vibration_damper",
+      "minecraft:wool"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -7193,6 +7401,10 @@
     "displayName": "Purple Wool",
     "blockStateId": 15778,
     "componentBased": false,
+    "tags": [
+      "minecraft:vibration_damper",
+      "minecraft:wool"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -7207,6 +7419,10 @@
     "displayName": "Blue Wool",
     "blockStateId": 8857,
     "componentBased": false,
+    "tags": [
+      "minecraft:vibration_damper",
+      "minecraft:wool"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -7221,6 +7437,10 @@
     "displayName": "Light Blue Wool",
     "blockStateId": 13239,
     "componentBased": false,
+    "tags": [
+      "minecraft:vibration_damper",
+      "minecraft:wool"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -7235,6 +7455,10 @@
     "displayName": "Cyan Wool",
     "blockStateId": 8665,
     "componentBased": false,
+    "tags": [
+      "minecraft:vibration_damper",
+      "minecraft:wool"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -7249,6 +7473,10 @@
     "displayName": "Green Wool",
     "blockStateId": 5310,
     "componentBased": false,
+    "tags": [
+      "minecraft:vibration_damper",
+      "minecraft:wool"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -7263,6 +7491,10 @@
     "displayName": "Lime Wool",
     "blockStateId": 11576,
     "componentBased": false,
+    "tags": [
+      "minecraft:vibration_damper",
+      "minecraft:wool"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -7277,6 +7509,10 @@
     "displayName": "Yellow Wool",
     "blockStateId": 836,
     "componentBased": false,
+    "tags": [
+      "minecraft:vibration_damper",
+      "minecraft:wool"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -7291,6 +7527,10 @@
     "displayName": "Orange Wool",
     "blockStateId": 2708,
     "componentBased": false,
+    "tags": [
+      "minecraft:vibration_damper",
+      "minecraft:wool"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -7305,6 +7545,10 @@
     "displayName": "Red Wool",
     "blockStateId": 361,
     "componentBased": false,
+    "tags": [
+      "minecraft:vibration_damper",
+      "minecraft:wool"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -7319,6 +7563,10 @@
     "displayName": "Brown Wool",
     "blockStateId": 1330,
     "componentBased": false,
+    "tags": [
+      "minecraft:vibration_damper",
+      "minecraft:wool"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -7333,6 +7581,10 @@
     "displayName": "Black Wool",
     "blockStateId": 1791,
     "componentBased": false,
+    "tags": [
+      "minecraft:vibration_damper",
+      "minecraft:wool"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -7347,6 +7599,10 @@
     "displayName": "Gray Wool",
     "blockStateId": 1270,
     "componentBased": false,
+    "tags": [
+      "minecraft:vibration_damper",
+      "minecraft:wool"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -7361,6 +7617,10 @@
     "displayName": "Light Gray Wool",
     "blockStateId": 15017,
     "componentBased": false,
+    "tags": [
+      "minecraft:vibration_damper",
+      "minecraft:wool"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -7431,6 +7691,10 @@
     "displayName": "Cherry Wood",
     "blockStateId": 13316,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:logs_that_burn"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -7445,6 +7709,10 @@
     "displayName": "Stripped Cherry Wood",
     "blockStateId": 7985,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:logs_that_burn"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -7526,6 +7794,9 @@
     "displayName": "Cherry Slab",
     "blockStateId": 12038,
     "componentBased": false,
+    "tags": [
+      "minecraft:wooden_slabs"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -7554,6 +7825,9 @@
     "displayName": "Cherry Planks",
     "blockStateId": 14647,
     "componentBased": false,
+    "tags": [
+      "minecraft:planks"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -7568,6 +7842,10 @@
     "displayName": "Cherry Log",
     "blockStateId": 13882,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:logs_that_burn"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -7582,6 +7860,10 @@
     "displayName": "Stripped Cherry Log",
     "blockStateId": 6619,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:logs_that_burn"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -7595,6 +7877,10 @@
     "name": "cherry_hanging_sign",
     "displayName": "Cherry Hanging Sign",
     "componentBased": false,
+    "tags": [
+      "minecraft:hanging_sign",
+      "minecraft:sign"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -7636,6 +7922,9 @@
     "name": "cherry_door",
     "displayName": "Cherry Door",
     "componentBased": false,
+    "tags": [
+      "minecraft:door"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -7760,6 +8049,10 @@
     "name": "bamboo_hanging_sign",
     "displayName": "Bamboo Hanging Sign",
     "componentBased": false,
+    "tags": [
+      "minecraft:hanging_sign",
+      "minecraft:sign"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -7826,6 +8119,9 @@
     "name": "bamboo_door",
     "displayName": "Bamboo Door",
     "componentBased": false,
+    "tags": [
+      "minecraft:door"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -7882,6 +8178,9 @@
     "displayName": "Bamboo Slab",
     "blockStateId": 12379,
     "componentBased": false,
+    "tags": [
+      "minecraft:wooden_slabs"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -7924,6 +8223,9 @@
     "displayName": "Bamboo Planks",
     "blockStateId": 9714,
     "componentBased": false,
+    "tags": [
+      "minecraft:planks"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -7951,6 +8253,10 @@
     "name": "mangrove_hanging_sign",
     "displayName": "Mangrove Hanging Sign",
     "componentBased": false,
+    "tags": [
+      "minecraft:hanging_sign",
+      "minecraft:sign"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -7964,6 +8270,10 @@
     "name": "warped_hanging_sign",
     "displayName": "Warped Hanging Sign",
     "componentBased": false,
+    "tags": [
+      "minecraft:hanging_sign",
+      "minecraft:sign"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -7977,6 +8287,10 @@
     "name": "crimson_hanging_sign",
     "displayName": "Crimson Hanging Sign",
     "componentBased": false,
+    "tags": [
+      "minecraft:hanging_sign",
+      "minecraft:sign"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -7990,6 +8304,10 @@
     "name": "dark_oak_hanging_sign",
     "displayName": "Dark Oak Hanging Sign",
     "componentBased": false,
+    "tags": [
+      "minecraft:hanging_sign",
+      "minecraft:sign"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -8003,6 +8321,10 @@
     "name": "acacia_hanging_sign",
     "displayName": "Acacia Hanging Sign",
     "componentBased": false,
+    "tags": [
+      "minecraft:hanging_sign",
+      "minecraft:sign"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -8016,6 +8338,10 @@
     "name": "jungle_hanging_sign",
     "displayName": "Jungle Hanging Sign",
     "componentBased": false,
+    "tags": [
+      "minecraft:hanging_sign",
+      "minecraft:sign"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -8029,6 +8355,10 @@
     "name": "birch_hanging_sign",
     "displayName": "Birch Hanging Sign",
     "componentBased": false,
+    "tags": [
+      "minecraft:hanging_sign",
+      "minecraft:sign"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -8042,6 +8372,10 @@
     "name": "spruce_hanging_sign",
     "displayName": "Spruce Hanging Sign",
     "componentBased": false,
+    "tags": [
+      "minecraft:hanging_sign",
+      "minecraft:sign"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -8055,6 +8389,10 @@
     "name": "oak_hanging_sign",
     "displayName": "Oak Hanging Sign",
     "componentBased": false,
+    "tags": [
+      "minecraft:hanging_sign",
+      "minecraft:sign"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -8082,6 +8420,11 @@
     "displayName": "Stripped Mangrove Wood",
     "blockStateId": 6268,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:logs_that_burn",
+      "minecraft:mangrove_logs"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -8096,6 +8439,11 @@
     "displayName": "Mangrove Wood",
     "blockStateId": 6176,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:logs_that_burn",
+      "minecraft:mangrove_logs"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -8205,6 +8553,9 @@
     "displayName": "Mangrove Slab",
     "blockStateId": 3596,
     "componentBased": false,
+    "tags": [
+      "minecraft:wooden_slabs"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -8247,6 +8598,9 @@
     "displayName": "Mangrove Planks",
     "blockStateId": 3254,
     "componentBased": false,
+    "tags": [
+      "minecraft:planks"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -8261,6 +8615,11 @@
     "displayName": "Stripped Mangrove Log",
     "blockStateId": 15802,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:logs_that_burn",
+      "minecraft:mangrove_logs"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -8275,6 +8634,11 @@
     "displayName": "Mangrove Log",
     "blockStateId": 1765,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:logs_that_burn",
+      "minecraft:mangrove_logs"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -9608,6 +9972,10 @@
     "displayName": "Cobbled Deepslate",
     "blockStateId": 12521,
     "componentBased": false,
+    "tags": [
+      "minecraft:stone_crafting_materials",
+      "minecraft:stone_tool_materials"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -10659,6 +11027,10 @@
     "displayName": "Stripped Warped Hyphae",
     "blockStateId": 9666,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:warped_stems"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -10673,6 +11045,10 @@
     "displayName": "Stripped Crimson Hyphae",
     "blockStateId": 12348,
     "componentBased": false,
+    "tags": [
+      "minecraft:crimson_stems",
+      "minecraft:logs"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -10687,6 +11063,10 @@
     "displayName": "Crimson Hyphae",
     "blockStateId": 6426,
     "componentBased": false,
+    "tags": [
+      "minecraft:crimson_stems",
+      "minecraft:logs"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -10701,6 +11081,10 @@
     "displayName": "Warped Hyphae",
     "blockStateId": 11003,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:warped_stems"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -11047,6 +11431,10 @@
     "displayName": "Blackstone",
     "blockStateId": 14440,
     "componentBased": false,
+    "tags": [
+      "minecraft:stone_crafting_materials",
+      "minecraft:stone_tool_materials"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -11157,6 +11545,9 @@
     "displayName": "Warped Slab",
     "blockStateId": 12338,
     "componentBased": false,
+    "tags": [
+      "minecraft:wooden_slabs"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -11171,6 +11562,9 @@
     "displayName": "Crimson Slab",
     "blockStateId": 11001,
     "componentBased": false,
+    "tags": [
+      "minecraft:wooden_slabs"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -11431,6 +11825,9 @@
     "displayName": "Warped Planks",
     "blockStateId": 3228,
     "componentBased": false,
+    "tags": [
+      "minecraft:planks"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -11445,6 +11842,9 @@
     "displayName": "Crimson Planks",
     "blockStateId": 7948,
     "componentBased": false,
+    "tags": [
+      "minecraft:planks"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -11459,6 +11859,10 @@
     "displayName": "Stripped Warped Stem",
     "blockStateId": 14216,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:warped_stems"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -11473,6 +11877,10 @@
     "displayName": "Stripped Crimson Stem",
     "blockStateId": 12843,
     "componentBased": false,
+    "tags": [
+      "minecraft:crimson_stems",
+      "minecraft:logs"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -11527,6 +11935,9 @@
     "displayName": "Soul Soil",
     "blockStateId": 9893,
     "componentBased": false,
+    "tags": [
+      "minecraft:soul_fire_base_blocks"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -11667,6 +12078,10 @@
     "displayName": "Warped Stem",
     "blockStateId": 12340,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:warped_stems"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -11681,6 +12096,10 @@
     "displayName": "Crimson Stem",
     "blockStateId": 10995,
     "componentBased": false,
+    "tags": [
+      "minecraft:crimson_stems",
+      "minecraft:logs"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -11860,6 +12279,10 @@
     "displayName": "Oak Wood",
     "blockStateId": 7958,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:logs_that_burn"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -14521,6 +14944,10 @@
     "displayName": "Stripped Oak Log",
     "blockStateId": 14390,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:logs_that_burn"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -14535,6 +14962,10 @@
     "displayName": "Stripped Dark Oak Log",
     "blockStateId": 1254,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:logs_that_burn"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -14549,6 +14980,10 @@
     "displayName": "Stripped Acacia Log",
     "blockStateId": 10509,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:logs_that_burn"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -14563,6 +14998,10 @@
     "displayName": "Stripped Jungle Log",
     "blockStateId": 2472,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:logs_that_burn"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -14577,6 +15016,10 @@
     "displayName": "Stripped Birch Log",
     "blockStateId": 11155,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:logs_that_burn"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -14591,6 +15034,10 @@
     "displayName": "Stripped Spruce Log",
     "blockStateId": 12113,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:logs_that_burn"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -14689,6 +15136,10 @@
     "displayName": "Cobblestone",
     "blockStateId": 5089,
     "componentBased": false,
+    "tags": [
+      "minecraft:stone_crafting_materials",
+      "minecraft:stone_tool_materials"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -14703,6 +15154,9 @@
     "displayName": "Oak Planks",
     "blockStateId": 14389,
     "componentBased": false,
+    "tags": [
+      "minecraft:planks"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -14797,6 +15251,9 @@
     "displayName": "Sand",
     "blockStateId": 6235,
     "componentBased": false,
+    "tags": [
+      "minecraft:sand"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -14867,6 +15324,10 @@
     "displayName": "Oak Log",
     "blockStateId": 1366,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:logs_that_burn"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -15117,6 +15578,10 @@
     "displayName": "White Wool",
     "blockStateId": 8739,
     "componentBased": false,
+    "tags": [
+      "minecraft:vibration_damper",
+      "minecraft:wool"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -15846,6 +16311,9 @@
     "displayName": "Soul Sand",
     "blockStateId": 9894,
     "componentBased": false,
+    "tags": [
+      "minecraft:soul_fire_base_blocks"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -15981,6 +16449,9 @@
     "displayName": "Stone Bricks",
     "blockStateId": 6129,
     "componentBased": false,
+    "tags": [
+      "minecraft:stone_bricks"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -16807,6 +17278,9 @@
     "displayName": "Oak Slab",
     "blockStateId": 6372,
     "componentBased": false,
+    "tags": [
+      "minecraft:wooden_slabs"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -16863,6 +17337,10 @@
     "displayName": "Acacia Log",
     "blockStateId": 6467,
     "componentBased": false,
+    "tags": [
+      "minecraft:logs",
+      "minecraft:logs_that_burn"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -16975,6 +17453,9 @@
     "displayName": "White Carpet",
     "blockStateId": 13893,
     "componentBased": false,
+    "tags": [
+      "minecraft:vibration_damper"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -18134,6 +18615,10 @@
     ],
     "maxDurability": 190,
     "componentBased": true,
+    "tags": [
+      "minecraft:copper_tier",
+      "minecraft:is_spear"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -18617,6 +19102,11 @@
     ],
     "maxDurability": 1560,
     "componentBased": true,
+    "tags": [
+      "minecraft:diamond_tier",
+      "minecraft:is_spear",
+      "minecraft:transformable_items"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -19102,6 +19592,10 @@
     ],
     "maxDurability": 30,
     "componentBased": true,
+    "tags": [
+      "minecraft:golden_tier",
+      "minecraft:is_spear"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -19585,6 +20079,10 @@
     ],
     "maxDurability": 250,
     "componentBased": true,
+    "tags": [
+      "minecraft:iron_tier",
+      "minecraft:is_spear"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -20068,6 +20566,10 @@
     ],
     "maxDurability": 2030,
     "componentBased": true,
+    "tags": [
+      "minecraft:is_spear",
+      "minecraft:netherite_tier"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -20562,6 +21064,10 @@
     ],
     "maxDurability": 130,
     "componentBased": true,
+    "tags": [
+      "minecraft:is_spear",
+      "minecraft:stone_tier"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -21057,6 +21563,10 @@
     ],
     "maxDurability": 60,
     "componentBased": true,
+    "tags": [
+      "minecraft:is_spear",
+      "minecraft:wooden_tier"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -25530,6 +26040,9 @@
     "name": "apple",
     "displayName": "Apple",
     "componentBased": true,
+    "tags": [
+      "minecraft:is_food"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -25719,6 +26232,9 @@
     "name": "golden_apple",
     "displayName": "Golden Apple",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_food"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -25850,6 +26366,9 @@
     "name": "enchanted_golden_apple",
     "displayName": "Enchanted Golden Apple",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_food"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -26037,6 +26556,9 @@
     "name": "mushroom_stew",
     "displayName": "Mushroom Stew",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_food"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -26108,6 +26630,9 @@
     "name": "bread",
     "displayName": "Bread",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_food"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -26175,6 +26700,10 @@
     "name": "porkchop",
     "displayName": "Raw Porkchop",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_food",
+      "minecraft:is_meat"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -26242,6 +26771,11 @@
     "name": "cooked_porkchop",
     "displayName": "Cooked Porkchop",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_cooked",
+      "minecraft:is_food",
+      "minecraft:is_meat"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -26309,6 +26843,10 @@
     "name": "cod",
     "displayName": "Raw Cod",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_fish",
+      "minecraft:is_food"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -26380,6 +26918,10 @@
     "name": "salmon",
     "displayName": "Raw Salmon",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_fish",
+      "minecraft:is_food"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -26451,6 +26993,10 @@
     "name": "tropical_fish",
     "displayName": "Tropical Fish",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_fish",
+      "minecraft:is_food"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -26522,6 +27068,10 @@
     "name": "pufferfish",
     "displayName": "Pufferfish",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_fish",
+      "minecraft:is_food"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -26679,6 +27229,11 @@
     "name": "cooked_cod",
     "displayName": "Cooked Cod",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_cooked",
+      "minecraft:is_fish",
+      "minecraft:is_food"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -26750,6 +27305,11 @@
     "name": "cooked_salmon",
     "displayName": "Cooked Salmon",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_cooked",
+      "minecraft:is_fish",
+      "minecraft:is_food"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -26821,6 +27381,9 @@
     "name": "dried_kelp",
     "displayName": "Dried Kelp",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_food"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -26888,6 +27451,9 @@
     "name": "cookie",
     "displayName": "Cookie",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_food"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -26955,6 +27521,9 @@
     "name": "melon_slice",
     "displayName": "Melon Slice",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_food"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -27022,6 +27591,10 @@
     "name": "beef",
     "displayName": "Raw Beef",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_food",
+      "minecraft:is_meat"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -27089,6 +27662,11 @@
     "name": "cooked_beef",
     "displayName": "Steak",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_cooked",
+      "minecraft:is_food",
+      "minecraft:is_meat"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -27156,6 +27734,10 @@
     "name": "chicken",
     "displayName": "Raw Chicken",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_food",
+      "minecraft:is_meat"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -27257,6 +27839,11 @@
     "name": "cooked_chicken",
     "displayName": "Cooked Chicken",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_cooked",
+      "minecraft:is_food",
+      "minecraft:is_meat"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -27324,6 +27911,10 @@
     "name": "rotten_flesh",
     "displayName": "Rotten Flesh",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_food",
+      "minecraft:is_meat"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -27425,6 +28016,9 @@
     "name": "spider_eye",
     "displayName": "Spider Eye",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_food"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -27526,6 +28120,9 @@
     "name": "carrot",
     "displayName": "Carrot",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_food"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -27619,6 +28216,9 @@
     "name": "potato",
     "displayName": "Potato",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_food"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -27712,6 +28312,9 @@
     "name": "baked_potato",
     "displayName": "Baked Potato",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_food"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -27779,6 +28382,9 @@
     "name": "poisonous_potato",
     "displayName": "Poisonous Potato",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_food"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -27880,6 +28486,9 @@
     "name": "golden_carrot",
     "displayName": "Golden Carrot",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_food"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -27947,6 +28556,9 @@
     "name": "pumpkin_pie",
     "displayName": "Pumpkin Pie",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_food"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -28014,6 +28626,9 @@
     "name": "beetroot",
     "displayName": "Beetroot",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_food"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -28081,6 +28696,9 @@
     "name": "beetroot_soup",
     "displayName": "Beetroot Soup",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_food"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -28152,6 +28770,9 @@
     "name": "sweet_berries",
     "displayName": "Sweet Berries",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_food"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -28254,6 +28875,10 @@
     "name": "rabbit",
     "displayName": "Raw Rabbit",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_food",
+      "minecraft:is_meat"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -28321,6 +28946,11 @@
     "name": "cooked_rabbit",
     "displayName": "Cooked Rabbit",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_cooked",
+      "minecraft:is_food",
+      "minecraft:is_meat"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -28388,6 +29018,11 @@
     "name": "rabbit_stew",
     "displayName": "Rabbit Stew",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_cooked",
+      "minecraft:is_food",
+      "minecraft:is_meat"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -28781,6 +29416,12 @@
     ],
     "maxDurability": 250,
     "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:iron_tier",
+      "minecraft:is_shovel",
+      "minecraft:is_tool"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -28801,6 +29442,12 @@
     ],
     "maxDurability": 250,
     "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:iron_tier",
+      "minecraft:is_pickaxe",
+      "minecraft:is_tool"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -28821,6 +29468,12 @@
     ],
     "maxDurability": 250,
     "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:iron_tier",
+      "minecraft:is_axe",
+      "minecraft:is_tool"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -28868,6 +29521,9 @@
     "name": "arrow",
     "stackSize": 64,
     "componentBased": true,
+    "tags": [
+      "minecraft:arrow"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -28881,6 +29537,9 @@
     "name": "coal",
     "displayName": "Coal",
     "componentBased": true,
+    "tags": [
+      "minecraft:coals"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -28894,6 +29553,9 @@
     "name": "charcoal",
     "displayName": "Charcoal",
     "componentBased": true,
+    "tags": [
+      "minecraft:coals"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -28907,6 +29569,9 @@
     "name": "diamond",
     "displayName": "Diamond",
     "componentBased": false,
+    "tags": [
+      "minecraft:trim_materials"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -28920,6 +29585,9 @@
     "name": "iron_ingot",
     "displayName": "Iron Ingot",
     "componentBased": false,
+    "tags": [
+      "minecraft:trim_materials"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -28933,6 +29601,9 @@
     "name": "gold_ingot",
     "displayName": "Gold Ingot",
     "componentBased": false,
+    "tags": [
+      "minecraft:trim_materials"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -28953,6 +29624,11 @@
     ],
     "maxDurability": 250,
     "componentBased": false,
+    "tags": [
+      "minecraft:iron_tier",
+      "minecraft:is_sword",
+      "minecraft:is_tool"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -28984,6 +29660,11 @@
     ],
     "maxDurability": 59,
     "componentBased": false,
+    "tags": [
+      "minecraft:is_sword",
+      "minecraft:is_tool",
+      "minecraft:wooden_tier"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29015,6 +29696,12 @@
     ],
     "maxDurability": 59,
     "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:is_shovel",
+      "minecraft:is_tool",
+      "minecraft:wooden_tier"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29046,6 +29733,12 @@
     ],
     "maxDurability": 59,
     "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:is_pickaxe",
+      "minecraft:is_tool",
+      "minecraft:wooden_tier"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29077,6 +29770,12 @@
     ],
     "maxDurability": 59,
     "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:is_axe",
+      "minecraft:is_tool",
+      "minecraft:wooden_tier"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29097,6 +29796,11 @@
     ],
     "maxDurability": 131,
     "componentBased": false,
+    "tags": [
+      "minecraft:is_sword",
+      "minecraft:is_tool",
+      "minecraft:stone_tier"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29117,6 +29821,12 @@
     ],
     "maxDurability": 131,
     "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:is_shovel",
+      "minecraft:is_tool",
+      "minecraft:stone_tier"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29137,6 +29847,12 @@
     ],
     "maxDurability": 131,
     "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:is_pickaxe",
+      "minecraft:is_tool",
+      "minecraft:stone_tier"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29157,6 +29873,12 @@
     ],
     "maxDurability": 131,
     "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:is_axe",
+      "minecraft:is_tool",
+      "minecraft:stone_tier"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29177,6 +29899,12 @@
     ],
     "maxDurability": 1561,
     "componentBased": false,
+    "tags": [
+      "minecraft:diamond_tier",
+      "minecraft:is_sword",
+      "minecraft:is_tool",
+      "minecraft:transformable_items"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29197,6 +29925,13 @@
     ],
     "maxDurability": 1561,
     "componentBased": false,
+    "tags": [
+      "minecraft:diamond_tier",
+      "minecraft:digger",
+      "minecraft:is_shovel",
+      "minecraft:is_tool",
+      "minecraft:transformable_items"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29217,6 +29952,13 @@
     ],
     "maxDurability": 1561,
     "componentBased": false,
+    "tags": [
+      "minecraft:diamond_tier",
+      "minecraft:digger",
+      "minecraft:is_pickaxe",
+      "minecraft:is_tool",
+      "minecraft:transformable_items"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29237,6 +29979,13 @@
     ],
     "maxDurability": 1561,
     "componentBased": false,
+    "tags": [
+      "minecraft:diamond_tier",
+      "minecraft:digger",
+      "minecraft:is_axe",
+      "minecraft:is_tool",
+      "minecraft:transformable_items"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29257,6 +30006,11 @@
     ],
     "maxDurability": 500,
     "componentBased": false,
+    "tags": [
+      "minecraft:diamond_tier",
+      "minecraft:is_sword",
+      "minecraft:is_tool"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29303,6 +30057,11 @@
     ],
     "maxDurability": 32,
     "componentBased": false,
+    "tags": [
+      "minecraft:golden_tier",
+      "minecraft:is_sword",
+      "minecraft:is_tool"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29323,6 +30082,12 @@
     ],
     "maxDurability": 32,
     "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:golden_tier",
+      "minecraft:is_shovel",
+      "minecraft:is_tool"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29343,6 +30108,12 @@
     ],
     "maxDurability": 32,
     "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:golden_tier",
+      "minecraft:is_pickaxe",
+      "minecraft:is_tool"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29363,6 +30134,12 @@
     ],
     "maxDurability": 32,
     "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:golden_tier",
+      "minecraft:is_axe",
+      "minecraft:is_tool"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29433,6 +30210,12 @@
     ],
     "maxDurability": 59,
     "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:is_hoe",
+      "minecraft:is_tool",
+      "minecraft:wooden_tier"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29453,6 +30236,12 @@
     ],
     "maxDurability": 131,
     "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:is_hoe",
+      "minecraft:is_tool",
+      "minecraft:stone_tier"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29473,6 +30262,12 @@
     ],
     "maxDurability": 250,
     "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:iron_tier",
+      "minecraft:is_hoe",
+      "minecraft:is_tool"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29493,6 +30288,13 @@
     ],
     "maxDurability": 1561,
     "componentBased": false,
+    "tags": [
+      "minecraft:diamond_tier",
+      "minecraft:digger",
+      "minecraft:is_hoe",
+      "minecraft:is_tool",
+      "minecraft:transformable_items"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29513,6 +30315,12 @@
     ],
     "maxDurability": 32,
     "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:golden_tier",
+      "minecraft:is_hoe",
+      "minecraft:is_tool"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29546,6 +30354,11 @@
     ],
     "maxDurability": 55,
     "componentBased": false,
+    "tags": [
+      "minecraft:is_armor",
+      "minecraft:leather_tier",
+      "minecraft:trimmable_armors"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29566,6 +30379,11 @@
     ],
     "maxDurability": 80,
     "componentBased": false,
+    "tags": [
+      "minecraft:is_armor",
+      "minecraft:leather_tier",
+      "minecraft:trimmable_armors"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29586,6 +30404,11 @@
     ],
     "maxDurability": 75,
     "componentBased": false,
+    "tags": [
+      "minecraft:is_armor",
+      "minecraft:leather_tier",
+      "minecraft:trimmable_armors"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29606,6 +30429,11 @@
     ],
     "maxDurability": 65,
     "componentBased": false,
+    "tags": [
+      "minecraft:is_armor",
+      "minecraft:leather_tier",
+      "minecraft:trimmable_armors"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29626,6 +30454,11 @@
     ],
     "maxDurability": 165,
     "componentBased": false,
+    "tags": [
+      "minecraft:chainmail_tier",
+      "minecraft:is_armor",
+      "minecraft:trimmable_armors"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29646,6 +30479,11 @@
     ],
     "maxDurability": 240,
     "componentBased": false,
+    "tags": [
+      "minecraft:chainmail_tier",
+      "minecraft:is_armor",
+      "minecraft:trimmable_armors"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29666,6 +30504,11 @@
     ],
     "maxDurability": 225,
     "componentBased": false,
+    "tags": [
+      "minecraft:chainmail_tier",
+      "minecraft:is_armor",
+      "minecraft:trimmable_armors"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29686,6 +30529,11 @@
     ],
     "maxDurability": 195,
     "componentBased": false,
+    "tags": [
+      "minecraft:chainmail_tier",
+      "minecraft:is_armor",
+      "minecraft:trimmable_armors"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29706,6 +30554,11 @@
     ],
     "maxDurability": 165,
     "componentBased": false,
+    "tags": [
+      "minecraft:iron_tier",
+      "minecraft:is_armor",
+      "minecraft:trimmable_armors"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29726,6 +30579,11 @@
     ],
     "maxDurability": 240,
     "componentBased": false,
+    "tags": [
+      "minecraft:iron_tier",
+      "minecraft:is_armor",
+      "minecraft:trimmable_armors"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29746,6 +30604,11 @@
     ],
     "maxDurability": 225,
     "componentBased": false,
+    "tags": [
+      "minecraft:iron_tier",
+      "minecraft:is_armor",
+      "minecraft:trimmable_armors"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29766,6 +30629,11 @@
     ],
     "maxDurability": 195,
     "componentBased": false,
+    "tags": [
+      "minecraft:iron_tier",
+      "minecraft:is_armor",
+      "minecraft:trimmable_armors"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29786,6 +30654,12 @@
     ],
     "maxDurability": 363,
     "componentBased": false,
+    "tags": [
+      "minecraft:diamond_tier",
+      "minecraft:is_armor",
+      "minecraft:transformable_items",
+      "minecraft:trimmable_armors"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29806,6 +30680,12 @@
     ],
     "maxDurability": 528,
     "componentBased": false,
+    "tags": [
+      "minecraft:diamond_tier",
+      "minecraft:is_armor",
+      "minecraft:transformable_items",
+      "minecraft:trimmable_armors"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29826,6 +30706,12 @@
     ],
     "maxDurability": 495,
     "componentBased": false,
+    "tags": [
+      "minecraft:diamond_tier",
+      "minecraft:is_armor",
+      "minecraft:transformable_items",
+      "minecraft:trimmable_armors"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29846,6 +30732,12 @@
     ],
     "maxDurability": 429,
     "componentBased": false,
+    "tags": [
+      "minecraft:diamond_tier",
+      "minecraft:is_armor",
+      "minecraft:transformable_items",
+      "minecraft:trimmable_armors"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29866,6 +30758,11 @@
     ],
     "maxDurability": 77,
     "componentBased": false,
+    "tags": [
+      "minecraft:golden_tier",
+      "minecraft:is_armor",
+      "minecraft:trimmable_armors"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29886,6 +30783,11 @@
     ],
     "maxDurability": 112,
     "componentBased": false,
+    "tags": [
+      "minecraft:golden_tier",
+      "minecraft:is_armor",
+      "minecraft:trimmable_armors"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29906,6 +30808,11 @@
     ],
     "maxDurability": 105,
     "componentBased": false,
+    "tags": [
+      "minecraft:golden_tier",
+      "minecraft:is_armor",
+      "minecraft:trimmable_armors"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29926,6 +30833,12 @@
     ],
     "maxDurability": 91,
     "componentBased": false,
+    "tags": [
+      "minecraft:golden_tier",
+      "minecraft:is_armor",
+      "minecraft:transformable_items",
+      "minecraft:trimmable_armors"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29983,6 +30896,9 @@
     "name": "painting",
     "displayName": "Painting",
     "componentBased": false,
+    "tags": [
+      "minecraft:hanging_actor"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -29996,6 +30912,9 @@
     "name": "oak_sign",
     "displayName": "Oak Sign",
     "componentBased": false,
+    "tags": [
+      "minecraft:sign"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -30009,6 +30928,9 @@
     "name": "wooden_door",
     "displayName": "Oak Door",
     "componentBased": false,
+    "tags": [
+      "minecraft:door"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -30152,6 +31074,9 @@
     "name": "minecart",
     "displayName": "Minecart",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_minecart"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -30178,6 +31103,9 @@
     "name": "iron_door",
     "displayName": "Iron Door",
     "componentBased": false,
+    "tags": [
+      "minecraft:door"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -30191,6 +31119,9 @@
     "name": "redstone",
     "displayName": "Redstone Dust",
     "componentBased": false,
+    "tags": [
+      "minecraft:trim_materials"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -30217,6 +31148,10 @@
     "name": "oak_boat",
     "displayName": "Oak Boat",
     "componentBased": false,
+    "tags": [
+      "minecraft:boat",
+      "minecraft:boats"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -30230,6 +31165,10 @@
     "name": "birch_boat",
     "displayName": "Birch Boat",
     "componentBased": false,
+    "tags": [
+      "minecraft:boat",
+      "minecraft:boats"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -30243,6 +31182,10 @@
     "name": "jungle_boat",
     "displayName": "Jungle Boat",
     "componentBased": false,
+    "tags": [
+      "minecraft:boat",
+      "minecraft:boats"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -30256,6 +31199,10 @@
     "name": "spruce_boat",
     "displayName": "Spruce Boat",
     "componentBased": false,
+    "tags": [
+      "minecraft:boat",
+      "minecraft:boats"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -30269,6 +31216,10 @@
     "name": "acacia_boat",
     "displayName": "Acacia Boat",
     "componentBased": false,
+    "tags": [
+      "minecraft:boat",
+      "minecraft:boats"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -30282,6 +31233,10 @@
     "name": "dark_oak_boat",
     "displayName": "Dark Oak Boat",
     "componentBased": false,
+    "tags": [
+      "minecraft:boat",
+      "minecraft:boats"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -30321,6 +31276,9 @@
     "name": "brick",
     "displayName": "Brick",
     "componentBased": false,
+    "tags": [
+      "minecraft:decorated_pot_sherds"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -30376,6 +31334,9 @@
       "all"
     ],
     "componentBased": false,
+    "tags": [
+      "minecraft:bookshelf_books"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -30402,6 +31363,9 @@
     "name": "chest_minecart",
     "displayName": "Minecart with Chest",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_minecart"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -30415,6 +31379,9 @@
     "name": "egg",
     "displayName": "Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -30734,6 +31701,9 @@
     "name": "lapis_lazuli",
     "displayName": "Lapis Lazuli",
     "componentBased": false,
+    "tags": [
+      "minecraft:trim_materials"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -30829,6 +31799,9 @@
     ],
     "maxDurability": 238,
     "componentBased": false,
+    "tags": [
+      "minecraft:is_shears"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -30881,6 +31854,9 @@
     "name": "gold_nugget",
     "displayName": "Gold Nugget",
     "componentBased": false,
+    "tags": [
+      "minecraft:metal_nuggets"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31011,6 +31987,9 @@
     "name": "chicken_spawn_egg",
     "displayName": "Chicken Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31024,6 +32003,9 @@
     "name": "cow_spawn_egg",
     "displayName": "Cow Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31037,6 +32019,9 @@
     "name": "pig_spawn_egg",
     "displayName": "Pig Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31050,6 +32035,9 @@
     "name": "sheep_spawn_egg",
     "displayName": "Sheep Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31063,6 +32051,9 @@
     "name": "wolf_spawn_egg",
     "displayName": "Wolf Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31076,6 +32067,9 @@
     "name": "mooshroom_spawn_egg",
     "displayName": "Mooshroom Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31089,6 +32083,9 @@
     "name": "creeper_spawn_egg",
     "displayName": "Creeper Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31102,6 +32099,9 @@
     "name": "enderman_spawn_egg",
     "displayName": "Enderman Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31115,6 +32115,9 @@
     "name": "silverfish_spawn_egg",
     "displayName": "Silverfish Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31128,6 +32131,9 @@
     "name": "skeleton_spawn_egg",
     "displayName": "Skeleton Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31141,6 +32147,9 @@
     "name": "slime_spawn_egg",
     "displayName": "Slime Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31154,6 +32163,9 @@
     "name": "spider_spawn_egg",
     "displayName": "Spider Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31167,6 +32179,9 @@
     "name": "zombie_spawn_egg",
     "displayName": "Zombie Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31180,6 +32195,9 @@
     "name": "zombie_pigman_spawn_egg",
     "displayName": "Zombified Piglin Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31193,6 +32211,9 @@
     "name": "villager_spawn_egg",
     "displayName": "Villager Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31206,6 +32227,9 @@
     "name": "squid_spawn_egg",
     "displayName": "Squid Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31219,6 +32243,9 @@
     "name": "ocelot_spawn_egg",
     "displayName": "Ocelot Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31232,6 +32259,9 @@
     "name": "witch_spawn_egg",
     "displayName": "Witch Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31245,6 +32275,9 @@
     "name": "bat_spawn_egg",
     "displayName": "Bat Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31258,6 +32291,9 @@
     "name": "ghast_spawn_egg",
     "displayName": "Ghast Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31271,6 +32307,9 @@
     "name": "magma_cube_spawn_egg",
     "displayName": "Magma Cube Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31284,6 +32323,9 @@
     "name": "blaze_spawn_egg",
     "displayName": "Blaze Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31297,6 +32339,9 @@
     "name": "cave_spider_spawn_egg",
     "displayName": "Cave Spider Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31310,6 +32355,9 @@
     "name": "horse_spawn_egg",
     "displayName": "Horse Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31323,6 +32371,9 @@
     "name": "rabbit_spawn_egg",
     "displayName": "Rabbit Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31336,6 +32387,9 @@
     "name": "endermite_spawn_egg",
     "displayName": "Endermite Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31349,6 +32403,9 @@
     "name": "guardian_spawn_egg",
     "displayName": "Guardian Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31362,6 +32419,9 @@
     "name": "stray_spawn_egg",
     "displayName": "Stray Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31375,6 +32435,9 @@
     "name": "bogged_spawn_egg",
     "displayName": "Bogged Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31388,6 +32451,9 @@
     "name": "husk_spawn_egg",
     "displayName": "Husk Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31401,6 +32467,9 @@
     "name": "wither_skeleton_spawn_egg",
     "displayName": "Wither Skeleton Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31414,6 +32483,9 @@
     "name": "donkey_spawn_egg",
     "displayName": "Donkey Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31427,6 +32499,9 @@
     "name": "mule_spawn_egg",
     "displayName": "Mule Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31440,6 +32515,9 @@
     "name": "skeleton_horse_spawn_egg",
     "displayName": "Skeleton Horse Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31453,6 +32531,9 @@
     "name": "zombie_horse_spawn_egg",
     "displayName": "Zombie Horse Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31466,6 +32547,9 @@
     "name": "shulker_spawn_egg",
     "displayName": "Shulker Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31484,7 +32568,10 @@
     },
     "version": "none",
     "displayName": "NPC Spawn Egg",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 505,
@@ -31492,6 +32579,9 @@
     "name": "elder_guardian_spawn_egg",
     "displayName": "Elder Guardian Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31505,6 +32595,9 @@
     "name": "polar_bear_spawn_egg",
     "displayName": "Polar Bear Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31518,6 +32611,9 @@
     "name": "llama_spawn_egg",
     "displayName": "Llama Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31531,6 +32627,9 @@
     "name": "vindicator_spawn_egg",
     "displayName": "Vindicator Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31544,6 +32643,9 @@
     "name": "evoker_spawn_egg",
     "displayName": "Evoker Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31557,6 +32659,9 @@
     "name": "vex_spawn_egg",
     "displayName": "Vex Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31570,6 +32675,9 @@
     "name": "zombie_villager_spawn_egg",
     "displayName": "Zombie Villager Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31583,6 +32691,9 @@
     "name": "parrot_spawn_egg",
     "displayName": "Parrot Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31596,6 +32707,9 @@
     "name": "tropical_fish_spawn_egg",
     "displayName": "Tropical Fish Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31609,6 +32723,9 @@
     "name": "cod_spawn_egg",
     "displayName": "Cod Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31622,6 +32739,9 @@
     "name": "pufferfish_spawn_egg",
     "displayName": "Pufferfish Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31635,6 +32755,9 @@
     "name": "salmon_spawn_egg",
     "displayName": "Salmon Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31648,6 +32771,9 @@
     "name": "drowned_spawn_egg",
     "displayName": "Drowned Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31661,6 +32787,9 @@
     "name": "dolphin_spawn_egg",
     "displayName": "Dolphin Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31674,6 +32803,9 @@
     "name": "turtle_spawn_egg",
     "displayName": "Turtle Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31687,6 +32819,9 @@
     "name": "phantom_spawn_egg",
     "displayName": "Phantom Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31705,7 +32840,10 @@
     },
     "version": "none",
     "displayName": "Agent Spawn Egg",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 522,
@@ -31713,6 +32851,9 @@
     "name": "cat_spawn_egg",
     "displayName": "Cat Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31726,6 +32867,9 @@
     "name": "panda_spawn_egg",
     "displayName": "Panda Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31739,6 +32883,9 @@
     "name": "fox_spawn_egg",
     "displayName": "Fox Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31752,6 +32899,9 @@
     "name": "pillager_spawn_egg",
     "displayName": "Pillager Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31765,6 +32915,9 @@
     "name": "wandering_trader_spawn_egg",
     "displayName": "Wandering Trader Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31778,6 +32931,9 @@
     "name": "ravager_spawn_egg",
     "displayName": "Ravager Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31791,6 +32947,9 @@
     "name": "bee_spawn_egg",
     "displayName": "Bee Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31804,6 +32963,9 @@
     "name": "strider_spawn_egg",
     "displayName": "Strider Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31817,6 +32979,9 @@
     "name": "hoglin_spawn_egg",
     "displayName": "Hoglin Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31830,6 +32995,9 @@
     "name": "piglin_spawn_egg",
     "displayName": "Piglin Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31843,6 +33011,9 @@
     "name": "zoglin_spawn_egg",
     "displayName": "Zoglin Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31856,6 +33027,9 @@
     "name": "piglin_brute_spawn_egg",
     "displayName": "Piglin Brute Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31869,6 +33043,9 @@
     "name": "sniffer_spawn_egg",
     "displayName": "Sniffer Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31882,6 +33059,9 @@
     "name": "breeze_spawn_egg",
     "displayName": "Breeze Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31895,6 +33075,9 @@
     "name": "axolotl_spawn_egg",
     "displayName": "Axolotl Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31908,6 +33091,9 @@
     "name": "goat_spawn_egg",
     "displayName": "Goat Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31921,6 +33107,9 @@
     "name": "glow_squid_spawn_egg",
     "displayName": "Glow Squid Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31934,6 +33123,9 @@
     "name": "iron_golem_spawn_egg",
     "displayName": "Iron Golem Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31947,6 +33139,9 @@
     "name": "snow_golem_spawn_egg",
     "displayName": "Snow Golem Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31960,6 +33155,9 @@
     "name": "ender_dragon_spawn_egg",
     "displayName": "Ender Dragon Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31973,6 +33171,9 @@
     "name": "wither_spawn_egg",
     "displayName": "Wither Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -31999,6 +33200,9 @@
     "name": "copper_ingot",
     "displayName": "Copper Ingot",
     "componentBased": false,
+    "tags": [
+      "minecraft:trim_materials"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -32077,6 +33281,10 @@
     "name": "writable_book",
     "displayName": "Book and Quill",
     "componentBased": false,
+    "tags": [
+      "minecraft:bookshelf_books",
+      "minecraft:lectern_books"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -32090,6 +33298,10 @@
     "name": "written_book",
     "displayName": "Written Book",
     "componentBased": false,
+    "tags": [
+      "minecraft:bookshelf_books",
+      "minecraft:lectern_books"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -32103,6 +33315,9 @@
     "name": "emerald",
     "displayName": "Emerald",
     "componentBased": false,
+    "tags": [
+      "minecraft:trim_materials"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -32214,6 +33429,9 @@
       "all"
     ],
     "componentBased": false,
+    "tags": [
+      "minecraft:bookshelf_books"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -32253,6 +33471,9 @@
     "name": "quartz",
     "displayName": "Nether Quartz",
     "componentBased": false,
+    "tags": [
+      "minecraft:trim_materials"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -32266,6 +33487,9 @@
     "name": "tnt_minecart",
     "displayName": "Minecart with TNT",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_minecart"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -32279,6 +33503,9 @@
     "name": "hopper_minecart",
     "stackSize": 1,
     "componentBased": false,
+    "tags": [
+      "minecraft:is_minecart"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -32331,6 +33558,9 @@
     "name": "leather_horse_armor",
     "displayName": "Leather Horse Armor",
     "componentBased": false,
+    "tags": [
+      "minecraft:horse_armor"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -32344,6 +33574,9 @@
     "name": "iron_horse_armor",
     "displayName": "Iron Horse Armor",
     "componentBased": false,
+    "tags": [
+      "minecraft:horse_armor"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -32357,6 +33590,9 @@
     "name": "golden_horse_armor",
     "displayName": "Golden Horse Armor",
     "componentBased": false,
+    "tags": [
+      "minecraft:horse_armor"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -32370,6 +33606,10 @@
     "name": "diamond_horse_armor",
     "displayName": "Diamond Horse Armor",
     "componentBased": false,
+    "tags": [
+      "minecraft:horse_armor",
+      "minecraft:transformable_items"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -32383,6 +33623,9 @@
     "name": "music_disc_13",
     "displayName": "Music Disc",
     "componentBased": true,
+    "tags": [
+      "minecraft:music_disc"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -32396,6 +33639,9 @@
     "name": "music_disc_cat",
     "displayName": "Music Disc",
     "componentBased": true,
+    "tags": [
+      "minecraft:music_disc"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -32409,6 +33655,9 @@
     "name": "music_disc_blocks",
     "displayName": "Music Disc",
     "componentBased": true,
+    "tags": [
+      "minecraft:music_disc"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -32422,6 +33671,9 @@
     "name": "music_disc_chirp",
     "displayName": "Music Disc",
     "componentBased": true,
+    "tags": [
+      "minecraft:music_disc"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -32435,6 +33687,9 @@
     "name": "music_disc_far",
     "displayName": "Music Disc",
     "componentBased": true,
+    "tags": [
+      "minecraft:music_disc"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -32448,6 +33703,9 @@
     "name": "music_disc_mall",
     "displayName": "Music Disc",
     "componentBased": true,
+    "tags": [
+      "minecraft:music_disc"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -32461,6 +33719,9 @@
     "name": "music_disc_mellohi",
     "displayName": "Music Disc",
     "componentBased": true,
+    "tags": [
+      "minecraft:music_disc"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -32474,6 +33735,9 @@
     "name": "music_disc_stal",
     "displayName": "Music Disc",
     "componentBased": true,
+    "tags": [
+      "minecraft:music_disc"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -32487,6 +33751,9 @@
     "name": "music_disc_strad",
     "displayName": "Music Disc",
     "componentBased": true,
+    "tags": [
+      "minecraft:music_disc"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -32500,6 +33767,9 @@
     "name": "music_disc_ward",
     "displayName": "Music Disc",
     "componentBased": true,
+    "tags": [
+      "minecraft:music_disc"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -32513,6 +33783,9 @@
     "name": "music_disc_11",
     "displayName": "Music Disc",
     "componentBased": true,
+    "tags": [
+      "minecraft:music_disc"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -32526,6 +33799,9 @@
     "name": "music_disc_wait",
     "displayName": "Music Disc",
     "componentBased": true,
+    "tags": [
+      "minecraft:music_disc"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -32543,6 +33819,9 @@
     ],
     "maxDurability": 250,
     "componentBased": false,
+    "tags": [
+      "minecraft:is_trident"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -32595,6 +33874,10 @@
     "name": "mutton",
     "displayName": "Raw Mutton",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_food",
+      "minecraft:is_meat"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -32662,6 +33945,11 @@
     "name": "cooked_mutton",
     "displayName": "Cooked Mutton",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_cooked",
+      "minecraft:is_food",
+      "minecraft:is_meat"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -32742,6 +34030,9 @@
     "name": "spruce_door",
     "displayName": "Spruce Door",
     "componentBased": false,
+    "tags": [
+      "minecraft:door"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -32755,6 +34046,9 @@
     "name": "birch_door",
     "displayName": "Birch Door",
     "componentBased": false,
+    "tags": [
+      "minecraft:door"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -32768,6 +34062,9 @@
     "name": "jungle_door",
     "displayName": "Jungle Door",
     "componentBased": false,
+    "tags": [
+      "minecraft:door"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -32781,6 +34078,9 @@
     "name": "acacia_door",
     "displayName": "Acacia Door",
     "componentBased": false,
+    "tags": [
+      "minecraft:door"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -32794,6 +34094,9 @@
     "name": "dark_oak_door",
     "displayName": "Dark Oak Door",
     "componentBased": false,
+    "tags": [
+      "minecraft:door"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -32807,6 +34110,9 @@
     "name": "chorus_fruit",
     "displayName": "Chorus Fruit",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_food"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -32926,6 +34232,9 @@
     "name": "command_block_minecart",
     "displayName": "Minecart with Command Block",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_minecart"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -32946,6 +34255,9 @@
     ],
     "maxDurability": 432,
     "componentBased": false,
+    "tags": [
+      "minecraft:is_armor"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -32985,6 +34297,9 @@
     "name": "banner",
     "stackSize": 16,
     "componentBased": false,
+    "tags": [
+      "minecraft:banner"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -33011,6 +34326,9 @@
     "name": "iron_nugget",
     "displayName": "Iron Nugget",
     "componentBased": false,
+    "tags": [
+      "minecraft:metal_nuggets"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -33070,6 +34388,10 @@
     ],
     "maxDurability": 275,
     "componentBased": false,
+    "tags": [
+      "minecraft:is_armor",
+      "minecraft:trimmable_armors"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -33113,6 +34435,9 @@
     "name": "spruce_sign",
     "displayName": "Spruce Sign",
     "componentBased": false,
+    "tags": [
+      "minecraft:sign"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -33126,6 +34451,9 @@
     "name": "birch_sign",
     "displayName": "Birch Sign",
     "componentBased": false,
+    "tags": [
+      "minecraft:sign"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -33139,6 +34467,9 @@
     "name": "jungle_sign",
     "displayName": "Jungle Sign",
     "componentBased": false,
+    "tags": [
+      "minecraft:sign"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -33152,6 +34483,9 @@
     "name": "acacia_sign",
     "displayName": "Acacia Sign",
     "componentBased": false,
+    "tags": [
+      "minecraft:sign"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -33165,6 +34499,9 @@
     "name": "dark_oak_sign",
     "displayName": "Dark Oak Sign",
     "componentBased": false,
+    "tags": [
+      "minecraft:sign"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -33321,6 +34658,9 @@
     "name": "suspicious_stew",
     "displayName": "Suspicious Stew",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_food"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -33405,6 +34745,9 @@
     "name": "honey_bottle",
     "displayName": "Honey Bottle",
     "componentBased": false,
+    "tags": [
+      "minecraft:is_food"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -33696,6 +35039,11 @@
     ],
     "maxDurability": 2031,
     "componentBased": false,
+    "tags": [
+      "minecraft:is_sword",
+      "minecraft:is_tool",
+      "minecraft:netherite_tier"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -33716,6 +35064,12 @@
     ],
     "maxDurability": 2031,
     "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:is_shovel",
+      "minecraft:is_tool",
+      "minecraft:netherite_tier"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -33736,6 +35090,12 @@
     ],
     "maxDurability": 2031,
     "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:is_pickaxe",
+      "minecraft:is_tool",
+      "minecraft:netherite_tier"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -33756,6 +35116,12 @@
     ],
     "maxDurability": 2031,
     "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:is_axe",
+      "minecraft:is_tool",
+      "minecraft:netherite_tier"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -33776,6 +35142,12 @@
     ],
     "maxDurability": 2031,
     "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:is_hoe",
+      "minecraft:is_tool",
+      "minecraft:netherite_tier"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -33789,6 +35161,10 @@
     "name": "netherite_ingot",
     "displayName": "Netherite Ingot",
     "componentBased": false,
+    "tags": [
+      "minecraft:transform_materials",
+      "minecraft:trim_materials"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -33809,6 +35185,11 @@
     ],
     "maxDurability": 407,
     "componentBased": false,
+    "tags": [
+      "minecraft:is_armor",
+      "minecraft:netherite_tier",
+      "minecraft:trimmable_armors"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -33829,6 +35210,11 @@
     ],
     "maxDurability": 592,
     "componentBased": false,
+    "tags": [
+      "minecraft:is_armor",
+      "minecraft:netherite_tier",
+      "minecraft:trimmable_armors"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -33849,6 +35235,11 @@
     ],
     "maxDurability": 555,
     "componentBased": false,
+    "tags": [
+      "minecraft:is_armor",
+      "minecraft:netherite_tier",
+      "minecraft:trimmable_armors"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -33869,6 +35260,11 @@
     ],
     "maxDurability": 481,
     "componentBased": false,
+    "tags": [
+      "minecraft:is_armor",
+      "minecraft:netherite_tier",
+      "minecraft:trimmable_armors"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -33895,6 +35291,9 @@
     "name": "crimson_sign",
     "displayName": "Crimson Sign",
     "componentBased": false,
+    "tags": [
+      "minecraft:sign"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -33908,6 +35307,9 @@
     "name": "warped_sign",
     "displayName": "Warped Sign",
     "componentBased": false,
+    "tags": [
+      "minecraft:sign"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -33921,6 +35323,9 @@
     "name": "crimson_door",
     "displayName": "Crimson Door",
     "componentBased": false,
+    "tags": [
+      "minecraft:door"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -33934,6 +35339,9 @@
     "name": "warped_door",
     "displayName": "Warped Door",
     "componentBased": false,
+    "tags": [
+      "minecraft:door"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -33964,6 +35372,9 @@
     "name": "music_disc_pigstep",
     "displayName": "Music Disc",
     "componentBased": true,
+    "tags": [
+      "minecraft:music_disc"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34016,6 +35427,9 @@
     "name": "amethyst_shard",
     "displayName": "Amethyst Shard",
     "componentBased": false,
+    "tags": [
+      "minecraft:trim_materials"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34042,6 +35456,9 @@
     "name": "music_disc_otherside",
     "displayName": "Music Disc",
     "componentBased": true,
+    "tags": [
+      "minecraft:music_disc"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34068,6 +35485,9 @@
     "name": "frog_spawn_egg",
     "displayName": "Frog Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34081,6 +35501,9 @@
     "name": "tadpole_spawn_egg",
     "displayName": "Tadpole Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34107,6 +35530,9 @@
     "name": "allay_spawn_egg",
     "displayName": "Allay Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34120,6 +35546,9 @@
     "name": "warden_spawn_egg",
     "displayName": "Warden Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34133,6 +35562,9 @@
     "name": "mangrove_door",
     "displayName": "Mangrove Door",
     "componentBased": false,
+    "tags": [
+      "minecraft:door"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34146,6 +35578,9 @@
     "name": "mangrove_sign",
     "displayName": "Mangrove Sign",
     "componentBased": false,
+    "tags": [
+      "minecraft:sign"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34159,6 +35594,10 @@
     "name": "mangrove_boat",
     "displayName": "Mangrove Boat",
     "componentBased": false,
+    "tags": [
+      "minecraft:boat",
+      "minecraft:boats"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34172,6 +35611,9 @@
     "name": "music_disc_5",
     "displayName": "Music Disc",
     "componentBased": true,
+    "tags": [
+      "minecraft:music_disc"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34198,6 +35640,10 @@
     "name": "oak_chest_boat",
     "displayName": "Oak Boat with Chest",
     "componentBased": false,
+    "tags": [
+      "minecraft:boat",
+      "minecraft:boats"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34211,6 +35657,10 @@
     "name": "birch_chest_boat",
     "displayName": "Birch Boat with Chest",
     "componentBased": false,
+    "tags": [
+      "minecraft:boat",
+      "minecraft:boats"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34224,6 +35674,10 @@
     "name": "jungle_chest_boat",
     "displayName": "Jungle Boat with Chest",
     "componentBased": false,
+    "tags": [
+      "minecraft:boat",
+      "minecraft:boats"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34237,6 +35691,10 @@
     "name": "spruce_chest_boat",
     "displayName": "Spruce Boat with Chest",
     "componentBased": false,
+    "tags": [
+      "minecraft:boat",
+      "minecraft:boats"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34250,6 +35708,10 @@
     "name": "acacia_chest_boat",
     "displayName": "Acacia Boat with Chest",
     "componentBased": false,
+    "tags": [
+      "minecraft:boat",
+      "minecraft:boats"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34263,6 +35725,10 @@
     "name": "dark_oak_chest_boat",
     "displayName": "Dark Oak Boat with Chest",
     "componentBased": false,
+    "tags": [
+      "minecraft:boat",
+      "minecraft:boats"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34276,6 +35742,10 @@
     "name": "mangrove_chest_boat",
     "displayName": "Mangrove Boat with Chest",
     "componentBased": false,
+    "tags": [
+      "minecraft:boat",
+      "minecraft:boats"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34331,6 +35801,9 @@
     "name": "trader_llama_spawn_egg",
     "displayName": "Trader Llama Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34344,6 +35817,10 @@
     "name": "cherry_boat",
     "displayName": "Cherry Boat",
     "componentBased": false,
+    "tags": [
+      "minecraft:boat",
+      "minecraft:boats"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34357,6 +35834,10 @@
     "name": "cherry_chest_boat",
     "displayName": "Cherry Boat with Chest",
     "componentBased": false,
+    "tags": [
+      "minecraft:boat",
+      "minecraft:boats"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34370,6 +35851,9 @@
     "name": "cherry_sign",
     "displayName": "Cherry Sign",
     "componentBased": false,
+    "tags": [
+      "minecraft:sign"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34383,6 +35867,9 @@
     "name": "bamboo_sign",
     "displayName": "Bamboo Sign",
     "componentBased": false,
+    "tags": [
+      "minecraft:sign"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34396,6 +35883,10 @@
     "name": "bamboo_raft",
     "displayName": "Bamboo Raft",
     "componentBased": false,
+    "tags": [
+      "minecraft:boat",
+      "minecraft:boats"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34409,6 +35900,10 @@
     "name": "bamboo_chest_raft",
     "displayName": "Bamboo Raft with Chest",
     "componentBased": false,
+    "tags": [
+      "minecraft:boat",
+      "minecraft:boats"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34422,6 +35917,9 @@
     "name": "camel_spawn_egg",
     "displayName": "Camel Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34435,6 +35933,9 @@
     "name": "camel_husk_spawn_egg",
     "displayName": "Camel Husk Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34448,6 +35949,9 @@
     "name": "angler_pottery_sherd",
     "displayName": "Angler Pottery Sherd",
     "componentBased": false,
+    "tags": [
+      "minecraft:decorated_pot_sherds"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34461,6 +35965,9 @@
     "name": "archer_pottery_sherd",
     "displayName": "Archer Pottery Sherd",
     "componentBased": false,
+    "tags": [
+      "minecraft:decorated_pot_sherds"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34474,6 +35981,9 @@
     "name": "arms_up_pottery_sherd",
     "displayName": "Arms Up Pottery Sherd",
     "componentBased": false,
+    "tags": [
+      "minecraft:decorated_pot_sherds"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34487,6 +35997,9 @@
     "name": "blade_pottery_sherd",
     "displayName": "Blade Pottery Sherd",
     "componentBased": false,
+    "tags": [
+      "minecraft:decorated_pot_sherds"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34500,6 +36013,9 @@
     "name": "brewer_pottery_sherd",
     "displayName": "Brewer Pottery Sherd",
     "componentBased": false,
+    "tags": [
+      "minecraft:decorated_pot_sherds"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34513,6 +36029,9 @@
     "name": "burn_pottery_sherd",
     "displayName": "Burn Pottery Sherd",
     "componentBased": false,
+    "tags": [
+      "minecraft:decorated_pot_sherds"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34526,6 +36045,9 @@
     "name": "danger_pottery_sherd",
     "displayName": "Danger Pottery Sherd",
     "componentBased": false,
+    "tags": [
+      "minecraft:decorated_pot_sherds"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34539,6 +36061,9 @@
     "name": "explorer_pottery_sherd",
     "displayName": "Explorer Pottery Sherd",
     "componentBased": false,
+    "tags": [
+      "minecraft:decorated_pot_sherds"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34552,6 +36077,9 @@
     "name": "flow_pottery_sherd",
     "displayName": "Flow Pottery Sherd",
     "componentBased": false,
+    "tags": [
+      "minecraft:decorated_pot_sherds"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34565,6 +36093,9 @@
     "name": "friend_pottery_sherd",
     "displayName": "Friend Pottery Sherd",
     "componentBased": false,
+    "tags": [
+      "minecraft:decorated_pot_sherds"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34578,6 +36109,9 @@
     "name": "guster_pottery_sherd",
     "displayName": "Guster Pottery Sherd",
     "componentBased": false,
+    "tags": [
+      "minecraft:decorated_pot_sherds"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34591,6 +36125,9 @@
     "name": "heart_pottery_sherd",
     "displayName": "Heart Pottery Sherd",
     "componentBased": false,
+    "tags": [
+      "minecraft:decorated_pot_sherds"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34604,6 +36141,9 @@
     "name": "heartbreak_pottery_sherd",
     "displayName": "Heartbreak Pottery Sherd",
     "componentBased": false,
+    "tags": [
+      "minecraft:decorated_pot_sherds"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34617,6 +36157,9 @@
     "name": "howl_pottery_sherd",
     "displayName": "Howl Pottery Sherd",
     "componentBased": false,
+    "tags": [
+      "minecraft:decorated_pot_sherds"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34630,6 +36173,9 @@
     "name": "miner_pottery_sherd",
     "displayName": "Miner Pottery Sherd",
     "componentBased": false,
+    "tags": [
+      "minecraft:decorated_pot_sherds"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34643,6 +36189,9 @@
     "name": "mourner_pottery_sherd",
     "displayName": "Mourner Pottery Sherd",
     "componentBased": false,
+    "tags": [
+      "minecraft:decorated_pot_sherds"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34656,6 +36205,9 @@
     "name": "plenty_pottery_sherd",
     "displayName": "Plenty Pottery Sherd",
     "componentBased": false,
+    "tags": [
+      "minecraft:decorated_pot_sherds"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34669,6 +36221,9 @@
     "name": "prize_pottery_sherd",
     "displayName": "Prize Pottery Sherd",
     "componentBased": false,
+    "tags": [
+      "minecraft:decorated_pot_sherds"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34682,6 +36237,9 @@
     "name": "scrape_pottery_sherd",
     "displayName": "Scrape Pottery Sherd",
     "componentBased": false,
+    "tags": [
+      "minecraft:decorated_pot_sherds"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34695,6 +36253,9 @@
     "name": "sheaf_pottery_sherd",
     "displayName": "Sheaf Pottery Sherd",
     "componentBased": false,
+    "tags": [
+      "minecraft:decorated_pot_sherds"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34708,6 +36269,9 @@
     "name": "shelter_pottery_sherd",
     "displayName": "Shelter Pottery Sherd",
     "componentBased": false,
+    "tags": [
+      "minecraft:decorated_pot_sherds"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34721,6 +36285,9 @@
     "name": "skull_pottery_sherd",
     "displayName": "Skull Pottery Sherd",
     "componentBased": false,
+    "tags": [
+      "minecraft:decorated_pot_sherds"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34734,6 +36301,9 @@
     "name": "snort_pottery_sherd",
     "displayName": "Snort Pottery Sherd",
     "componentBased": false,
+    "tags": [
+      "minecraft:decorated_pot_sherds"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34764,6 +36334,9 @@
     "name": "netherite_upgrade_smithing_template",
     "displayName": "Netherite Upgrade",
     "componentBased": false,
+    "tags": [
+      "minecraft:transform_templates"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34777,6 +36350,9 @@
     "name": "sentry_armor_trim_smithing_template",
     "displayName": "Sentry Armor Trim",
     "componentBased": false,
+    "tags": [
+      "minecraft:trim_templates"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34790,6 +36366,9 @@
     "name": "dune_armor_trim_smithing_template",
     "displayName": "Dune Armor Trim",
     "componentBased": false,
+    "tags": [
+      "minecraft:trim_templates"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34803,6 +36382,9 @@
     "name": "coast_armor_trim_smithing_template",
     "displayName": "Coast Armor Trim",
     "componentBased": false,
+    "tags": [
+      "minecraft:trim_templates"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34816,6 +36398,9 @@
     "name": "wild_armor_trim_smithing_template",
     "displayName": "Wild Armor Trim",
     "componentBased": false,
+    "tags": [
+      "minecraft:trim_templates"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34829,6 +36414,9 @@
     "name": "ward_armor_trim_smithing_template",
     "displayName": "Ward Armor Trim",
     "componentBased": false,
+    "tags": [
+      "minecraft:trim_templates"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34842,6 +36430,9 @@
     "name": "eye_armor_trim_smithing_template",
     "displayName": "Eye Armor Trim",
     "componentBased": false,
+    "tags": [
+      "minecraft:trim_templates"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34855,6 +36446,9 @@
     "name": "vex_armor_trim_smithing_template",
     "displayName": "Vex Armor Trim",
     "componentBased": false,
+    "tags": [
+      "minecraft:trim_templates"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34868,6 +36462,9 @@
     "name": "tide_armor_trim_smithing_template",
     "displayName": "Tide Armor Trim",
     "componentBased": false,
+    "tags": [
+      "minecraft:trim_templates"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34881,6 +36478,9 @@
     "name": "snout_armor_trim_smithing_template",
     "displayName": "Snout Armor Trim",
     "componentBased": false,
+    "tags": [
+      "minecraft:trim_templates"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34894,6 +36494,9 @@
     "name": "rib_armor_trim_smithing_template",
     "displayName": "Rib Armor Trim",
     "componentBased": false,
+    "tags": [
+      "minecraft:trim_templates"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34907,6 +36510,9 @@
     "name": "spire_armor_trim_smithing_template",
     "displayName": "Spire Armor Trim",
     "componentBased": false,
+    "tags": [
+      "minecraft:trim_templates"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34920,6 +36526,9 @@
     "name": "silence_armor_trim_smithing_template",
     "displayName": "Silence Armor Trim",
     "componentBased": false,
+    "tags": [
+      "minecraft:trim_templates"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34933,6 +36542,9 @@
     "name": "wayfinder_armor_trim_smithing_template",
     "displayName": "Wayfinder Armor Trim",
     "componentBased": false,
+    "tags": [
+      "minecraft:trim_templates"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34946,6 +36558,9 @@
     "name": "raiser_armor_trim_smithing_template",
     "displayName": "Raiser Armor Trim",
     "componentBased": false,
+    "tags": [
+      "minecraft:trim_templates"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34959,6 +36574,9 @@
     "name": "shaper_armor_trim_smithing_template",
     "displayName": "Shaper Armor Trim",
     "componentBased": false,
+    "tags": [
+      "minecraft:trim_templates"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34972,6 +36590,9 @@
     "name": "host_armor_trim_smithing_template",
     "displayName": "Host Armor Trim",
     "componentBased": false,
+    "tags": [
+      "minecraft:trim_templates"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34985,6 +36606,9 @@
     "name": "flow_armor_trim_smithing_template",
     "displayName": "Flow Armor Trim",
     "componentBased": false,
+    "tags": [
+      "minecraft:trim_templates"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -34998,6 +36622,9 @@
     "name": "bolt_armor_trim_smithing_template",
     "displayName": "Bolt Armor Trim",
     "componentBased": false,
+    "tags": [
+      "minecraft:trim_templates"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35011,6 +36638,9 @@
     "name": "music_disc_relic",
     "displayName": "Music Disc",
     "componentBased": true,
+    "tags": [
+      "minecraft:music_disc"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35050,6 +36680,9 @@
     "name": "armadillo_spawn_egg",
     "displayName": "Armadillo Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35093,6 +36726,10 @@
     "name": "pale_oak_boat",
     "displayName": "Pale Oak Boat",
     "componentBased": false,
+    "tags": [
+      "minecraft:boat",
+      "minecraft:boats"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35106,6 +36743,10 @@
     "name": "pale_oak_chest_boat",
     "displayName": "Pale Oak Boat with Chest",
     "componentBased": false,
+    "tags": [
+      "minecraft:boat",
+      "minecraft:boats"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35119,6 +36760,9 @@
     "name": "pale_oak_sign",
     "displayName": "Pale Oak Sign",
     "componentBased": false,
+    "tags": [
+      "minecraft:sign"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35132,6 +36776,9 @@
     "name": "creaking_spawn_egg",
     "displayName": "Creaking Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35145,6 +36792,9 @@
     "name": "resin_brick",
     "displayName": "Resin Brick",
     "componentBased": false,
+    "tags": [
+      "minecraft:trim_materials"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35158,6 +36808,9 @@
     "name": "blue_egg",
     "displayName": "Blue Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35171,6 +36824,9 @@
     "name": "brown_egg",
     "displayName": "Brown Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35184,6 +36840,9 @@
     "name": "happy_ghast_spawn_egg",
     "displayName": "Happy Ghast Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35197,6 +36856,9 @@
     "name": "black_harness",
     "displayName": "Black Harness",
     "componentBased": false,
+    "tags": [
+      "minecraft:harness"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35210,6 +36872,9 @@
     "name": "blue_harness",
     "displayName": "Blue Harness",
     "componentBased": false,
+    "tags": [
+      "minecraft:harness"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35223,6 +36888,9 @@
     "name": "brown_harness",
     "displayName": "Brown Harness",
     "componentBased": false,
+    "tags": [
+      "minecraft:harness"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35236,6 +36904,9 @@
     "name": "cyan_harness",
     "displayName": "Cyan Harness",
     "componentBased": false,
+    "tags": [
+      "minecraft:harness"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35249,6 +36920,9 @@
     "name": "gray_harness",
     "displayName": "Gray Harness",
     "componentBased": false,
+    "tags": [
+      "minecraft:harness"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35262,6 +36936,9 @@
     "name": "green_harness",
     "displayName": "Green Harness",
     "componentBased": false,
+    "tags": [
+      "minecraft:harness"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35275,6 +36952,9 @@
     "name": "light_blue_harness",
     "displayName": "Light Blue Harness",
     "componentBased": false,
+    "tags": [
+      "minecraft:harness"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35288,6 +36968,9 @@
     "name": "light_gray_harness",
     "displayName": "Light Gray Harness",
     "componentBased": false,
+    "tags": [
+      "minecraft:harness"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35301,6 +36984,9 @@
     "name": "lime_harness",
     "displayName": "Lime Harness",
     "componentBased": false,
+    "tags": [
+      "minecraft:harness"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35314,6 +37000,9 @@
     "name": "magenta_harness",
     "displayName": "Magenta Harness",
     "componentBased": false,
+    "tags": [
+      "minecraft:harness"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35327,6 +37016,9 @@
     "name": "orange_harness",
     "displayName": "Orange Harness",
     "componentBased": false,
+    "tags": [
+      "minecraft:harness"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35340,6 +37032,9 @@
     "name": "pink_harness",
     "displayName": "Pink Harness",
     "componentBased": false,
+    "tags": [
+      "minecraft:harness"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35353,6 +37048,9 @@
     "name": "purple_harness",
     "displayName": "Purple Harness",
     "componentBased": false,
+    "tags": [
+      "minecraft:harness"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35366,6 +37064,9 @@
     "name": "red_harness",
     "displayName": "Red Harness",
     "componentBased": false,
+    "tags": [
+      "minecraft:harness"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35379,6 +37080,9 @@
     "name": "white_harness",
     "displayName": "White Harness",
     "componentBased": false,
+    "tags": [
+      "minecraft:harness"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35392,6 +37096,9 @@
     "name": "yellow_harness",
     "displayName": "Yellow Harness",
     "componentBased": false,
+    "tags": [
+      "minecraft:harness"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35405,6 +37112,9 @@
     "name": "copper_golem_spawn_egg",
     "displayName": "Copper Golem Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35425,6 +37135,11 @@
     ],
     "maxDurability": 190,
     "componentBased": false,
+    "tags": [
+      "minecraft:copper_tier",
+      "minecraft:is_sword",
+      "minecraft:is_tool"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35445,6 +37160,12 @@
     ],
     "maxDurability": 190,
     "componentBased": false,
+    "tags": [
+      "minecraft:copper_tier",
+      "minecraft:digger",
+      "minecraft:is_shovel",
+      "minecraft:is_tool"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35465,6 +37186,12 @@
     ],
     "maxDurability": 190,
     "componentBased": false,
+    "tags": [
+      "minecraft:copper_tier",
+      "minecraft:digger",
+      "minecraft:is_pickaxe",
+      "minecraft:is_tool"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35485,6 +37212,12 @@
     ],
     "maxDurability": 190,
     "componentBased": false,
+    "tags": [
+      "minecraft:copper_tier",
+      "minecraft:digger",
+      "minecraft:is_axe",
+      "minecraft:is_tool"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35505,6 +37238,12 @@
     ],
     "maxDurability": 190,
     "componentBased": false,
+    "tags": [
+      "minecraft:copper_tier",
+      "minecraft:digger",
+      "minecraft:is_hoe",
+      "minecraft:is_tool"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35525,6 +37264,11 @@
     ],
     "maxDurability": 121,
     "componentBased": false,
+    "tags": [
+      "minecraft:copper_tier",
+      "minecraft:is_armor",
+      "minecraft:trimmable_armors"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35545,6 +37289,11 @@
     ],
     "maxDurability": 176,
     "componentBased": false,
+    "tags": [
+      "minecraft:copper_tier",
+      "minecraft:is_armor",
+      "minecraft:trimmable_armors"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35565,6 +37314,11 @@
     ],
     "maxDurability": 165,
     "componentBased": false,
+    "tags": [
+      "minecraft:copper_tier",
+      "minecraft:is_armor",
+      "minecraft:trimmable_armors"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35585,6 +37339,11 @@
     ],
     "maxDurability": 143,
     "componentBased": false,
+    "tags": [
+      "minecraft:copper_tier",
+      "minecraft:is_armor",
+      "minecraft:trimmable_armors"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35598,6 +37357,9 @@
     "name": "copper_nugget",
     "displayName": "Copper Nugget",
     "componentBased": false,
+    "tags": [
+      "minecraft:metal_nuggets"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35611,6 +37373,9 @@
     "name": "copper_horse_armor",
     "displayName": "Copper Horse Armor",
     "componentBased": false,
+    "tags": [
+      "minecraft:horse_armor"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35624,6 +37389,9 @@
     "name": "nautilus_spawn_egg",
     "displayName": "Nautilus Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35637,6 +37405,9 @@
     "name": "zombie_nautilus_spawn_egg",
     "displayName": "Zombie Nautilus Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35650,6 +37421,9 @@
     "name": "parched_spawn_egg",
     "displayName": "Parched Spawn Egg",
     "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35663,6 +37437,9 @@
     "name": "copper_nautilus_armor",
     "displayName": "Copper Nautilus Armor",
     "componentBased": false,
+    "tags": [
+      "minecraft:nautilus_armor"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35676,6 +37453,9 @@
     "name": "iron_nautilus_armor",
     "displayName": "Iron Nautilus Armor",
     "componentBased": false,
+    "tags": [
+      "minecraft:nautilus_armor"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35689,6 +37469,9 @@
     "name": "golden_nautilus_armor",
     "displayName": "Golden Nautilus Armor",
     "componentBased": false,
+    "tags": [
+      "minecraft:nautilus_armor"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35702,6 +37485,10 @@
     "name": "diamond_nautilus_armor",
     "displayName": "Diamond Nautilus Armor",
     "componentBased": false,
+    "tags": [
+      "minecraft:nautilus_armor",
+      "minecraft:transformable_items"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35715,6 +37502,10 @@
     "name": "netherite_nautilus_armor",
     "displayName": "Netherite Nautilus Armor",
     "componentBased": false,
+    "tags": [
+      "minecraft:nautilus_armor",
+      "minecraft:netherite_tier"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -35728,6 +37519,10 @@
     "name": "netherite_horse_armor",
     "displayName": "Netherite Horse Armor",
     "componentBased": false,
+    "tags": [
+      "minecraft:horse_armor",
+      "minecraft:netherite_tier"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -36170,6 +37965,9 @@
     "name": "music_disc_creator",
     "displayName": "Music Disc",
     "componentBased": true,
+    "tags": [
+      "minecraft:music_disc"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -36183,6 +37981,9 @@
     "name": "music_disc_creator_music_box",
     "displayName": "Music Disc",
     "componentBased": true,
+    "tags": [
+      "minecraft:music_disc"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -36196,6 +37997,9 @@
     "name": "music_disc_precipice",
     "displayName": "Music Disc",
     "componentBased": true,
+    "tags": [
+      "minecraft:music_disc"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -36209,6 +38013,9 @@
     "name": "music_disc_tears",
     "displayName": "Music Disc",
     "componentBased": true,
+    "tags": [
+      "minecraft:music_disc"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -36222,6 +38029,9 @@
     "name": "music_disc_lava_chicken",
     "displayName": "Music Disc",
     "componentBased": true,
+    "tags": [
+      "minecraft:music_disc"
+    ],
     "nbt": {
       "type": "compound",
       "name": "",
@@ -36357,7 +38167,10 @@
     },
     "version": "none",
     "displayName": "Spawn Egg",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 841,

@@ -1,0 +1,32 @@
+{
+  "title": "complexAliases",
+  "type": "array",
+  "uniqueItemProperties": [
+    "name"
+  ],
+  "items": {
+    "title": "complexAlias",
+    "description": "An old item name whose data values became items of their own (Bedrock edition)",
+    "type": "object",
+    "properties": {
+      "name": {
+        "description": "The old name, as a recipe's complex alias ingredient names it, namespace included (minecraft:log)",
+        "type": "string",
+        "pattern": "\\S+"
+      },
+      "items": {
+        "description": "The item each data value of the old name is, by the name items.json gives it: the index is the data value, and an item can be listed more than once",
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "\\S+"
+        }
+      }
+    },
+    "required": [
+      "name",
+      "items"
+    ],
+    "additionalProperties": false
+  }
+}

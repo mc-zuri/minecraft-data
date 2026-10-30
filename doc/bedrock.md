@@ -11,7 +11,13 @@ are generated directly from Bedrock Dedicated Server data, rather than adapted f
 1.21.60 and in the `item_registry` packet starting with 1.21.60. Each item's `id` is its runtime ID, and
 `componentBased` corresponds to the registry entry's `component_based` field. Starting with 1.21.60, `version` and
 `nbt` are also preserved from the registry entry. These fields allow the item registry to be reconstructed, although
-the server's original item order is not preserved.
+the server's original item order is not preserved. An item's `tags` are its tags in the game's item registry, named
+with their namespace as a recipe's tag ingredient names them (`minecraft:planks`); an item without tags has no `tags`.
+
+Starting with 1.19.70, `complexAliases.json` lists the game's complex aliases in its order: the old item names whose
+data values became items of their own, each named as a recipe's complex alias ingredient names it (`minecraft:log`),
+with its items by their `items.json` names. An item's index is the data value that names it, and an item can be listed
+more than once.
 
 Data is generated for every minecraft-data version from 1.16.201 through 1.26.51. Versions 0.14, 0.15, and 1.0 have
 no dedicated server and retain their existing files.
@@ -47,7 +53,8 @@ File name | Available? | How to obtain | Notes
 -- | -- | -- | --
 protocol.json | ✔ | Updated manually | Work in progress.
 blocks.json | ✔ | [bedrock-data-generator][4] starting with 1.16.201; bedrock-extractor for earlier versions | &nbsp;
-items.json | ✔ | [bedrock-data-generator][4] starting with 1.16.201; bedrock-extractor for earlier versions | Each build's item registry: runtime IDs, `componentBased`, and, starting with 1.21.60, `version` and `nbt`.
+items.json | ✔ | [bedrock-data-generator][4] starting with 1.16.201; bedrock-extractor for earlier versions | Each build's item registry: runtime IDs, `componentBased`, `tags`, and, starting with 1.21.60, `version` and `nbt`.
+complexAliases.json | ✔ | With `items.json` starting with 1.19.70 (see [Generated data](#generated-data)) | The old item names whose data values became items of their own, each with its items by data value.
 entities.json | ✔ | bedrock-extractor | &nbsp;
 recipes.json | ✔ | bedrock-protocol dumper | The new schema adds furnace and other special recipes. It supports multiple outputs and ingredients with damage values and specific counts.
 blockCollisionShapes.json | ✔ | [bedrock-data-generator][4] starting with 1.16.201 (each build's collision boxes); Java Edition data for earlier versions | Block names map to a single shape ID or an array of shape IDs indexed by block state. For an array entry, the block state ID is `minStateId + array index`, allowing each state to have a different collision shape.

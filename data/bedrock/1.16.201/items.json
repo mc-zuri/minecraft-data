@@ -3893,147 +3893,222 @@
     "stackSize": 64,
     "name": "apple",
     "displayName": "Apple",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_food"
+    ]
   },
   {
     "id": 258,
     "stackSize": 64,
     "name": "golden_apple",
     "displayName": "Golden Apple",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_food"
+    ]
   },
   {
     "id": 259,
     "stackSize": 64,
     "name": "enchanted_golden_apple",
     "displayName": "Enchanted Apple",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_food"
+    ]
   },
   {
     "id": 260,
     "stackSize": 1,
     "name": "mushroom_stew",
     "displayName": "Mushroom Stew",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_food"
+    ]
   },
   {
     "id": 261,
     "stackSize": 64,
     "name": "bread",
     "displayName": "Bread",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_food"
+    ]
   },
   {
     "id": 262,
     "stackSize": 64,
     "name": "porkchop",
     "displayName": "Raw Porkchop",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_food",
+      "minecraft:is_meat"
+    ]
   },
   {
     "id": 263,
     "stackSize": 64,
     "name": "cooked_porkchop",
     "displayName": "Cooked Porkchop",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_cooked",
+      "minecraft:is_food",
+      "minecraft:is_meat"
+    ]
   },
   {
     "id": 264,
     "stackSize": 64,
     "name": "cod",
     "displayName": "Raw Cod",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_fish"
+    ]
   },
   {
     "id": 265,
     "stackSize": 64,
     "name": "salmon",
     "displayName": "Raw Salmon",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_fish"
+    ]
   },
   {
     "id": 266,
     "stackSize": 64,
     "name": "tropical_fish",
     "displayName": "Tropical Fish",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_fish"
+    ]
   },
   {
     "id": 267,
     "stackSize": 64,
     "name": "pufferfish",
     "displayName": "Pufferfish",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_fish"
+    ]
   },
   {
     "id": 268,
     "stackSize": 64,
     "name": "cooked_cod",
     "displayName": "Cooked Cod",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_cooked",
+      "minecraft:is_fish"
+    ]
   },
   {
     "id": 269,
     "stackSize": 64,
     "name": "cooked_salmon",
     "displayName": "Cooked Salmon",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_cooked",
+      "minecraft:is_fish"
+    ]
   },
   {
     "id": 270,
     "stackSize": 64,
     "name": "dried_kelp",
     "displayName": "Dried Kelp",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_food"
+    ]
   },
   {
     "id": 271,
     "stackSize": 64,
     "name": "cookie",
     "displayName": "Cookie",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_food"
+    ]
   },
   {
     "id": 272,
     "stackSize": 64,
     "name": "melon_slice",
     "displayName": "Melon",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_food"
+    ]
   },
   {
     "id": 273,
     "stackSize": 64,
     "name": "beef",
     "displayName": "Raw Beef",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_food",
+      "minecraft:is_meat"
+    ]
   },
   {
     "id": 274,
     "stackSize": 64,
     "name": "cooked_beef",
     "displayName": "Cooked Beef",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_cooked",
+      "minecraft:is_food",
+      "minecraft:is_meat"
+    ]
   },
   {
     "id": 275,
     "stackSize": 64,
     "name": "chicken",
     "displayName": "Raw Chicken",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_food",
+      "minecraft:is_meat"
+    ]
   },
   {
     "id": 276,
     "stackSize": 64,
     "name": "cooked_chicken",
     "displayName": "Cooked Chicken",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_cooked",
+      "minecraft:is_food",
+      "minecraft:is_meat"
+    ]
   },
   {
     "id": 277,
     "stackSize": 64,
     "name": "rotten_flesh",
     "displayName": "Rotten Flesh",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_food",
+      "minecraft:is_meat"
+    ]
   },
   {
     "id": 278,
@@ -4047,21 +4122,30 @@
     "stackSize": 64,
     "name": "carrot",
     "displayName": "Carrot",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_food"
+    ]
   },
   {
     "id": 280,
     "stackSize": 64,
     "name": "potato",
     "displayName": "Potato",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_food"
+    ]
   },
   {
     "id": 281,
     "stackSize": 64,
     "name": "baked_potato",
     "displayName": "Baked Potato",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_food"
+    ]
   },
   {
     "id": 282,
@@ -4075,56 +4159,85 @@
     "stackSize": 64,
     "name": "golden_carrot",
     "displayName": "Golden Carrot",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_food"
+    ]
   },
   {
     "id": 284,
     "stackSize": 64,
     "name": "pumpkin_pie",
     "displayName": "Pumpkin Pie",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_food"
+    ]
   },
   {
     "id": 285,
     "stackSize": 64,
     "name": "beetroot",
     "displayName": "Beetroot",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_food"
+    ]
   },
   {
     "id": 286,
     "stackSize": 1,
     "name": "beetroot_soup",
     "displayName": "Beetroot Soup",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_food"
+    ]
   },
   {
     "id": 287,
     "stackSize": 64,
     "name": "sweet_berries",
     "displayName": "Sweet Berries",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_food"
+    ]
   },
   {
     "id": 288,
     "stackSize": 64,
     "name": "rabbit",
     "displayName": "Raw Rabbit",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_food",
+      "minecraft:is_meat"
+    ]
   },
   {
     "id": 289,
     "stackSize": 64,
     "name": "cooked_rabbit",
     "displayName": "Cooked Rabbit",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_cooked",
+      "minecraft:is_food",
+      "minecraft:is_meat"
+    ]
   },
   {
     "id": 290,
     "stackSize": 1,
     "name": "rabbit_stew",
     "displayName": "Rabbit Stew",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_cooked",
+      "minecraft:is_food",
+      "minecraft:is_meat"
+    ]
   },
   {
     "id": 291,
@@ -4173,7 +4286,13 @@
       "iron_ingot"
     ],
     "maxDurability": 250,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:iron_tier",
+      "minecraft:is_shovel",
+      "minecraft:is_tool"
+    ]
   },
   {
     "id": 297,
@@ -4187,7 +4306,13 @@
       "iron_ingot"
     ],
     "maxDurability": 250,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:iron_tier",
+      "minecraft:is_pickaxe",
+      "minecraft:is_tool"
+    ]
   },
   {
     "id": 298,
@@ -4201,7 +4326,13 @@
       "iron_ingot"
     ],
     "maxDurability": 250,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:iron_tier",
+      "minecraft:is_axe",
+      "minecraft:is_tool"
+    ]
   },
   {
     "id": 299,
@@ -4230,7 +4361,10 @@
     "stackSize": 64,
     "name": "arrow",
     "displayName": "Arrow",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:arrow"
+    ]
   },
   {
     "id": 302,
@@ -4279,7 +4413,12 @@
       "iron_ingot"
     ],
     "maxDurability": 250,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:iron_tier",
+      "minecraft:is_sword",
+      "minecraft:is_tool"
+    ]
   },
   {
     "id": 308,
@@ -4293,7 +4432,12 @@
       "planks"
     ],
     "maxDurability": 59,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_sword",
+      "minecraft:is_tool",
+      "minecraft:wooden_tier"
+    ]
   },
   {
     "id": 309,
@@ -4307,7 +4451,13 @@
       "planks"
     ],
     "maxDurability": 59,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:is_shovel",
+      "minecraft:is_tool",
+      "minecraft:wooden_tier"
+    ]
   },
   {
     "id": 310,
@@ -4321,7 +4471,13 @@
       "planks"
     ],
     "maxDurability": 59,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:is_pickaxe",
+      "minecraft:is_tool",
+      "minecraft:wooden_tier"
+    ]
   },
   {
     "id": 311,
@@ -4335,7 +4491,13 @@
       "planks"
     ],
     "maxDurability": 59,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:is_axe",
+      "minecraft:is_tool",
+      "minecraft:wooden_tier"
+    ]
   },
   {
     "id": 312,
@@ -4349,7 +4511,12 @@
       "stone"
     ],
     "maxDurability": 131,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_sword",
+      "minecraft:is_tool",
+      "minecraft:stone_tier"
+    ]
   },
   {
     "id": 313,
@@ -4363,7 +4530,13 @@
       "stone"
     ],
     "maxDurability": 131,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:is_shovel",
+      "minecraft:is_tool",
+      "minecraft:stone_tier"
+    ]
   },
   {
     "id": 314,
@@ -4377,7 +4550,13 @@
       "stone"
     ],
     "maxDurability": 131,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:is_pickaxe",
+      "minecraft:is_tool",
+      "minecraft:stone_tier"
+    ]
   },
   {
     "id": 315,
@@ -4391,7 +4570,13 @@
       "stone"
     ],
     "maxDurability": 131,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:is_axe",
+      "minecraft:is_tool",
+      "minecraft:stone_tier"
+    ]
   },
   {
     "id": 316,
@@ -4405,7 +4590,12 @@
       "diamond"
     ],
     "maxDurability": 1561,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:diamond_tier",
+      "minecraft:is_sword",
+      "minecraft:is_tool"
+    ]
   },
   {
     "id": 317,
@@ -4419,7 +4609,13 @@
       "diamond"
     ],
     "maxDurability": 1561,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:diamond_tier",
+      "minecraft:digger",
+      "minecraft:is_shovel",
+      "minecraft:is_tool"
+    ]
   },
   {
     "id": 318,
@@ -4433,7 +4629,13 @@
       "diamond"
     ],
     "maxDurability": 1561,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:diamond_tier",
+      "minecraft:digger",
+      "minecraft:is_pickaxe",
+      "minecraft:is_tool"
+    ]
   },
   {
     "id": 319,
@@ -4447,7 +4649,13 @@
       "diamond"
     ],
     "maxDurability": 1561,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:diamond_tier",
+      "minecraft:digger",
+      "minecraft:is_axe",
+      "minecraft:is_tool"
+    ]
   },
   {
     "id": 320,
@@ -4475,7 +4683,12 @@
       "gold_ingot"
     ],
     "maxDurability": 32,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:golden_tier",
+      "minecraft:is_sword",
+      "minecraft:is_tool"
+    ]
   },
   {
     "id": 323,
@@ -4489,7 +4702,13 @@
       "gold_ingot"
     ],
     "maxDurability": 32,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:golden_tier",
+      "minecraft:is_shovel",
+      "minecraft:is_tool"
+    ]
   },
   {
     "id": 324,
@@ -4503,7 +4722,13 @@
       "gold_ingot"
     ],
     "maxDurability": 32,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:golden_tier",
+      "minecraft:is_pickaxe",
+      "minecraft:is_tool"
+    ]
   },
   {
     "id": 325,
@@ -4517,7 +4742,13 @@
       "gold_ingot"
     ],
     "maxDurability": 32,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:golden_tier",
+      "minecraft:is_axe",
+      "minecraft:is_tool"
+    ]
   },
   {
     "id": 326,
@@ -4552,7 +4783,13 @@
       "planks"
     ],
     "maxDurability": 59,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:is_hoe",
+      "minecraft:is_tool",
+      "minecraft:wooden_tier"
+    ]
   },
   {
     "id": 330,
@@ -4566,7 +4803,13 @@
       "stone"
     ],
     "maxDurability": 131,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:is_hoe",
+      "minecraft:is_tool",
+      "minecraft:stone_tier"
+    ]
   },
   {
     "id": 331,
@@ -4580,7 +4823,13 @@
       "iron_ingot"
     ],
     "maxDurability": 250,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:iron_tier",
+      "minecraft:is_hoe",
+      "minecraft:is_tool"
+    ]
   },
   {
     "id": 332,
@@ -4594,7 +4843,13 @@
       "diamond"
     ],
     "maxDurability": 1561,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:diamond_tier",
+      "minecraft:digger",
+      "minecraft:is_hoe",
+      "minecraft:is_tool"
+    ]
   },
   {
     "id": 333,
@@ -4608,7 +4863,13 @@
       "gold_ingot"
     ],
     "maxDurability": 32,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:golden_tier",
+      "minecraft:is_hoe",
+      "minecraft:is_tool"
+    ]
   },
   {
     "id": 334,
@@ -4629,7 +4890,11 @@
       "leather"
     ],
     "maxDurability": 55,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_armor",
+      "minecraft:leather_tier"
+    ]
   },
   {
     "id": 336,
@@ -4643,7 +4908,11 @@
       "leather"
     ],
     "maxDurability": 80,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_armor",
+      "minecraft:leather_tier"
+    ]
   },
   {
     "id": 337,
@@ -4657,7 +4926,11 @@
       "leather"
     ],
     "maxDurability": 75,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_armor",
+      "minecraft:leather_tier"
+    ]
   },
   {
     "id": 338,
@@ -4671,7 +4944,11 @@
       "leather"
     ],
     "maxDurability": 65,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_armor",
+      "minecraft:leather_tier"
+    ]
   },
   {
     "id": 339,
@@ -4685,7 +4962,11 @@
       "iron_ingot"
     ],
     "maxDurability": 165,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:chainmail_tier",
+      "minecraft:is_armor"
+    ]
   },
   {
     "id": 340,
@@ -4699,7 +4980,11 @@
       "iron_ingot"
     ],
     "maxDurability": 240,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:chainmail_tier",
+      "minecraft:is_armor"
+    ]
   },
   {
     "id": 341,
@@ -4713,7 +4998,11 @@
       "iron_ingot"
     ],
     "maxDurability": 225,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:chainmail_tier",
+      "minecraft:is_armor"
+    ]
   },
   {
     "id": 342,
@@ -4727,7 +5016,11 @@
       "iron_ingot"
     ],
     "maxDurability": 195,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:chainmail_tier",
+      "minecraft:is_armor"
+    ]
   },
   {
     "id": 343,
@@ -4741,7 +5034,11 @@
       "iron_ingot"
     ],
     "maxDurability": 165,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:iron_tier",
+      "minecraft:is_armor"
+    ]
   },
   {
     "id": 344,
@@ -4755,7 +5052,11 @@
       "iron_ingot"
     ],
     "maxDurability": 240,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:iron_tier",
+      "minecraft:is_armor"
+    ]
   },
   {
     "id": 345,
@@ -4769,7 +5070,11 @@
       "iron_ingot"
     ],
     "maxDurability": 225,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:iron_tier",
+      "minecraft:is_armor"
+    ]
   },
   {
     "id": 346,
@@ -4783,7 +5088,11 @@
       "iron_ingot"
     ],
     "maxDurability": 195,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:iron_tier",
+      "minecraft:is_armor"
+    ]
   },
   {
     "id": 347,
@@ -4797,7 +5106,11 @@
       "diamond"
     ],
     "maxDurability": 363,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:diamond_tier",
+      "minecraft:is_armor"
+    ]
   },
   {
     "id": 348,
@@ -4811,7 +5124,11 @@
       "diamond"
     ],
     "maxDurability": 528,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:diamond_tier",
+      "minecraft:is_armor"
+    ]
   },
   {
     "id": 349,
@@ -4825,7 +5142,11 @@
       "diamond"
     ],
     "maxDurability": 495,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:diamond_tier",
+      "minecraft:is_armor"
+    ]
   },
   {
     "id": 350,
@@ -4839,7 +5160,11 @@
       "diamond"
     ],
     "maxDurability": 429,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:diamond_tier",
+      "minecraft:is_armor"
+    ]
   },
   {
     "id": 351,
@@ -4853,7 +5178,11 @@
       "gold_ingot"
     ],
     "maxDurability": 77,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:golden_tier",
+      "minecraft:is_armor"
+    ]
   },
   {
     "id": 352,
@@ -4867,7 +5196,11 @@
       "gold_ingot"
     ],
     "maxDurability": 112,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:golden_tier",
+      "minecraft:is_armor"
+    ]
   },
   {
     "id": 353,
@@ -4881,7 +5214,11 @@
       "gold_ingot"
     ],
     "maxDurability": 105,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:golden_tier",
+      "minecraft:is_armor"
+    ]
   },
   {
     "id": 354,
@@ -4895,7 +5232,11 @@
       "gold_ingot"
     ],
     "maxDurability": 91,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:golden_tier",
+      "minecraft:is_armor"
+    ]
   },
   {
     "id": 355,
@@ -4923,21 +5264,30 @@
     "stackSize": 64,
     "name": "painting",
     "displayName": "Painting",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:hanging_actor"
+    ]
   },
   {
     "id": 358,
     "stackSize": 16,
     "name": "oak_sign",
     "displayName": "Oak Sign",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:sign"
+    ]
   },
   {
     "id": 359,
     "stackSize": 64,
     "name": "wooden_door",
     "displayName": "Oak Door",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:door"
+    ]
   },
   {
     "id": 360,
@@ -5000,7 +5350,10 @@
     "stackSize": 1,
     "name": "minecart",
     "displayName": "Minecart",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_minecart"
+    ]
   },
   {
     "id": 369,
@@ -5014,7 +5367,10 @@
     "stackSize": 64,
     "name": "iron_door",
     "displayName": "Iron Door",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:door"
+    ]
   },
   {
     "id": 371,
@@ -5035,42 +5391,60 @@
     "stackSize": 1,
     "name": "oak_boat",
     "displayName": "Oak Boat",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:boat"
+    ]
   },
   {
     "id": 374,
     "stackSize": 1,
     "name": "birch_boat",
     "displayName": "Birch Boat",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:boat"
+    ]
   },
   {
     "id": 375,
     "stackSize": 1,
     "name": "jungle_boat",
     "displayName": "Jungle Boat",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:boat"
+    ]
   },
   {
     "id": 376,
     "stackSize": 1,
     "name": "spruce_boat",
     "displayName": "Spruce Boat",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:boat"
+    ]
   },
   {
     "id": 377,
     "stackSize": 1,
     "name": "acacia_boat",
     "displayName": "Acacia Boat",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:boat"
+    ]
   },
   {
     "id": 378,
     "stackSize": 1,
     "name": "dark_oak_boat",
     "displayName": "Dark Oak Boat",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:boat"
+    ]
   },
   {
     "id": 379,
@@ -5136,7 +5510,10 @@
     "stackSize": 1,
     "name": "chest_minecart",
     "displayName": "Minecart with Chest",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_minecart"
+    ]
   },
   {
     "id": 388,
@@ -5469,455 +5846,650 @@
     "stackSize": 64,
     "name": "chicken_spawn_egg",
     "displayName": "Spawn Chicken",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 434,
     "stackSize": 64,
     "name": "cow_spawn_egg",
     "displayName": "Spawn Cow",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 435,
     "stackSize": 64,
     "name": "pig_spawn_egg",
     "displayName": "Spawn Pig",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 436,
     "stackSize": 64,
     "name": "sheep_spawn_egg",
     "displayName": "Spawn Sheep",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 437,
     "stackSize": 64,
     "name": "wolf_spawn_egg",
     "displayName": "Spawn Wolf",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 438,
     "stackSize": 64,
     "name": "mooshroom_spawn_egg",
     "displayName": "Spawn Mooshroom",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 439,
     "stackSize": 64,
     "name": "creeper_spawn_egg",
     "displayName": "Spawn Creeper",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 440,
     "stackSize": 64,
     "name": "enderman_spawn_egg",
     "displayName": "Spawn Enderman",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 441,
     "stackSize": 64,
     "name": "silverfish_spawn_egg",
     "displayName": "Spawn Silverfish",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 442,
     "stackSize": 64,
     "name": "skeleton_spawn_egg",
     "displayName": "Spawn Skeleton",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 443,
     "stackSize": 64,
     "name": "slime_spawn_egg",
     "displayName": "Spawn Slime",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 444,
     "stackSize": 64,
     "name": "spider_spawn_egg",
     "displayName": "Spawn Spider",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 445,
     "stackSize": 64,
     "name": "zombie_spawn_egg",
     "displayName": "Spawn Zombie",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 446,
     "stackSize": 64,
     "name": "zombie_pigman_spawn_egg",
     "displayName": "Spawn Zombified Piglin",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 447,
     "stackSize": 64,
     "name": "villager_spawn_egg",
     "displayName": "Spawn Villager",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 448,
     "stackSize": 64,
     "name": "squid_spawn_egg",
     "displayName": "Spawn Squid",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 449,
     "stackSize": 64,
     "name": "ocelot_spawn_egg",
     "displayName": "Spawn Ocelot",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 450,
     "stackSize": 64,
     "name": "witch_spawn_egg",
     "displayName": "Spawn Witch",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 451,
     "stackSize": 64,
     "name": "bat_spawn_egg",
     "displayName": "Spawn Bat",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 452,
     "stackSize": 64,
     "name": "ghast_spawn_egg",
     "displayName": "Spawn Ghast",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 453,
     "stackSize": 64,
     "name": "magma_cube_spawn_egg",
     "displayName": "Spawn Magma Cube",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 454,
     "stackSize": 64,
     "name": "blaze_spawn_egg",
     "displayName": "Spawn Blaze",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 455,
     "stackSize": 64,
     "name": "cave_spider_spawn_egg",
     "displayName": "Spawn Cave Spider",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 456,
     "stackSize": 64,
     "name": "horse_spawn_egg",
     "displayName": "Spawn Horse",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 457,
     "stackSize": 64,
     "name": "rabbit_spawn_egg",
     "displayName": "Spawn Rabbit",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 458,
     "stackSize": 64,
     "name": "endermite_spawn_egg",
     "displayName": "Spawn Endermite",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 459,
     "stackSize": 64,
     "name": "guardian_spawn_egg",
     "displayName": "Spawn Guardian",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 460,
     "stackSize": 64,
     "name": "stray_spawn_egg",
     "displayName": "Spawn Stray",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 461,
     "stackSize": 64,
     "name": "husk_spawn_egg",
     "displayName": "Spawn Husk",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 462,
     "stackSize": 64,
     "name": "wither_skeleton_spawn_egg",
     "displayName": "Spawn Wither Skeleton",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 463,
     "stackSize": 64,
     "name": "donkey_spawn_egg",
     "displayName": "Spawn Donkey",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 464,
     "stackSize": 64,
     "name": "mule_spawn_egg",
     "displayName": "Spawn Mule",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 465,
     "stackSize": 64,
     "name": "skeleton_horse_spawn_egg",
     "displayName": "Spawn Skeleton Horse",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 466,
     "stackSize": 64,
     "name": "zombie_horse_spawn_egg",
     "displayName": "Spawn Zombie Horse",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 467,
     "stackSize": 64,
     "name": "shulker_spawn_egg",
     "displayName": "Spawn Shulker",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 468,
     "stackSize": 64,
     "name": "npc_spawn_egg",
     "displayName": "Spawn NPC",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 469,
     "stackSize": 64,
     "name": "elder_guardian_spawn_egg",
     "displayName": "Spawn Elder Guardian",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 470,
     "stackSize": 64,
     "name": "polar_bear_spawn_egg",
     "displayName": "Spawn Polar Bear",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 471,
     "stackSize": 64,
     "name": "llama_spawn_egg",
     "displayName": "Spawn Llama",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 472,
     "stackSize": 64,
     "name": "vindicator_spawn_egg",
     "displayName": "Spawn Vindicator",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 473,
     "stackSize": 64,
     "name": "evoker_spawn_egg",
     "displayName": "Spawn Evoker",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 474,
     "stackSize": 64,
     "name": "vex_spawn_egg",
     "displayName": "Spawn Vex",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 475,
     "stackSize": 64,
     "name": "zombie_villager_spawn_egg",
     "displayName": "Spawn Zombie Villager",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 476,
     "stackSize": 64,
     "name": "parrot_spawn_egg",
     "displayName": "Spawn Parrot",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 477,
     "stackSize": 64,
     "name": "tropical_fish_spawn_egg",
     "displayName": "Spawn Tropical Fish",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 478,
     "stackSize": 64,
     "name": "cod_spawn_egg",
     "displayName": "Spawn Cod",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 479,
     "stackSize": 64,
     "name": "pufferfish_spawn_egg",
     "displayName": "Spawn Pufferfish",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 480,
     "stackSize": 64,
     "name": "salmon_spawn_egg",
     "displayName": "Spawn Salmon",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 481,
     "stackSize": 64,
     "name": "drowned_spawn_egg",
     "displayName": "Spawn Drowned",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 482,
     "stackSize": 64,
     "name": "dolphin_spawn_egg",
     "displayName": "Spawn Dolphin",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 483,
     "stackSize": 64,
     "name": "turtle_spawn_egg",
     "displayName": "Spawn Sea Turtle",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 484,
     "stackSize": 64,
     "name": "phantom_spawn_egg",
     "displayName": "Spawn Phantom",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 485,
     "stackSize": 64,
     "name": "agent_spawn_egg",
     "displayName": "Spawn Agent",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 486,
     "stackSize": 64,
     "name": "cat_spawn_egg",
     "displayName": "Spawn Cat",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 487,
     "stackSize": 64,
     "name": "panda_spawn_egg",
     "displayName": "Spawn Panda",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 488,
     "stackSize": 64,
     "name": "fox_spawn_egg",
     "displayName": "Spawn Fox",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 489,
     "stackSize": 64,
     "name": "pillager_spawn_egg",
     "displayName": "Spawn Pillager",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 490,
     "stackSize": 64,
     "name": "wandering_trader_spawn_egg",
     "displayName": "Spawn Wandering Trader",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 491,
     "stackSize": 64,
     "name": "ravager_spawn_egg",
     "displayName": "Spawn Ravager",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 492,
     "stackSize": 64,
     "name": "bee_spawn_egg",
     "displayName": "Spawn Bee",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 493,
     "stackSize": 64,
     "name": "strider_spawn_egg",
     "displayName": "Spawn Strider",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 494,
     "stackSize": 64,
     "name": "hoglin_spawn_egg",
     "displayName": "Spawn Hoglin",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 495,
     "stackSize": 64,
     "name": "piglin_spawn_egg",
     "displayName": "Spawn Piglin",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 496,
     "stackSize": 64,
     "name": "zoglin_spawn_egg",
     "displayName": "Spawn Zoglin",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 497,
     "stackSize": 64,
     "name": "piglin_brute_spawn_egg",
     "displayName": "Spawn Piglin Brute",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 498,
@@ -5938,14 +6510,20 @@
     "stackSize": 1,
     "name": "writable_book",
     "displayName": "Book & Quill",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:lectern_books"
+    ]
   },
   {
     "id": 501,
     "stackSize": 16,
     "name": "written_book",
     "displayName": "Written Book",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:lectern_books"
+    ]
   },
   {
     "id": 502,
@@ -6053,14 +6631,20 @@
     "stackSize": 1,
     "name": "tnt_minecart",
     "displayName": "Minecart with TNT",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_minecart"
+    ]
   },
   {
     "id": 516,
     "stackSize": 1,
     "name": "hopper_minecart",
     "displayName": "Minecart with Hopper",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_minecart"
+    ]
   },
   {
     "id": 517,
@@ -6088,112 +6672,160 @@
     "stackSize": 1,
     "name": "leather_horse_armor",
     "displayName": "Leather Horse Armor",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:horse_armor"
+    ]
   },
   {
     "id": 521,
     "stackSize": 1,
     "name": "iron_horse_armor",
     "displayName": "Iron Horse Armor",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:horse_armor"
+    ]
   },
   {
     "id": 522,
     "stackSize": 1,
     "name": "golden_horse_armor",
     "displayName": "Gold Horse Armor",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:horse_armor"
+    ]
   },
   {
     "id": 523,
     "stackSize": 1,
     "name": "diamond_horse_armor",
     "displayName": "Diamond Horse Armor",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:horse_armor"
+    ]
   },
   {
     "id": 524,
     "stackSize": 1,
     "name": "music_disc_13",
     "displayName": "Music Disc",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:music_disc"
+    ]
   },
   {
     "id": 525,
     "stackSize": 1,
     "name": "music_disc_cat",
     "displayName": "Music Disc",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:music_disc"
+    ]
   },
   {
     "id": 526,
     "stackSize": 1,
     "name": "music_disc_blocks",
     "displayName": "Music Disc",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:music_disc"
+    ]
   },
   {
     "id": 527,
     "stackSize": 1,
     "name": "music_disc_chirp",
     "displayName": "Music Disc",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:music_disc"
+    ]
   },
   {
     "id": 528,
     "stackSize": 1,
     "name": "music_disc_far",
     "displayName": "Music Disc",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:music_disc"
+    ]
   },
   {
     "id": 529,
     "stackSize": 1,
     "name": "music_disc_mall",
     "displayName": "Music Disc",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:music_disc"
+    ]
   },
   {
     "id": 530,
     "stackSize": 1,
     "name": "music_disc_mellohi",
     "displayName": "Music Disc",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:music_disc"
+    ]
   },
   {
     "id": 531,
     "stackSize": 1,
     "name": "music_disc_stal",
     "displayName": "Music Disc",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:music_disc"
+    ]
   },
   {
     "id": 532,
     "stackSize": 1,
     "name": "music_disc_strad",
     "displayName": "Music Disc",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:music_disc"
+    ]
   },
   {
     "id": 533,
     "stackSize": 1,
     "name": "music_disc_ward",
     "displayName": "Music Disc",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:music_disc"
+    ]
   },
   {
     "id": 534,
     "stackSize": 1,
     "name": "music_disc_11",
     "displayName": "Music Disc",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:music_disc"
+    ]
   },
   {
     "id": 535,
     "stackSize": 1,
     "name": "music_disc_wait",
     "displayName": "Music Disc",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:music_disc"
+    ]
   },
   {
     "id": 536,
@@ -6232,14 +6864,23 @@
     "stackSize": 64,
     "name": "mutton",
     "displayName": "Raw Mutton",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_food",
+      "minecraft:is_meat"
+    ]
   },
   {
     "id": 541,
     "stackSize": 64,
     "name": "cooked_mutton",
     "displayName": "Cooked Mutton",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_cooked",
+      "minecraft:is_food",
+      "minecraft:is_meat"
+    ]
   },
   {
     "id": 542,
@@ -6253,35 +6894,50 @@
     "stackSize": 64,
     "name": "spruce_door",
     "displayName": "Spruce Door",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:door"
+    ]
   },
   {
     "id": 544,
     "stackSize": 64,
     "name": "birch_door",
     "displayName": "Birch Door",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:door"
+    ]
   },
   {
     "id": 545,
     "stackSize": 64,
     "name": "jungle_door",
     "displayName": "Jungle Door",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:door"
+    ]
   },
   {
     "id": 546,
     "stackSize": 64,
     "name": "acacia_door",
     "displayName": "Acacia Door",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:door"
+    ]
   },
   {
     "id": 547,
     "stackSize": 64,
     "name": "dark_oak_door",
     "displayName": "Dark Oak Door",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:door"
+    ]
   },
   {
     "id": 548,
@@ -6323,7 +6979,10 @@
     "stackSize": 1,
     "name": "command_block_minecart",
     "displayName": "Minecart with Command Block",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_minecart"
+    ]
   },
   {
     "id": 554,
@@ -6337,7 +6996,10 @@
       "phantom_membrane"
     ],
     "maxDurability": 432,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_armor"
+    ]
   },
   {
     "id": 555,
@@ -6358,7 +7020,10 @@
     "stackSize": 16,
     "name": "banner",
     "displayName": "Black Banner",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:banner"
+    ]
   },
   {
     "id": 558,
@@ -6407,7 +7072,10 @@
       "scute"
     ],
     "maxDurability": 275,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_armor"
+    ]
   },
   {
     "id": 564,
@@ -6432,35 +7100,50 @@
     "stackSize": 16,
     "name": "spruce_sign",
     "displayName": "Spruce Sign",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:sign"
+    ]
   },
   {
     "id": 567,
     "stackSize": 16,
     "name": "birch_sign",
     "displayName": "Birch Sign",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:sign"
+    ]
   },
   {
     "id": 568,
     "stackSize": 16,
     "name": "jungle_sign",
     "displayName": "Jungle Sign",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:sign"
+    ]
   },
   {
     "id": 569,
     "stackSize": 16,
     "name": "acacia_sign",
     "displayName": "Acacia Sign",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:sign"
+    ]
   },
   {
     "id": 570,
     "stackSize": 16,
     "name": "dark_oak_sign",
     "displayName": "Dark Oak Sign",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:sign"
+    ]
   },
   {
     "id": 571,
@@ -6625,7 +7308,12 @@
       "netherite_ingot"
     ],
     "maxDurability": 2031,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_sword",
+      "minecraft:is_tool",
+      "minecraft:netherite_tier"
+    ]
   },
   {
     "id": 593,
@@ -6639,7 +7327,13 @@
       "netherite_ingot"
     ],
     "maxDurability": 2031,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:is_shovel",
+      "minecraft:is_tool",
+      "minecraft:netherite_tier"
+    ]
   },
   {
     "id": 594,
@@ -6653,7 +7347,13 @@
       "netherite_ingot"
     ],
     "maxDurability": 2031,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:is_pickaxe",
+      "minecraft:is_tool",
+      "minecraft:netherite_tier"
+    ]
   },
   {
     "id": 595,
@@ -6667,7 +7367,13 @@
       "netherite_ingot"
     ],
     "maxDurability": 2031,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:is_axe",
+      "minecraft:is_tool",
+      "minecraft:netherite_tier"
+    ]
   },
   {
     "id": 596,
@@ -6681,7 +7387,13 @@
       "netherite_ingot"
     ],
     "maxDurability": 2031,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:digger",
+      "minecraft:is_hoe",
+      "minecraft:is_tool",
+      "minecraft:netherite_tier"
+    ]
   },
   {
     "id": 597,
@@ -6695,7 +7407,11 @@
       "netherite_ingot"
     ],
     "maxDurability": 407,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_armor",
+      "minecraft:netherite_tier"
+    ]
   },
   {
     "id": 598,
@@ -6709,7 +7425,11 @@
       "netherite_ingot"
     ],
     "maxDurability": 592,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_armor",
+      "minecraft:netherite_tier"
+    ]
   },
   {
     "id": 599,
@@ -6723,7 +7443,11 @@
       "netherite_ingot"
     ],
     "maxDurability": 555,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_armor",
+      "minecraft:netherite_tier"
+    ]
   },
   {
     "id": 600,
@@ -6737,7 +7461,11 @@
       "netherite_ingot"
     ],
     "maxDurability": 481,
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:is_armor",
+      "minecraft:netherite_tier"
+    ]
   },
   {
     "id": 601,
@@ -6751,28 +7479,40 @@
     "stackSize": 16,
     "name": "crimson_sign",
     "displayName": "Crimson Sign",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:sign"
+    ]
   },
   {
     "id": 603,
     "stackSize": 16,
     "name": "warped_sign",
     "displayName": "Warped Sign",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:sign"
+    ]
   },
   {
     "id": 604,
     "stackSize": 64,
     "name": "crimson_door",
     "displayName": "Crimson Door",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:door"
+    ]
   },
   {
     "id": 605,
     "stackSize": 64,
     "name": "warped_door",
     "displayName": "Warped Door",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:door"
+    ]
   },
   {
     "id": 606,
@@ -6797,7 +7537,10 @@
     "stackSize": 1,
     "name": "music_disc_pigstep",
     "displayName": "Music Disc",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:music_disc"
+    ]
   },
   {
     "id": 609,
@@ -6839,7 +7582,10 @@
     "stackSize": 64,
     "name": "spawn_egg",
     "displayName": "Spawn Egg",
-    "componentBased": false
+    "componentBased": false,
+    "tags": [
+      "minecraft:spawn_egg"
+    ]
   },
   {
     "id": 615,

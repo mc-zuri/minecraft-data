@@ -1,0 +1,301 @@
+[
+  {
+    "name": "minecraft:banner_pattern",
+    "items": [
+      "creeper_banner_pattern",
+      "skull_banner_pattern",
+      "flower_banner_pattern",
+      "mojang_banner_pattern",
+      "field_masoned_banner_pattern",
+      "bordure_indented_banner_pattern",
+      "piglin_banner_pattern",
+      "globe_banner_pattern"
+    ]
+  },
+  {
+    "name": "minecraft:boat",
+    "items": [
+      "oak_boat",
+      "spruce_boat",
+      "birch_boat",
+      "jungle_boat",
+      "acacia_boat",
+      "dark_oak_boat",
+      "mangrove_boat",
+      "bamboo_raft",
+      "cherry_boat"
+    ]
+  },
+  {
+    "name": "minecraft:bucket",
+    "items": [
+      "bucket",
+      "milk_bucket",
+      "water_bucket",
+      "lava_bucket",
+      "cod_bucket",
+      "salmon_bucket",
+      "tropical_fish_bucket",
+      "pufferfish_bucket",
+      "powder_snow_bucket",
+      "axolotl_bucket",
+      "tadpole_bucket"
+    ]
+  },
+  {
+    "name": "minecraft:carpet",
+    "items": [
+      "white_carpet",
+      "orange_carpet",
+      "magenta_carpet",
+      "light_blue_carpet",
+      "yellow_carpet",
+      "lime_carpet",
+      "pink_carpet",
+      "gray_carpet",
+      "light_gray_carpet",
+      "cyan_carpet",
+      "purple_carpet",
+      "blue_carpet",
+      "brown_carpet",
+      "green_carpet",
+      "red_carpet",
+      "black_carpet"
+    ]
+  },
+  {
+    "name": "minecraft:chest_boat",
+    "items": [
+      "oak_chest_boat",
+      "spruce_chest_boat",
+      "birch_chest_boat",
+      "jungle_chest_boat",
+      "acacia_chest_boat",
+      "dark_oak_chest_boat",
+      "mangrove_chest_boat",
+      "bamboo_chest_raft",
+      "cherry_chest_boat"
+    ]
+  },
+  {
+    "name": "minecraft:coal",
+    "items": [
+      "coal",
+      "charcoal"
+    ]
+  },
+  {
+    "name": "minecraft:concrete",
+    "items": [
+      "white_concrete",
+      "orange_concrete",
+      "magenta_concrete",
+      "light_blue_concrete",
+      "yellow_concrete",
+      "lime_concrete",
+      "pink_concrete",
+      "gray_concrete",
+      "light_gray_concrete",
+      "cyan_concrete",
+      "purple_concrete",
+      "blue_concrete",
+      "brown_concrete",
+      "green_concrete",
+      "red_concrete",
+      "black_concrete"
+    ]
+  },
+  {
+    "name": "minecraft:coral",
+    "items": [
+      "tube_coral",
+      "brain_coral",
+      "bubble_coral",
+      "fire_coral",
+      "horn_coral",
+      "dead_tube_coral",
+      "dead_brain_coral",
+      "dead_bubble_coral",
+      "dead_fire_coral",
+      "dead_horn_coral"
+    ]
+  },
+  {
+    "name": "minecraft:dye",
+    "items": [
+      "ink_sac",
+      "red_dye",
+      "green_dye",
+      "cocoa_beans",
+      "lapis_lazuli",
+      "purple_dye",
+      "cyan_dye",
+      "light_gray_dye",
+      "gray_dye",
+      "pink_dye",
+      "lime_dye",
+      "yellow_dye",
+      "light_blue_dye",
+      "magenta_dye",
+      "orange_dye",
+      "bone_meal",
+      "black_dye",
+      "brown_dye",
+      "blue_dye",
+      "white_dye"
+    ]
+  },
+  {
+    "name": "minecraft:fence",
+    "items": [
+      "oak_fence",
+      "acacia_fence",
+      "birch_fence",
+      "dark_oak_fence",
+      "jungle_fence",
+      "spruce_fence"
+    ]
+  },
+  {
+    "name": "minecraft:log",
+    "items": [
+      "oak_log",
+      "spruce_log",
+      "birch_log",
+      "jungle_log"
+    ]
+  },
+  {
+    "name": "minecraft:log2",
+    "items": [
+      "acacia_log",
+      "dark_oak_log"
+    ]
+  },
+  {
+    "name": "minecraft:shulker_box",
+    "items": [
+      "white_shulker_box",
+      "orange_shulker_box",
+      "magenta_shulker_box",
+      "light_blue_shulker_box",
+      "yellow_shulker_box",
+      "lime_shulker_box",
+      "pink_shulker_box",
+      "gray_shulker_box",
+      "light_gray_shulker_box",
+      "cyan_shulker_box",
+      "purple_shulker_box",
+      "blue_shulker_box",
+      "brown_shulker_box",
+      "green_shulker_box",
+      "red_shulker_box",
+      "black_shulker_box"
+    ]
+  },
+  {
+    "name": "minecraft:spawn_egg",
+    "items": [
+      "chicken_spawn_egg",
+      "cow_spawn_egg",
+      "pig_spawn_egg",
+      "sheep_spawn_egg",
+      "wolf_spawn_egg",
+      "mooshroom_spawn_egg",
+      "creeper_spawn_egg",
+      "enderman_spawn_egg",
+      "silverfish_spawn_egg",
+      "skeleton_spawn_egg",
+      "slime_spawn_egg",
+      "spider_spawn_egg",
+      "zombie_spawn_egg",
+      "zombie_pigman_spawn_egg",
+      "villager_spawn_egg",
+      "squid_spawn_egg",
+      "ocelot_spawn_egg",
+      "witch_spawn_egg",
+      "bat_spawn_egg",
+      "ghast_spawn_egg",
+      "magma_cube_spawn_egg",
+      "blaze_spawn_egg",
+      "cave_spider_spawn_egg",
+      "horse_spawn_egg",
+      "rabbit_spawn_egg",
+      "endermite_spawn_egg",
+      "guardian_spawn_egg",
+      "stray_spawn_egg",
+      "husk_spawn_egg",
+      "wither_skeleton_spawn_egg",
+      "donkey_spawn_egg",
+      "mule_spawn_egg",
+      "skeleton_horse_spawn_egg",
+      "zombie_horse_spawn_egg",
+      "shulker_spawn_egg",
+      "npc_spawn_egg",
+      "elder_guardian_spawn_egg",
+      "polar_bear_spawn_egg",
+      "llama_spawn_egg",
+      "trader_llama_spawn_egg",
+      "vindicator_spawn_egg",
+      "evoker_spawn_egg",
+      "vex_spawn_egg",
+      "zombie_villager_spawn_egg",
+      "parrot_spawn_egg",
+      "tropical_fish_spawn_egg",
+      "cod_spawn_egg",
+      "pufferfish_spawn_egg",
+      "salmon_spawn_egg",
+      "drowned_spawn_egg",
+      "dolphin_spawn_egg",
+      "turtle_spawn_egg",
+      "phantom_spawn_egg",
+      "agent_spawn_egg",
+      "cat_spawn_egg",
+      "panda_spawn_egg",
+      "fox_spawn_egg",
+      "bee_spawn_egg",
+      "wandering_trader_spawn_egg",
+      "pillager_spawn_egg",
+      "ravager_spawn_egg",
+      "piglin_spawn_egg",
+      "piglin_brute_spawn_egg",
+      "hoglin_spawn_egg",
+      "zoglin_spawn_egg",
+      "strider_spawn_egg",
+      "goat_spawn_egg",
+      "axolotl_bucket",
+      "glow_squid_spawn_egg",
+      "iron_golem_spawn_egg",
+      "snow_golem_spawn_egg",
+      "ender_dragon_spawn_egg",
+      "wither_spawn_egg",
+      "frog_spawn_egg",
+      "tadpole_spawn_egg",
+      "allay_spawn_egg",
+      "warden_spawn_egg",
+      "camel_spawn_egg",
+      "sniffer_spawn_egg"
+    ]
+  },
+  {
+    "name": "minecraft:wool",
+    "items": [
+      "white_wool",
+      "orange_wool",
+      "magenta_wool",
+      "light_blue_wool",
+      "yellow_wool",
+      "lime_wool",
+      "pink_wool",
+      "gray_wool",
+      "light_gray_wool",
+      "cyan_wool",
+      "purple_wool",
+      "blue_wool",
+      "brown_wool",
+      "green_wool",
+      "red_wool",
+      "black_wool"
+    ]
+  }
+]
