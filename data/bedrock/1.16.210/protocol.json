@@ -1933,10 +1933,18 @@
         {
           "name": "verified",
           "type": [
-            "array",
+            "switch",
             {
-              "count": "records_count",
-              "type": "bool"
+              "compareTo": "type",
+              "fields": {
+                "add": [
+                  "array",
+                  {
+                    "count": "records_count",
+                    "type": "bool"
+                  }
+                ]
+              }
             }
           ]
         }
