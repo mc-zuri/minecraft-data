@@ -3256,7 +3256,8 @@ BiomeReplacementData:
    # ReplacementIndex is the index of the replacement.
    replacement_index: lu32
 
-EaseType: varint =>
+# From 1.26.60 an environment attribute transition sends its easing as a zigzag varint: the game refuses odd raw values
+EaseType_: =>
    - Linear
    - Spring
    - InQuad
@@ -3290,6 +3291,9 @@ EaseType: varint =>
    - OutElastic
    - InOutElastic
    - InverseLerp
+
+EaseType: varint => EaseType_
+EaseTypeZigzag32: zigzag32 => EaseType_
 
 ParameterKeyframeValue:
    # Time is the time of the keyframe.
@@ -3486,14 +3490,14 @@ EnvironmentAttributeData:
          to_attribute: AttributeData
          total_transition_ticks: varint
          current_transition_ticks: varint
-         ease_type: EaseType
+         ease_type: EaseTypeZigzag32
          clock_name: string
       if noise_transition:
          from_attribute: AttributeData
          to_attribute: AttributeData
          total_transition_ticks: varint
          current_transition_ticks: varint
-         ease_type: EaseType
+         ease_type: EaseTypeZigzag32
          clock_name: string
          local_transition_ticks: varint
          noise_name: string
