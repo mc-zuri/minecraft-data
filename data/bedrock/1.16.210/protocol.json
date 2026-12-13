@@ -917,7 +917,7 @@
         },
         {
           "name": "hotbar_slot",
-          "type": "varint"
+          "type": "zigzag32"
         },
         {
           "name": "held_item",
@@ -982,7 +982,7 @@
                             [
                               {
                                 "name": "inventory_id",
-                                "type": "varint"
+                                "type": "zigzag32"
                               }
                             ]
                           ],
@@ -1685,7 +1685,7 @@
         },
         {
           "name": "data",
-          "type": "string"
+          "type": "ByteArray"
         }
       ]
     ],
@@ -1752,7 +1752,7 @@
         },
         {
           "name": "premium",
-          "type": "string"
+          "type": "bool"
         },
         {
           "name": "persona",
@@ -1932,10 +1932,18 @@
         {
           "name": "verified",
           "type": [
-            "array",
+            "switch",
             {
-              "count": "records_count",
-              "type": "bool"
+              "compareTo": "type",
+              "fields": {
+                "add": [
+                  "array",
+                  {
+                    "count": "records_count",
+                    "type": "bool"
+                  }
+                ]
+              }
             }
           ]
         }
@@ -2153,7 +2161,7 @@
             },
             {
               "name": "option_id",
-              "type": "zigzag32"
+              "type": "varint"
             }
           ]
         ]
