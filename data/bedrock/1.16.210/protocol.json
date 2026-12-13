@@ -1220,7 +1220,7 @@
       [
         {
           "name": "stack_id",
-          "type": "varint"
+          "type": "zigzag32"
         },
         {
           "name": "item",
@@ -8026,7 +8026,25 @@
       [
         {
           "name": "items",
-          "type": "ItemStacks"
+          "type": [
+            "array",
+            {
+              "countType": "varint",
+              "type": [
+                "container",
+                [
+                  {
+                    "name": "stack_id",
+                    "type": "varint"
+                  },
+                  {
+                    "name": "item",
+                    "type": "Item"
+                  }
+                ]
+              ]
+            }
+          ]
         }
       ]
     ],
