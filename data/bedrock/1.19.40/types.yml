@@ -1856,9 +1856,9 @@ SoundType: varint =>
    - goat_bass_7
    - goat_bass_8
    - goat_bass_9
-   - _
-   - _
-   - _
+   - '423'
+   - '424'
+   - '425'
    - ImitateWarden
    - ListeningAngry
    - ItemGiven
@@ -1876,8 +1876,8 @@ SoundType: varint =>
    - ConvertToFrog
    - RecordPlaying
    - EnchantingTableUse
-   - _
-   - _
+   - '443'
+   - '444'
    - BundleDropContents
    - BundleInsert
    - BundleRemoveOne
