@@ -2954,7 +2954,7 @@
       "blocksB2J": "bedrock/1.26.30",
       "blocksJ2B": "bedrock/1.26.30",
       "proto": "bedrock/1.26.51",
-      "types": "bedrock/latest",
+      "types": "bedrock/1.26.51",
       "version": "bedrock/1.26.51",
       "language": "bedrock/1.21.70"
     },
@@ -2976,7 +2976,7 @@
       "blocksB2J": "bedrock/1.26.30",
       "blocksJ2B": "bedrock/1.26.30",
       "proto": "bedrock/1.26.60",
-      "types": "bedrock/latest",
+      "types": "bedrock/1.26.60",
       "version": "bedrock/1.26.60",
       "language": "bedrock/1.21.70"
     },
