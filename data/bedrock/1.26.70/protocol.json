@@ -16811,6 +16811,24 @@
           "type": "ServerSoundHandle"
         },
         {
+          "name": "event",
+          "type": [
+            "mapper",
+            {
+              "type": "varint",
+              "mappings": {
+                "0": "stop",
+                "1": "set_volume",
+                "2": "set_pitch",
+                "3": "fade",
+                "4": "seek_to",
+                "5": "pause",
+                "6": "resume"
+              }
+            }
+          ]
+        },
+        {
           "name": "type",
           "type": [
             "mapper",

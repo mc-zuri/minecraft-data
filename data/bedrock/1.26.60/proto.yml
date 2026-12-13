@@ -4681,6 +4681,15 @@ packet_clientbound_update_sound_data:
    !id: 0x15c
    !bound: client
    server_sound_handle: ServerSoundHandle
+   # The event is a variant: its index, then the event's own type byte, which has the same value.
+   event: varint =>
+      0: stop
+      1: set_volume
+      2: set_pitch
+      3: fade
+      4: seek_to
+      5: pause
+      6: resume
    type: u8 =>
       0: stop
       1: set_volume
