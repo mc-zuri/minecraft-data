@@ -4606,6 +4606,23 @@ packet_serverbound_pack_setting_change:
          if bool: bool
          if string: string
 
+# DataStoreSync, the server's data store updates. 1.21.130 replaces it with clientbound_data_store at the same ID.
+packet_data_store_sync:
+   !id: 0x14a
+   !bound: client
+   entries: []varint
+      type: varint =>
+         0: change
+         1: removal
+      _: type ?
+         if change:
+            name: string
+            property: string
+            update_count: lu32
+            new_value: DataStorePropertyValue
+         if removal:
+            name: string
+
 packet_graphics_override_parameter:
    !id: 0x14b
    !bound: client

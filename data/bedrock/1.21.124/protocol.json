@@ -5720,6 +5720,72 @@
         }
       }
     ],
+    "DataStorePropertyValue": [
+      "container",
+      [
+        {
+          "name": "type",
+          "type": [
+            "mapper",
+            {
+              "type": "li32",
+              "mappings": {
+                "0": "none",
+                "1": "bool",
+                "2": "int64",
+                "3": "double",
+                "4": "string",
+                "5": "list",
+                "6": "map"
+              }
+            }
+          ]
+        },
+        {
+          "name": "value",
+          "type": [
+            "switch",
+            {
+              "compareTo": "type",
+              "fields": {
+                "none": "void",
+                "bool": "bool",
+                "int64": "li64",
+                "double": "lf64",
+                "string": "string",
+                "list": [
+                  "array",
+                  {
+                    "countType": "varint",
+                    "type": "DataStorePropertyValue"
+                  }
+                ],
+                "map": [
+                  "array",
+                  {
+                    "countType": "varint",
+                    "type": "DataStoreMapEntry"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    ],
+    "DataStoreMapEntry": [
+      "container",
+      [
+        {
+          "name": "key",
+          "type": "string"
+        },
+        {
+          "name": "value",
+          "type": "DataStorePropertyValue"
+        }
+      ]
+    ],
     "mcpe_packet": [
       "container",
       [
@@ -5953,6 +6019,7 @@
                 "327": "clientbound_controls_scheme",
                 "328": "server_script_debug_drawer",
                 "329": "serverbound_pack_setting_change",
+                "330": "data_store_sync",
                 "331": "graphics_override_parameter"
               }
             }
@@ -6188,6 +6255,7 @@
                 "clientbound_controls_scheme": "packet_clientbound_controls_scheme",
                 "server_script_debug_drawer": "packet_server_script_debug_drawer",
                 "serverbound_pack_setting_change": "packet_serverbound_pack_setting_change",
+                "data_store_sync": "packet_data_store_sync",
                 "graphics_override_parameter": "packet_graphics_override_parameter"
               }
             }
@@ -14629,6 +14697,79 @@
                 ]
               }
             ]
+          ]
+        }
+      ]
+    ],
+    "packet_data_store_sync": [
+      "container",
+      [
+        {
+          "name": "entries",
+          "type": [
+            "array",
+            {
+              "countType": "varint",
+              "type": [
+                "container",
+                [
+                  {
+                    "name": "type",
+                    "type": [
+                      "mapper",
+                      {
+                        "type": "varint",
+                        "mappings": {
+                          "0": "change",
+                          "1": "removal"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "anon": true,
+                    "type": [
+                      "switch",
+                      {
+                        "compareTo": "type",
+                        "fields": {
+                          "change": [
+                            "container",
+                            [
+                              {
+                                "name": "name",
+                                "type": "string"
+                              },
+                              {
+                                "name": "property",
+                                "type": "string"
+                              },
+                              {
+                                "name": "update_count",
+                                "type": "lu32"
+                              },
+                              {
+                                "name": "new_value",
+                                "type": "DataStorePropertyValue"
+                              }
+                            ]
+                          ],
+                          "removal": [
+                            "container",
+                            [
+                              {
+                                "name": "name",
+                                "type": "string"
+                              }
+                            ]
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              ]
+            }
           ]
         }
       ]
