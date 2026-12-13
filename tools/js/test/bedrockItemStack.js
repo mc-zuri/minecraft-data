@@ -67,8 +67,8 @@ describe('Bedrock item stack wire values', () => {
       compiler.addTypesToCompile({ string: types.string, ...(types.ContainerSlotType ? { ContainerSlotType: types.ContainerSlotType } : {}), responses: types.ItemStackResponses })
       compiler.addTypes({ Read: { zigzag32: ['native', proto.types.zigzag32[0]] }, Write: { zigzag32: ['native', proto.types.zigzag32[1]] }, SizeOf: { zigzag32: ['native', proto.types.zigzag32[2]] } })
       const compiled = compiler.compileProtoDefSync()
-      const status = version === '1.16.201' ? { result: 1 } : { status: 'error' }
-      const success = version === '1.16.201' ? { result: 0 } : { status: 'ok' }
+      const status = version === '1.16.201' ? { result: 'error' } : { status: 'error' }
+      const success = version === '1.16.201' ? { result: 'ok' } : { status: 'ok' }
       const cases = [
         [[{ ...status, request_id: -1 }], '010101'],
         [[{ ...status, request_id: -65 }, { ...success, request_id: -3, containers: [] }], '02018101000500']
@@ -84,7 +84,7 @@ describe('Bedrock item stack wire values', () => {
   }
   // NetworkItemInstanceDescriptorData has the same four descriptor alternatives
   // as the adjacent auto-craft ingredient type (protocols 2168, 2169, 2193).
-  for (const version of ['1.26.40', '1.26.45', '1.26.51']) {
+  for (const version of ['1.26.40', '1.26.45', '1.26.51', '1.26.60', '1.26.70']) {
     it(`${version} covers every deprecated craft-result descriptor alternative`, () => {
       const { types } = require(`../../../data/bedrock/${version}/protocol.json`)
       const proto = stackProto(types)
@@ -121,7 +121,7 @@ describe('Bedrock item stack wire values', () => {
   }
   // The descriptor-based craft results still carry shield blocking ticks.
   // Gophertunnel StackRequestItem selects user data by "minecraft:shield".
-  for (const version of ['1.26.40', '1.26.45', '1.26.51']) {
+  for (const version of ['1.26.40', '1.26.45', '1.26.51', '1.26.60', '1.26.70']) {
     it(`${version} retains shield blocking ticks inside deprecated craft results`, () => {
       const { types } = require(`../../../data/bedrock/${version}/protocol.json`)
       const proto = stackProto(types)
@@ -199,7 +199,7 @@ describe('Bedrock item stack wire values', () => {
       const proto = stackProto(types)
       proto.addType('value', ['container', [...action(types, 'craft_grindstone_request')[1], { name: 'next', type: 'u8' }]])
       const value = { recipe_network_id: 300, times_crafted: 2, cost: 0, next: 6 }
-      const bytes = Buffer.from('ac02020006', 'hex')
+      const bytes = Buffer.from('d804020006', 'hex')
       assert.deepStrictEqual(proto.createPacketBuffer('value', value), bytes)
       assert.deepStrictEqual(proto.parsePacketBuffer('value', bytes).data, value)
     })
@@ -239,7 +239,7 @@ describe('Bedrock item stack wire values', () => {
   }
   // Bedrock::Safety::RedactableString (protocols 2168, 2169, 2193), and
   // gophertunnel 283a5a97: the redacted value has its own presence byte.
-  for (const version of ['1.26.40', '1.26.45', '1.26.51']) {
+  for (const version of ['1.26.40', '1.26.45', '1.26.51', '1.26.60', '1.26.70']) {
     it(`${version} preserves absent, empty and multibyte filtered response names`, () => {
       const { types } = require(`../../../data/bedrock/${version}/protocol.json`)
       const proto = new ProtoDef(false)
