@@ -2308,10 +2308,11 @@ packet_player_auth_input:
    # InputMode specifies the way that the client inputs data to the screen. It is one of the constants that
    # may be found above.
    input_mode: varint =>
-      0: mouse
-      1: touch
-      2: game_pad
-      3: motion_controller
+      0: unknown
+      1: mouse
+      2: touch
+      3: game_pad
+      4: motion_controller
    # PlayMode specifies the way that the player is playing. The values it holds, which are rather random,
    # may be found above.
    play_mode: varint =>

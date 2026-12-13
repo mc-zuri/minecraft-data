@@ -7568,10 +7568,11 @@
             {
               "type": "varint",
               "mappings": {
-                "0": "mouse",
-                "1": "touch",
-                "2": "game_pad",
-                "3": "motion_controller"
+                "0": "unknown",
+                "1": "mouse",
+                "2": "touch",
+                "3": "game_pad",
+                "4": "motion_controller"
               }
             }
           ]
