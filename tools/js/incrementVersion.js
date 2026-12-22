@@ -9,7 +9,7 @@ function getJSON (path) {
 }
 
 function writeJSON (path, data) {
-  fs.writeFileSync(path, JSON.stringify(data, null, 2), 'utf-8')
+  fs.writeFileSync(path, JSON.stringify(data, null, 2) + '\n', 'utf-8')
 }
 
 // Reads and updates the JSON after processing in callback
@@ -64,9 +64,12 @@ function updateProtocol (edition, version, protocolVersionNumber) {
       let latestVersionData
       for (const v in dataPaths[edition]) {
         const e = dataPaths[edition][v]
-        // if .proto points to latest, update it to the old version
+        // if .proto (and on bedrock .types) points to latest, update it to the old version
         if (e.proto === `${edition}/latest`) {
           e.proto = `${edition}/${oldProtoVersion}`
+        }
+        if (e.types === `${edition}/latest`) {
+          e.types = `${edition}/${oldProtoVersion}`
         }
         latestVersionData = structuredClone(e) // eslint-disable-line
       }
@@ -74,6 +77,9 @@ function updateProtocol (edition, version, protocolVersionNumber) {
         dataPaths[edition][version] = latestVersionData
       }
       latestVersionData.proto = `${edition}/latest`
+      if (latestVersionData.types) {
+        latestVersionData.types = `${edition}/latest`
+      }
       latestVersionData.protocol = `${edition}/${version}`
       latestVersionData.version = `${edition}/${version}`
     })
