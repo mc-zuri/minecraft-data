@@ -973,7 +973,7 @@
                     },
                     {
                       "name": "face",
-                      "type": "varint"
+                      "type": "zigzag32"
                     },
                     {
                       "name": "hotbar_slot",
