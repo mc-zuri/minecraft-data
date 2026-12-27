@@ -17031,7 +17031,7 @@
         },
         {
           "name": "recipe_index",
-          "type": "varint"
+          "type": "zigzag32"
         }
       ]
     ],

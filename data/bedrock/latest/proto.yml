@@ -4752,7 +4752,7 @@ packet_serverbound_stonecutter_set_recipe:
    !id: 0x162
    !bound: server
    container_id: u8
-   recipe_index: varint
+   recipe_index: zigzag32
 
 packet_clientbound_stonecutter_set_recipe:
    !id: 0x163
