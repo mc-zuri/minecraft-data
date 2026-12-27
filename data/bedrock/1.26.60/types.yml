@@ -3329,12 +3329,14 @@ DataStorePropertyValue:
       0: none
       1: bool
       2: int64
+      3: double
       4: string
       6: map
    value: type ?
       if none: void
       if bool: bool
       if int64: li64
+      if double: lf64
       if string: string
       if map: DataStoreMapEntry[]varint
 
@@ -3343,7 +3345,7 @@ DataStoreMapEntry:
    value: DataStorePropertyValue
 
 DataStoreChangeEntry:
-   change_type: lu32 =>
+   change_type: varint =>
       0: update
       1: change
       2: removal
@@ -3352,7 +3354,7 @@ DataStoreChangeEntry:
          name: string
          property: string
          path: string
-         data_type: lu32 =>
+         data_type: varint =>
             0: double
             1: bool
             2: string
