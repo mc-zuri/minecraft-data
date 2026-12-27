@@ -117,7 +117,7 @@ vec2f:
 MetadataDictionary: []varint
    # https://github.com/pmmp/PocketMine-MP/blob/stable/src/pocketmine/entity/Entity.php#L101
    key: varint =>
-      0: index
+      0: flags
       1: health #int (minecart/boat)
       2: variant #int
       3: color #byte
@@ -245,16 +245,128 @@ MetadataDictionary: []varint
       6: vec3i
       7: long
       8: vec3f
-   value: type?
-      if byte: i8
-      if short: li16
-      if int: zigzag32
-      if float: lf32
-      if string: string
-      if compound: nbt
-      if vec3i: vec3i
-      if long: zigzag64
-      if vec3f: vec3f
+   value: key ?
+      if flags: MetadataFlags1
+      if flags_extended: MetadataFlags2
+      default: type ?
+         if byte: i8
+         if short: li16
+         if int: zigzag32
+         if float: lf32
+         if string: string
+         if compound: nbt
+         if vec3i: vec3i
+         if long: zigzag64
+         if vec3f: vec3f
+
+MetadataFlags1: [ "bitflags", {
+   "type": "zigzag64",
+   "big": true,
+   "flags": [
+      "onfire",
+      "sneaking",
+      "riding",
+      "sprinting",
+      "action",
+      "invisible",
+      "tempted",
+      "inlove",
+      "saddled",
+      "powered",
+      "ignited",
+      "baby",
+      "converting",
+      "critical",
+      "can_show_nametag",
+      "always_show_nametag",
+      "no_ai",
+      "silent",
+      "wallclimbing",
+      "can_climb",
+      "swimmer",
+      "can_fly",
+      "walker",
+      "resting",
+      "sitting",
+      "angry",
+      "interested",
+      "charged",
+      "tamed",
+      "orphaned",
+      "leashed",
+      "sheared",
+      "gliding",
+      "elder",
+      "moving",
+      "breathing",
+      "chested",
+      "stackable",
+      "showbase",
+      "rearing",
+      "vibrating",
+      "idling",
+      "evoker_spell",
+      "charge_attack",
+      "wasd_controlled",
+      "can_power_jump",
+      "linger",
+      "has_collision",
+      "affected_by_gravity",
+      "fire_immune",
+      "dancing",
+      "enchanted",
+      "show_trident_rope",
+      "container_private",
+      "transforming",
+      "spin_attack",
+      "swimming",
+      "bribed",
+      "pregnant",
+      "laying_egg",
+      "rider_can_pick",
+      "transition_sitting",
+      "eating",
+      "laying_down"
+   ]
+}]
+
+MetadataFlags2: [ "bitflags", {
+   "type": "zigzag64",
+   "big": true,
+   "flags": [
+      "sneezing",
+      "trusting",
+      "rolling",
+      "scared",
+      "in_scaffolding",
+      "over_scaffolding",
+      "fall_through_scaffolding",
+      "blocking",
+      "transition_blocking",
+      "blocked_using_shield",
+      "blocked_using_damaged_shield",
+      "sleeping",
+      "wants_to_wake",
+      "trade_interest",
+      "door_breaker",
+      "breaking_obstruction",
+      "door_opener",
+      "illager_captain",
+      "stunned",
+      "roaring",
+      "delayed_attacking",
+      "avoiding_mobs",
+      "avoiding_block",
+      "facing_target_to_range_attack",
+      "hidden_when_invisible",
+      "is_in_ui",
+      "stalking",
+      "emoting",
+      "celebrating",
+      "admiring",
+      "celebrating_special"
+   ]
+}]
 
 Link:
    ridden_entity_id: zigzag64
