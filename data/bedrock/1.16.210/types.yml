@@ -645,7 +645,7 @@ Recipes: []varint
 SkinImage:
    width: li32
    height: li32
-   data: string
+   data: ByteArray
 
 Skin:
    skin_id: string

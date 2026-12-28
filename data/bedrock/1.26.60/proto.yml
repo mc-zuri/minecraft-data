@@ -1887,11 +1887,10 @@ packet_available_commands:
 # with enums that have a big amount of options. To illustrate, it can make
 # <false|true|yes|no> <$Name: bool>.
 CommandFlags: [ "bitfield", [
-   { "name": "unused", "size": 1, "signed": false },
-   { "name": "collapse_enum", "size": 1, "signed": false },
-   { "name": "has_semantic_constraint", "size": 1, "signed": false },
+   { "name": "unused", "size": 5, "signed": false },
    { "name": "as_chained_command", "size": 1, "signed": false },
-   { "name": "unknown2", "size": 4, "signed": false }, # 4 unused upper bits
+   { "name": "has_semantic_constraint", "size": 1, "signed": false },
+   { "name": "collapse_enum", "size": 1, "signed": false },
 ]]
 
 # enum_size_based_on_values_len: native
@@ -3526,12 +3525,13 @@ packet_filter_text_packet:
    from_server: bool
 
 # PrimitiveShapes is a packet sent by the server to instruct the client to render one or more shapes in the world.
-packet_primitive_shapes:
+packet_debug_renderer:
    !id: 0xa4
    !bound: client
-   shapes: PrimitiveShape[]varint
-
-
+   type: string
+   has_data: bool
+   data: has_data ?
+      if true: DebugMarkerData
 
 # Sent by the server to synchronize/update entity properties as NBT, an alternative to Set Entity Data.
 packet_sync_entity_property:
@@ -4439,19 +4439,18 @@ packet_player_video_capture:
 packet_player_update_entity_overrides:
    !id: 0x145
    !bound: client
-   # EntityRuntimeID is the runtime ID of the entity. The runtime ID is unique for each world session, and
-   # entities are generally identified in packets using this runtime ID.
-   runtime_id: varint64
+   # The persistent unique ID of the target entity.
+   entity_unique_id: zigzag64
    # PropertyIndex is the index of the property to modify. The index is unique for each property of an entity.
    property_index: varint
    # Type is the type of action to perform with the property. It is one of the constants above.
-   # As of 1.26.40 it is sent twice: once as an unsigned varint and once as the legacy byte.
+   # As of 1.26.40 the variant tag is followed by the action name string.
    type: varint =>
       - clear_all
       - remove
       - set_int
       - set_float
-   legacy_type: u8
+   type_name: string
    value: type ?
       # IntValue is the new integer value of the property. It is only used when Type is set to
       # PlayerUpdateEntityOverridesTypeInt.
@@ -4486,29 +4485,10 @@ packet_clientbound_controls_scheme:
       - player_relative_strafe
 
 # ServerScriptDebugDrawer instructs the client to render debug shapes for development visualisations.
-packet_server_script_debug_drawer:
+packet_primitive_shapes:
    !id: 0x148
-   !bound: server
-   shapes: []varint
-      network_id: varint64
-      shape_type?: u8 =>
-         - line
-         - box
-         - sphere
-         - circle
-         - text
-         - arrow
-      location?: vec3f
-      scale?: lf32
-      rotation?: vec3f
-      time_left?: lf32
-      color?: li32
-      text?: string
-      box_bound?: vec3f
-      line_end_location?: vec3f
-      arrow_head_length?: lf32
-      arrow_head_radius?: lf32
-      segment_count?: u8
+   !bound: client
+   shapes: PrimitiveShape[]varint
 
 # ServerBoundPackSettingChange
 packet_serverbound_pack_setting_change:
@@ -4540,9 +4520,9 @@ packet_graphics_override_parameter:
    float_value?: lf32
    vec3_value?: vec3f
    biome_identifier: string
+   player_id?: string
    parameter_type: GraphicsOverrideParameterType
    reset: bool
-   player_id?: string
 
 packet_serverbound_data_store:
    !id: 0x14c
@@ -4695,6 +4675,15 @@ packet_clientbound_update_sound_data:
    !id: 0x15c
    !bound: client
    server_sound_handle: ServerSoundHandle
+   # The event is a variant: its index, then the event's own type byte, which has the same value.
+   event: varint =>
+      0: stop
+      1: set_volume
+      2: set_pitch
+      3: fade
+      4: seek_to
+      5: pause
+      6: resume
    type: u8 =>
       0: stop
       1: set_volume

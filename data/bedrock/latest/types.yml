@@ -1393,31 +1393,13 @@ MapDecoration:
    - village_snowy
    - village_taiga
    - jungle_temple
-   - witch_hut =>
-   - marker_white
-   - marker_green
-   - marker_red
-   - marker_blue
-   - cross_white
-   - triangle_red
-   - square_white
-   - marker_sign
-   - marker_pink
-   - marker_orange
-   - marker_yellow
-   - marker_teal
-   - triangle_green
-   - small_square_white
-   - mansion
-   - monument
-   - no_draw
-   - village_desert
-   - village_plains
-   - village_savanna
-   - village_snowy
-   - village_taiga
-   - jungle_temple
    - witch_hut
+   - trial_chambers
+   - abandoned_camp
+   - buried_ancient_city
+   - buried_mineshaft
+   - desert_pyramid
+   - warm_ocean_ruins
    # Rotation is the rotation of the map decoration. It is byte due to the 16 fixed directions that the
    # map decoration may face.
    rotation: u8
@@ -1430,7 +1412,6 @@ MapDecoration:
    # Colour is the colour of the map decoration. Some map decoration types have a specific colour set
    # automatically, whereas others may be changed. As of 1.26.40 this is a little endian int.
    color_abgr: li32
-
 
 StructureBlockSettings:
    # PaletteName is the name of the palette used in the structure. Currently, it seems that this field is
@@ -3519,6 +3500,10 @@ PrimitiveShape:
       3: circle
       4: text
       5: arrow
+      6: cylinder
+      7: pyramid
+      8: ellipsoid
+      9: cone
    location?: vec3f
    scale?: lf32
    rotation?: vec3f
@@ -3527,14 +3512,28 @@ PrimitiveShape:
    color?: li32
    dimension_id?: zigzag32
    attached_to_entity_id?: zigzag64
-   extra_shape_data: type ?
-      if line: ShapeLine
-      if box: ShapeBox
-      if sphere: ShapeSphere
-      if circle: ShapeCircle
-      if text: ShapeText
+   extra_shape_data_type: varint =>
+      0: none
+      1: arrow
+      2: text
+      3: box
+      4: line
+      5: sphere
+      6: cylinder
+      7: pyramid
+      8: ellipsoid
+      9: cone
+   extra_shape_data: extra_shape_data_type ?
+      if none: void
       if arrow: ShapeArrow
-      default: void
+      if text: ShapeText
+      if box: ShapeBox
+      if line: ShapeLine
+      if sphere: ShapeSphere
+      if cylinder: ShapeCylinder
+      if pyramid: ShapePyramid
+      if ellipsoid: ShapeEllipsoid
+      if cone: ShapeCone
 
 ShapeLine:
    end_location: vec3f
@@ -3543,23 +3542,45 @@ ShapeBox:
    box_bound: vec3f
 
 ShapeSphere:
-   segment_count?: u8
+   segment_count: u8
 
 ShapeCircle:
    segment_count?: u8
 
 ShapeText:
    text: string
-   use_rotation?: bool
+   use_rotation: bool
    background_color?: li32
-   depth_test?: bool
-   show_backface?: bool
-   show_backface_text?: bool
+   line_gap_height: lf32
+   depth_test: bool
+   show_backface: bool
+   show_backface_text: bool
 
 ShapeArrow:
-   end_location: vec3f
-   arrow_head_length: lf32
-   arrow_head_radius: lf32
+   end_location?: vec3f
+   arrow_head_length?: lf32
+   arrow_head_radius?: lf32
+   segment_count?: u8
+
+ShapeCylinder:
+   radius_x: vec2f
+   radius_z: vec2f
+   height: lf32
+   segment_count: u8
+
+ShapePyramid:
+   width: lf32
+   depth?: lf32
+   height: lf32
+
+ShapeEllipsoid:
+   radii: vec3f
+   segments_per_axis: u8
+
+ShapeCone:
+   radii: vec2f
+   height: lf32
+   segment_count: u8
 
 PartyInfo:
    party_id: string
