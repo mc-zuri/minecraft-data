@@ -21,8 +21,6 @@ nbt: native                                           # NBT
 lnbt: native
 nbtLoop: native
 enum_size_based_on_values_len: native                 # Packet-specific custom logic  
-MapInfo: native
-
 # load the packet map file
 !import: packet_map.yml
 
@@ -109,8 +107,11 @@ packet_disconnect:
    # Specifies if the disconnection screen should be hidden when the client is disconnected, 
    # meaning it will be sent directly to the main menu.
    hide_disconnect_reason: bool
-   # An optional message to show when disconnected.
-   message: string
+   _: hide_disconnect_reason ?
+      if true: void
+      default:
+         # An optional message to show when disconnected.
+         message: string
 
 
 packet_resource_packs_info:
@@ -528,7 +529,7 @@ packet_add_painting:
    !bound: client
    entity_id_self: zigzag64
    runtime_entity_id: varint
-   coordinates: BlockCoordinates
+   coordinates: vec3f
    direction: zigzag32
    title: string
 
@@ -833,7 +834,8 @@ packet_player_action:
 packet_hurt_armor:
    !id: 0x26
    !bound: client
-   health: zigzag32
+   cause: zigzag32
+   damage: zigzag32
 
 packet_set_entity_data:
    !id: 0x27
@@ -1029,6 +1031,14 @@ packet_crafting_event:
 packet_gui_data_pick_item:
    !id: 0x36
    !bound: client
+   # ItemName is the name of the item that shows up in the top part of the popup that shows up when
+   # selecting an item. It is shown as if an item was selected by the player itself.
+   item_name: string
+   # ItemEffects is the line under the ItemName, where the effects of the item are usually situated.
+   item_effects: string
+   # HotBarSlot is the hot bar slot to be selected/picked. This does not currently work, so it does not
+   # matter what number this is.
+   hotbar_slot: li32
 
 # AdventureSettings is sent by the server to update game-play related features, in particular permissions to
 # access these features for the client. It includes allowing the player to fly, build and mine, and attack
@@ -1218,10 +1228,69 @@ packet_spawn_experience_orb:
    position: vec3f
    count: zigzag32
 
+UpdateMapFlags: [ "bitflags", {
+   "type": "varint",
+   "flags": [
+      "void",
+      "texture",
+      "decoration",
+      "initialisation"
+   ]
+}]
+
 packet_clientbound_map_item_data:
    !id: 0x43
    !bound: client
-   mapinfo: MapInfo
+   # MapID is the unique identifier that represents the map that is updated over network. It remains
+   # consistent across sessions.
+   map_id: zigzag64
+   # UpdateFlags is a combination of flags found above that indicate what parts of the map should be updated
+   # client-side.
+   update_flags: UpdateMapFlags
+   # Dimension is the dimension of the map that should be updated, for example the overworld (0), the nether
+   # (1) or the end (2).
+   dimension: u8
+   # LockedMap specifies if the map that was updated was a locked map, which may be done using a cartography
+   # table.
+   locked: bool
+   # The following fields apply only for the MapUpdateFlagInitialisation.
+   # MapsIncludedIn holds an array of map IDs that the map updated is included in. This has to do with the
+   # scale of the map: Each map holds its own map ID and all map IDs of maps that include this map and have
+   # a bigger scale. This means that a scale 0 map will have 5 map IDs in this slice, whereas a scale 4 map
+   # will have only 1 (its own).
+   # The actual use of this field remains unknown.
+   included_in: update_flags.initialisation ?
+      if true: zigzag64[]varint
+   # Scale is the scale of the map as it is shown in-game. It is written when any of the MapUpdateFlags are
+   # set to the UpdateFlags field.
+   scale: update_flags.initialisation || update_flags.decoration || update_flags.texture ?
+      if true: u8
+   # The following fields apply only for the MapUpdateFlagDecoration.
+   # TrackedObjects is a list of tracked objects on the map, which may either be entities or blocks. The
+   # client makes sure these tracked objects are actually tracked. (position updated etc.)
+   tracked: update_flags.decoration ?
+      if true:
+         objects: TrackedObject[]varint
+         decorations: MapDecoration[]varint
+   # Updates to the map contents itself (texture)
+   texture: update_flags.texture ?
+      if true:
+         # Width is the width of the texture area that was updated. The width may be a subset of the total width
+         # of the map.
+         width: zigzag32
+         # Height is the height of the texture area that was updated. The height may be a subset of the total
+         # height of the map
+         height: zigzag32
+         # XOffset is the X offset in pixels at which the updated texture area starts. From this X, the updated
+         # texture will extend exactly Width pixels to the right.
+         x_offset: zigzag32
+         # YOffset is the Y offset in pixels at which the updated texture area starts. From this Y, the updated
+         # texture will extend exactly Height pixels up.
+         y_offset: zigzag32
+         # Pixels is a list of pixel colours for the new texture of the map. It is indexed as Pixels[y][x], with
+         # the length of the outer slice having to be exactly Height long and the inner slices exactly Width long.
+         # To access this array, use $width * y + x
+         pixels: varint[]varint
 
 packet_map_info_request:
    !id: 0x44
@@ -1287,8 +1356,13 @@ packet_boss_event:
       if show_bar:
          title: string
          bar_progress: lf32
+         darkness_factor: li16
+         color: varint
+         overlay: varint
       if update_properties:
          darkness_factor: li16
+         color: varint
+         overlay: varint
       if texture:
          color: varint
          overlay: varint
@@ -1543,7 +1617,7 @@ packet_update_equipment:
    window_type: WindowType
    # Size is the size of the horse inventory that should be opened. A bigger size does, in fact, change the
    # amount of slots displayed.
-   size: u8
+   size: zigzag32
    # EntityUniqueID is the unique ID of the entity whose equipment was 'updated' to the player. It is
    # typically the horse entity that had its inventory opened.
    entity_id: zigzag64
@@ -1729,7 +1803,7 @@ packet_photo_transfer:
    !id: 0x63
    !bound: server
    file_name: string
-   image_data: string
+   image_data: ByteArray
    unknown2: string
 
 packet_modal_form_request:
@@ -2033,10 +2107,15 @@ packet_client_cache_status:
 packet_on_screen_texture_animation:
    !id: 0x82
    !bound: client
+   # AnimationType is the type of the animation to show. The packet provides no further extra data to allow
+   # modifying the duration or other properties of the animation.
+   animation_type: lu32
 
 packet_map_create_locked_copy:
    !id: 0x83
    !bound: client
+   original_map_id: zigzag64
+   new_map_id: zigzag64
 
 packet_structure_template_data_export_request:
    !id: 0x84
@@ -2326,7 +2405,7 @@ packet_player_armor_damage:
       if true: zigzag32
    leggings_damage: type.legs ?
       if true: zigzag32
-   boots_damage: types.feet ?
+   boots_damage: type.feet ?
       if true: zigzag32
 
 ArmorDamageType: [ "bitflags",

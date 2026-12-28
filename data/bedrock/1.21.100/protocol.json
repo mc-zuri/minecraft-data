@@ -870,30 +870,28 @@
               "type": [
                 "switch",
                 {
-                  "compareTo": "key",
+                  "compareTo": "type",
                   "fields": {
-                    "flags": "MetadataFlags1",
-                    "flags_extended": "MetadataFlags2",
-                    "seat_third_person_camera_radius": "lf32",
-                    "seat_camera_relax_distance_smoothing": "lf32"
-                  },
-                  "default": [
-                    "switch",
-                    {
-                      "compareTo": "type",
-                      "fields": {
-                        "byte": "i8",
-                        "short": "li16",
-                        "int": "zigzag32",
-                        "float": "lf32",
-                        "string": "string",
-                        "compound": "nbt",
-                        "vec3i": "vec3i",
-                        "long": "zigzag64",
-                        "vec3f": "vec3f"
+                    "byte": "i8",
+                    "short": "li16",
+                    "int": "zigzag32",
+                    "float": "lf32",
+                    "string": "string",
+                    "compound": "nbt",
+                    "vec3i": "vec3i",
+                    "long": [
+                      "switch",
+                      {
+                        "compareTo": "key",
+                        "fields": {
+                          "flags": "MetadataFlags1",
+                          "flags_extended": "MetadataFlags2"
+                        },
+                        "default": "zigzag64"
                       }
-                    }
-                  ]
+                    ],
+                    "vec3f": "vec3f"
+                  }
                 }
               ]
             }
@@ -970,8 +968,7 @@
           "laying_egg",
           "rider_can_pick",
           "transition_sitting",
-          "eating",
-          "laying_down"
+          "eating"
         ]
       }
     ],
@@ -981,6 +978,7 @@
         "type": "zigzag64",
         "big": true,
         "flags": [
+          "laying_down",
           "sneezing",
           "trusting",
           "rolling",
@@ -2715,6 +2713,8 @@
                       {
                         "compareTo": "type_id",
                         "fields": {
+                          "place_in_container": "void",
+                          "take_out_container": "void",
                           "take": [
                             "container",
                             [
@@ -2733,40 +2733,6 @@
                             ]
                           ],
                           "place": [
-                            "container",
-                            [
-                              {
-                                "name": "count",
-                                "type": "u8"
-                              },
-                              {
-                                "name": "source",
-                                "type": "StackRequestSlotInfo"
-                              },
-                              {
-                                "name": "destination",
-                                "type": "StackRequestSlotInfo"
-                              }
-                            ]
-                          ],
-                          "place_in_container": [
-                            "container",
-                            [
-                              {
-                                "name": "count",
-                                "type": "u8"
-                              },
-                              {
-                                "name": "source",
-                                "type": "StackRequestSlotInfo"
-                              },
-                              {
-                                "name": "destination",
-                                "type": "StackRequestSlotInfo"
-                              }
-                            ]
-                          ],
-                          "take_out_container": [
                             "container",
                             [
                               {
@@ -3513,6 +3479,18 @@
         }
       }
     ],
+    "PermissionLevelZigzag32": [
+      "mapper",
+      {
+        "type": "zigzag32",
+        "mappings": {
+          "0": "visitor",
+          "1": "member",
+          "2": "operator",
+          "3": "custom"
+        }
+      }
+    ],
     "CommandPermissionLevel": [
       "mapper",
       {
@@ -3555,6 +3533,7 @@
           "122": "hotbar",
           "123": "fixed_inventory",
           "124": "ui",
+          "125": "registry",
           "-100": "drop_contents",
           "-24": "beacon",
           "-23": "trading_output",
@@ -3590,6 +3569,24 @@
           "122": "hotbar",
           "123": "fixed_inventory",
           "124": "ui",
+          "125": "registry",
+          "4294967196": "drop_contents",
+          "4294967272": "beacon",
+          "4294967273": "trading_output",
+          "4294967274": "trading_use_inputs",
+          "4294967275": "trading_input_2",
+          "4294967276": "trading_input_1",
+          "4294967279": "enchant_output",
+          "4294967280": "enchant_material",
+          "4294967281": "enchant_input",
+          "4294967283": "anvil_output",
+          "4294967284": "anvil_result",
+          "4294967285": "anvil_material",
+          "4294967286": "container_input",
+          "4294967291": "crafting_use_ingredient",
+          "4294967292": "crafting_result",
+          "4294967293": "crafting_remove_ingredient",
+          "4294967294": "crafting_add_ingredient",
           "-100": "drop_contents",
           "-24": "beacon",
           "-23": "trading_output",
@@ -3607,7 +3604,8 @@
           "-4": "crafting_result",
           "-3": "crafting_remove_ingredient",
           "-2": "crafting_add_ingredient",
-          "-1": "none"
+          "-1": "none",
+          "4294967295": "none"
         }
       }
     ],
@@ -3625,6 +3623,7 @@
           "122": "hotbar",
           "123": "fixed_inventory",
           "124": "ui",
+          "125": "registry",
           "-100": "drop_contents",
           "-24": "beacon",
           "-23": "trading_output",
@@ -4194,9 +4193,9 @@
           "420": "goat_bass_7",
           "421": "goat_bass_8",
           "422": "goat_bass_9",
-          "423": "_",
-          "424": "_",
-          "425": "_",
+          "423": "423",
+          "424": "424",
+          "425": "425",
           "426": "ImitateWarden",
           "427": "ListeningAngry",
           "428": "ItemGiven",
@@ -4281,56 +4280,59 @@
           "507": "vault_deactivate",
           "508": "hurt_reduced",
           "509": "wind_charge_burst",
-          "510": "imitate_drowned",
-          "511": "imitate_creaking",
-          "512": "bundle_insert_failed",
-          "513": "sponge_absorb",
-          "514": "_",
-          "515": "block_creaking_heart_trail",
-          "516": "creaking_heart_spawn",
-          "517": "activate",
-          "518": "deactivate",
-          "519": "freeze",
-          "520": "unfreeze",
-          "521": "open",
-          "522": "open_long",
-          "523": "close",
-          "524": "close_long",
-          "525": "imitate_phantom",
-          "526": "imitate_zoglin",
-          "527": "imitate_guardian",
-          "528": "imitate_ravager",
-          "529": "imitate_pillager",
-          "530": "place_in_water",
-          "531": "state_change",
-          "532": "imitate_happy_ghast",
-          "533": "unique_generic",
-          "534": "record_tears",
-          "535": "the_end_light_flash",
-          "536": "lead_leash",
-          "537": "lead_unleash",
-          "538": "lead_break",
-          "539": "unsaddle",
-          "540": "equip_copper",
-          "541": "armor_crack_wolf",
-          "542": "armor_break_wolf",
-          "543": "armor_repair_wolf",
-          "544": "mace_smash_air",
-          "545": "mace_smash_ground",
-          "546": "trail_spawner_charge_activate",
-          "547": "trail_spawner_ambient_ominous",
-          "548": "ominous_item_spawner_spawn_item",
-          "549": "ominous_bottle_end_use",
-          "550": "mace_smash_heavy_ground",
-          "551": "ominous_item_spawner_spawn_item_begin",
-          "552": "_",
-          "553": "apply_effect_bad_omen",
-          "554": "apply_effect_raid_omen",
-          "555": "apply_effect_trial_omen",
-          "556": "ominous_item_spawner_about_to_spawn_item",
-          "557": "record_creator",
-          "558": "record_creator_music_box",
-          "559": "record_precipice"
+          "510": "imitate_bogged",
+          "511": "wolf_armor_crack",
+          "512": "wolf_armor_break",
+          "513": "wolf_armor_repair",
+          "514": "mace_smash_air",
+          "515": "mace_smash_ground",
+          "516": "trial_spawner_charge_activate",
+          "517": "trial_spawner_ambient_ominous",
+          "518": "ominous_item_spawner_spawn_item",
+          "519": "ominous_bottle_end_use",
+          "520": "mace_heavy_smash_ground",
+          "521": "ominous_item_spawner_spawn_item_begin",
+          "522": "522",
+          "523": "apply_effect_bad_omen",
+          "524": "apply_effect_raid_omen",
+          "525": "apply_effect_trial_omen",
+          "526": "ominous_item_spawner_about_to_spawn_item",
+          "527": "record_creator",
+          "528": "record_creator_music_box",
+          "529": "record_precipice",
+          "530": "vault_reject_rewarded_player",
+          "531": "imitate_drowned",
+          "532": "imitate_creaking",
+          "533": "bundle_insert_fail",
+          "534": "sponge_absorb",
+          "535": "535",
+          "536": "creaking_heart_trail",
+          "537": "creaking_heart_spawn",
+          "538": "activate",
+          "539": "deactivate",
+          "540": "freeze",
+          "541": "unfreeze",
+          "542": "open",
+          "543": "open_long",
+          "544": "close",
+          "545": "close_long",
+          "546": "imitate_phantom",
+          "547": "imitate_zoglin",
+          "548": "imitate_guardian",
+          "549": "imitate_ravager",
+          "550": "imitate_pillager",
+          "551": "place_in_water",
+          "552": "state_change",
+          "553": "imitate_happy_ghast",
+          "554": "unequip_generic",
+          "555": "record_tears",
+          "556": "the_end_light_flash",
+          "557": "lead_leash",
+          "558": "lead_unleash",
+          "559": "lead_break",
+          "560": "unsaddle",
+          "561": "equip_copper",
+          "562": "record_lava_chicken"
         }
       }
     ],
@@ -4841,8 +4843,9 @@
           "117": "deep_link_trying_to_open_demo_world_while_signed_in",
           "118": "async_join_task_denied",
           "119": "realms_timeline_required",
-          "120": "guest_withough_host",
-          "121": "failed_to_join_experience"
+          "120": "guest_without_host",
+          "121": "failed_to_join_experience",
+          "122": "nethernet_data_channel_closed"
         }
       }
     ],
@@ -4868,6 +4871,7 @@
         "type": "zigzag32",
         "mappings": {
           "0": "GLIDE_BOOST",
+          "1": "DOLPHIN_BOOST",
           "-1": "invalid"
         }
       }
@@ -6629,7 +6633,7 @@
         },
         {
           "name": "permission_level",
-          "type": "PermissionLevel"
+          "type": "PermissionLevelZigzag32"
         },
         {
           "name": "server_chunk_tick_range",
@@ -7510,6 +7514,7 @@
                 "14": "fish_hook_tease",
                 "15": "squid_ink_cloud",
                 "16": "zombie_villager_cure",
+                "17": "play_ambient",
                 "18": "respawn",
                 "19": "iron_golem_offer_flower",
                 "20": "iron_golem_withdraw_flower",
@@ -7802,7 +7807,7 @@
         },
         {
           "name": "armor_slots",
-          "type": "zigzag64"
+          "type": "varint64"
         }
       ]
     ],
@@ -8301,6 +8306,7 @@
             {
               "compareTo": "sub_chunk_count",
               "fields": {
+                "4294967294": "lu16",
                 "-2": "lu16"
               }
             }
@@ -9252,7 +9258,7 @@
         },
         {
           "name": "version",
-          "type": "varint"
+          "type": "zigzag32"
         }
       ]
     ],
@@ -9475,7 +9481,7 @@
         },
         {
           "name": "size",
-          "type": "u8"
+          "type": "zigzag32"
         },
         {
           "name": "entity_id",
@@ -10002,7 +10008,7 @@
         },
         {
           "name": "image_data",
-          "type": "string"
+          "type": "ByteArray"
         },
         {
           "name": "book_id",
@@ -10828,8 +10834,7 @@
               "mappings": {
                 "1": "export_from_save",
                 "2": "export_from_load",
-                "3": "query_saved_structure",
-                "4": "import_from_save"
+                "3": "query_saved_structure"
               }
             }
           ]
@@ -10867,8 +10872,7 @@
               "type": "u8",
               "mappings": {
                 "1": "export",
-                "2": "query",
-                "3": "import"
+                "2": "query"
               }
             }
           ]
@@ -10979,7 +10983,15 @@
                     },
                     {
                       "name": "can_modify_blocks",
-                      "type": "bool"
+                      "type": [
+                        "switch",
+                        {
+                          "compareTo": "has",
+                          "fields": {
+                            "true": "bool"
+                          }
+                        }
+                      ]
                     }
                   ]
                 ]
@@ -11021,10 +11033,6 @@
                 "true": [
                   "container",
                   [
-                    {
-                      "name": "has",
-                      "type": "bool"
-                    },
                     {
                       "name": "url",
                       "type": "string"
@@ -11176,7 +11184,8 @@
               "type": "lu16",
               "mappings": {
                 "0": "deflate",
-                "1": "snappy"
+                "1": "snappy",
+                "65535": "none"
               }
             }
           ]
@@ -12124,7 +12133,7 @@
       [
         {
           "name": "runtime_id",
-          "type": "varint64"
+          "type": "varint"
         },
         {
           "name": "nbt",
@@ -12169,7 +12178,11 @@
       [
         {
           "name": "entity_id",
-          "type": "varint64"
+          "type": "varint"
+        },
+        {
+          "name": "dimension",
+          "type": "zigzag32"
         }
       ]
     ],
@@ -12205,7 +12218,7 @@
           "type": [
             "mapper",
             {
-              "type": "varint",
+              "type": "zigzag32",
               "mappings": {
                 "0": "open",
                 "1": "close"
@@ -12718,7 +12731,7 @@
           "type": [
             "mapper",
             {
-              "type": "zigzag32",
+              "type": "li32",
               "mappings": {
                 "0": "none",
                 "1": "attack",
@@ -12860,7 +12873,7 @@
         },
         {
           "name": "permission_level",
-          "type": "PermissionLevel"
+          "type": "PermissionLevelZigzag32"
         },
         {
           "name": "requested_permissions",
@@ -13589,7 +13602,7 @@
           "type": [
             "mapper",
             {
-              "type": "varint",
+              "type": "zigzag32",
               "mappings": {
                 "0": "hide",
                 "1": "reset"
@@ -13602,7 +13615,7 @@
     "Element": [
       "mapper",
       {
-        "type": "varint",
+        "type": "zigzag32",
         "mappings": {
           "0": "PaperDoll",
           "1": "Armour",

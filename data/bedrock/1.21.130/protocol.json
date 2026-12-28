@@ -904,30 +904,28 @@
               "type": [
                 "switch",
                 {
-                  "compareTo": "key",
+                  "compareTo": "type",
                   "fields": {
-                    "flags": "MetadataFlags1",
-                    "flags_extended": "MetadataFlags2",
-                    "seat_third_person_camera_radius": "lf32",
-                    "seat_camera_relax_distance_smoothing": "lf32"
-                  },
-                  "default": [
-                    "switch",
-                    {
-                      "compareTo": "type",
-                      "fields": {
-                        "byte": "i8",
-                        "short": "li16",
-                        "int": "zigzag32",
-                        "float": "lf32",
-                        "string": "string",
-                        "compound": "nbt",
-                        "vec3i": "vec3i",
-                        "long": "zigzag64",
-                        "vec3f": "vec3f"
+                    "byte": "i8",
+                    "short": "li16",
+                    "int": "zigzag32",
+                    "float": "lf32",
+                    "string": "string",
+                    "compound": "nbt",
+                    "vec3i": "vec3i",
+                    "long": [
+                      "switch",
+                      {
+                        "compareTo": "key",
+                        "fields": {
+                          "flags": "MetadataFlags1",
+                          "flags_extended": "MetadataFlags2"
+                        },
+                        "default": "zigzag64"
                       }
-                    }
-                  ]
+                    ],
+                    "vec3f": "vec3f"
+                  }
                 }
               ]
             }
@@ -1004,8 +1002,7 @@
           "laying_egg",
           "rider_can_pick",
           "transition_sitting",
-          "eating",
-          "laying_down"
+          "eating"
         ]
       }
     ],
@@ -1015,6 +1012,7 @@
         "type": "zigzag64",
         "big": true,
         "flags": [
+          "laying_down",
           "sneezing",
           "trusting",
           "rolling",
@@ -2752,6 +2750,8 @@
                       {
                         "compareTo": "type_id",
                         "fields": {
+                          "place_in_container": "void",
+                          "take_out_container": "void",
                           "take": [
                             "container",
                             [
@@ -2770,40 +2770,6 @@
                             ]
                           ],
                           "place": [
-                            "container",
-                            [
-                              {
-                                "name": "count",
-                                "type": "u8"
-                              },
-                              {
-                                "name": "source",
-                                "type": "StackRequestSlotInfo"
-                              },
-                              {
-                                "name": "destination",
-                                "type": "StackRequestSlotInfo"
-                              }
-                            ]
-                          ],
-                          "place_in_container": [
-                            "container",
-                            [
-                              {
-                                "name": "count",
-                                "type": "u8"
-                              },
-                              {
-                                "name": "source",
-                                "type": "StackRequestSlotInfo"
-                              },
-                              {
-                                "name": "destination",
-                                "type": "StackRequestSlotInfo"
-                              }
-                            ]
-                          ],
-                          "take_out_container": [
                             "container",
                             [
                               {
@@ -3502,6 +3468,18 @@
         }
       }
     ],
+    "PermissionLevelZigzag32": [
+      "mapper",
+      {
+        "type": "zigzag32",
+        "mappings": {
+          "0": "visitor",
+          "1": "member",
+          "2": "operator",
+          "3": "custom"
+        }
+      }
+    ],
     "CommandPermissionLevel": [
       "mapper",
       {
@@ -3544,6 +3522,7 @@
           "122": "hotbar",
           "123": "fixed_inventory",
           "124": "ui",
+          "125": "registry",
           "-100": "drop_contents",
           "-24": "beacon",
           "-23": "trading_output",
@@ -3579,6 +3558,24 @@
           "122": "hotbar",
           "123": "fixed_inventory",
           "124": "ui",
+          "125": "registry",
+          "4294967196": "drop_contents",
+          "4294967272": "beacon",
+          "4294967273": "trading_output",
+          "4294967274": "trading_use_inputs",
+          "4294967275": "trading_input_2",
+          "4294967276": "trading_input_1",
+          "4294967279": "enchant_output",
+          "4294967280": "enchant_material",
+          "4294967281": "enchant_input",
+          "4294967283": "anvil_output",
+          "4294967284": "anvil_result",
+          "4294967285": "anvil_material",
+          "4294967286": "container_input",
+          "4294967291": "crafting_use_ingredient",
+          "4294967292": "crafting_result",
+          "4294967293": "crafting_remove_ingredient",
+          "4294967294": "crafting_add_ingredient",
           "-100": "drop_contents",
           "-24": "beacon",
           "-23": "trading_output",
@@ -3596,7 +3593,8 @@
           "-4": "crafting_result",
           "-3": "crafting_remove_ingredient",
           "-2": "crafting_add_ingredient",
-          "-1": "none"
+          "-1": "none",
+          "4294967295": "none"
         }
       }
     ],
@@ -3614,6 +3612,7 @@
           "122": "hotbar",
           "123": "fixed_inventory",
           "124": "ui",
+          "125": "registry",
           "-100": "drop_contents",
           "-24": "beacon",
           "-23": "trading_output",
@@ -4138,7 +4137,7 @@
           "375": "Listening",
           "376": "Heartbeat",
           "377": "HornBreak",
-          "378": "_",
+          "378": "378",
           "379": "SculkSpread",
           "380": "SculkCharge",
           "381": "SculkSensorPlace",
@@ -4183,9 +4182,9 @@
           "420": "GoatBass7",
           "421": "GoatBass8",
           "422": "GoatBass9",
-          "423": "_",
-          "424": "_",
-          "425": "_",
+          "423": "423",
+          "424": "424",
+          "425": "425",
           "426": "ImitateWarden",
           "427": "ListeningAngry",
           "428": "ItemGiven",
@@ -4282,7 +4281,7 @@
           "519": "OminousBottleEndUse",
           "520": "MaceHeavySmashGround",
           "521": "OminousItemSpawnerSpawnItemBegin",
-          "522": "_",
+          "522": "522",
           "523": "ApplyEffectBadOmen",
           "524": "ApplyEffectRaidOmen",
           "525": "ApplyEffectTrialOmen",
@@ -4295,7 +4294,7 @@
           "532": "ImitateCreaking",
           "533": "BundleInsertFailed",
           "534": "SpongeAbsorb",
-          "535": "_",
+          "535": "535",
           "536": "BlockCreakingHeartTrail",
           "537": "CreakingHeartSpawn",
           "538": "Activate",
@@ -4904,8 +4903,22 @@
           "117": "deep_link_trying_to_open_demo_world_while_signed_in",
           "118": "async_join_task_denied",
           "119": "realms_timeline_required",
-          "120": "guest_withough_host",
-          "121": "failed_to_join_experience"
+          "120": "guest_without_host",
+          "121": "failed_to_join_experience",
+          "122": "nethernet_data_channel_closed",
+          "123": "discovery_environment_mismatch",
+          "124": "host_without_keys",
+          "125": "host_signed_out",
+          "126": "script_watchdog_exception",
+          "127": "script_memory_limit_exceeded",
+          "128": "storage_low_during_gameplay",
+          "129": "storage_full_during_gameplay",
+          "130": "level_storage_corruption",
+          "131": "edition_mismatch_vanilla_to_edu",
+          "132": "edition_mismatch_edu_to_vanilla",
+          "133": "editor_mismatch_editor_to_vanilla",
+          "134": "editor_mismatch_vanilla_to_editor",
+          "135": "deny_listed"
         }
       }
     ],
@@ -4931,6 +4944,7 @@
         "type": "zigzag32",
         "mappings": {
           "0": "GLIDE_BOOST",
+          "1": "DOLPHIN_BOOST",
           "-1": "invalid"
         }
       }
@@ -5712,6 +5726,72 @@
         {
           "name": "duration",
           "type": "lu64"
+        }
+      ]
+    ],
+    "DataStorePropertyValue": [
+      "container",
+      [
+        {
+          "name": "type",
+          "type": [
+            "mapper",
+            {
+              "type": "li32",
+              "mappings": {
+                "0": "none",
+                "1": "bool",
+                "2": "int64",
+                "3": "double",
+                "4": "string",
+                "5": "list",
+                "6": "map"
+              }
+            }
+          ]
+        },
+        {
+          "name": "value",
+          "type": [
+            "switch",
+            {
+              "compareTo": "type",
+              "fields": {
+                "none": "void",
+                "bool": "bool",
+                "int64": "li64",
+                "double": "lf64",
+                "string": "string",
+                "list": [
+                  "array",
+                  {
+                    "countType": "varint",
+                    "type": "DataStorePropertyValue"
+                  }
+                ],
+                "map": [
+                  "array",
+                  {
+                    "countType": "varint",
+                    "type": "DataStoreMapEntry"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    ],
+    "DataStoreMapEntry": [
+      "container",
+      [
+        {
+          "name": "key",
+          "type": "string"
+        },
+        {
+          "name": "value",
+          "type": "DataStorePropertyValue"
         }
       ]
     ],
@@ -6888,7 +6968,7 @@
         },
         {
           "name": "permission_level",
-          "type": "PermissionLevel"
+          "type": "PermissionLevelZigzag32"
         },
         {
           "name": "server_chunk_tick_range",
@@ -7771,6 +7851,7 @@
                 "14": "fish_hook_tease",
                 "15": "squid_ink_cloud",
                 "16": "zombie_villager_cure",
+                "17": "play_ambient",
                 "18": "respawn",
                 "19": "iron_golem_offer_flower",
                 "20": "iron_golem_withdraw_flower",
@@ -7813,7 +7894,8 @@
                 "76": "grow_up",
                 "77": "vibration_detected",
                 "78": "drink_milk",
-                "79": "wetness_stop"
+                "79": "wetness_stop",
+                "80": "kinetic_damage_dealt"
               }
             }
           ]
@@ -8071,7 +8153,7 @@
         },
         {
           "name": "armor_slots",
-          "type": "zigzag64"
+          "type": "varint64"
         }
       ]
     ],
@@ -8559,6 +8641,7 @@
             {
               "compareTo": "sub_chunk_count",
               "fields": {
+                "4294967294": "lu16",
                 "-2": "lu16"
               }
             }
@@ -9715,7 +9798,7 @@
         },
         {
           "name": "size",
-          "type": "u8"
+          "type": "zigzag32"
         },
         {
           "name": "entity_id",
@@ -10242,7 +10325,7 @@
         },
         {
           "name": "image_data",
-          "type": "string"
+          "type": "ByteArray"
         },
         {
           "name": "book_id",
@@ -11068,8 +11151,7 @@
               "mappings": {
                 "1": "export_from_save",
                 "2": "export_from_load",
-                "3": "query_saved_structure",
-                "4": "import_from_save"
+                "3": "query_saved_structure"
               }
             }
           ]
@@ -11107,8 +11189,7 @@
               "type": "u8",
               "mappings": {
                 "1": "export",
-                "2": "query",
-                "3": "import"
+                "2": "query"
               }
             }
           ]
@@ -11219,7 +11300,15 @@
                     },
                     {
                       "name": "can_modify_blocks",
-                      "type": "bool"
+                      "type": [
+                        "switch",
+                        {
+                          "compareTo": "has",
+                          "fields": {
+                            "true": "bool"
+                          }
+                        }
+                      ]
                     }
                   ]
                 ]
@@ -11261,10 +11350,6 @@
                 "true": [
                   "container",
                   [
-                    {
-                      "name": "has",
-                      "type": "bool"
-                    },
                     {
                       "name": "url",
                       "type": "string"
@@ -11416,7 +11501,8 @@
               "type": "lu16",
               "mappings": {
                 "0": "deflate",
-                "1": "snappy"
+                "1": "snappy",
+                "65535": "none"
               }
             }
           ]
@@ -11911,7 +11997,7 @@
           "type": [
             "mapper",
             {
-              "type": "u8",
+              "type": "zigzag32",
               "mappings": {
                 "0": "helmet",
                 "1": "chestplate",
@@ -12284,7 +12370,7 @@
       [
         {
           "name": "runtime_id",
-          "type": "varint64"
+          "type": "varint"
         },
         {
           "name": "nbt",
@@ -12329,7 +12415,11 @@
       [
         {
           "name": "entity_id",
-          "type": "varint64"
+          "type": "varint"
+        },
+        {
+          "name": "dimension",
+          "type": "zigzag32"
         }
       ]
     ],
@@ -12365,7 +12455,7 @@
           "type": [
             "mapper",
             {
-              "type": "varint",
+              "type": "zigzag32",
               "mappings": {
                 "0": "open",
                 "1": "close"
@@ -12878,7 +12968,7 @@
           "type": [
             "mapper",
             {
-              "type": "zigzag32",
+              "type": "li32",
               "mappings": {
                 "0": "none",
                 "1": "attack",
@@ -13020,7 +13110,7 @@
         },
         {
           "name": "permission_level",
-          "type": "PermissionLevel"
+          "type": "PermissionLevelZigzag32"
         },
         {
           "name": "requested_permissions",
@@ -13770,7 +13860,7 @@
           "type": [
             "mapper",
             {
-              "type": "varint",
+              "type": "zigzag32",
               "mappings": {
                 "0": "hide",
                 "1": "reset"
@@ -13783,7 +13873,7 @@
     "Element": [
       "mapper",
       {
-        "type": "varint",
+        "type": "zigzag32",
         "mappings": {
           "0": "PaperDoll",
           "1": "Armour",
@@ -14764,7 +14854,7 @@
                               },
                               {
                                 "name": "update_count",
-                                "type": "varint"
+                                "type": "lu32"
                               }
                             ]
                           ],
@@ -14781,35 +14871,11 @@
                               },
                               {
                                 "name": "update_count",
-                                "type": "varint"
+                                "type": "lu32"
                               },
                               {
-                                "name": "data_type",
-                                "type": [
-                                  "mapper",
-                                  {
-                                    "type": "varint",
-                                    "mappings": {
-                                      "0": "double",
-                                      "1": "bool",
-                                      "2": "string"
-                                    }
-                                  }
-                                ]
-                              },
-                              {
-                                "name": "data",
-                                "type": [
-                                  "switch",
-                                  {
-                                    "compareTo": "data_type",
-                                    "fields": {
-                                      "double": "lf64",
-                                      "bool": "bool",
-                                      "string": "string"
-                                    }
-                                  }
-                                ]
+                                "name": "new_value",
+                                "type": "DataStorePropertyValue"
                               }
                             ]
                           ],
@@ -14905,7 +14971,7 @@
         },
         {
           "name": "update_count",
-          "type": "varint"
+          "type": "lu32"
         }
       ]
     ]

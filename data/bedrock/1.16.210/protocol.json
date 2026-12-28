@@ -43,7 +43,6 @@
     "lnbt": "native",
     "nbtLoop": "native",
     "enum_size_based_on_values_len": "native",
-    "MapInfo": "native",
     "BehaviourPackInfos": [
       "array",
       {
@@ -625,28 +624,28 @@
               "type": [
                 "switch",
                 {
-                  "compareTo": "key",
+                  "compareTo": "type",
                   "fields": {
-                    "flags": "MetadataFlags1",
-                    "flags_extended": "MetadataFlags2"
-                  },
-                  "default": [
-                    "switch",
-                    {
-                      "compareTo": "type",
-                      "fields": {
-                        "byte": "i8",
-                        "short": "li16",
-                        "int": "zigzag32",
-                        "float": "lf32",
-                        "string": "string",
-                        "compound": "nbt",
-                        "vec3i": "vec3i",
-                        "long": "zigzag64",
-                        "vec3f": "vec3f"
+                    "byte": "i8",
+                    "short": "li16",
+                    "int": "zigzag32",
+                    "float": "lf32",
+                    "string": "string",
+                    "compound": "nbt",
+                    "vec3i": "vec3i",
+                    "long": [
+                      "switch",
+                      {
+                        "compareTo": "key",
+                        "fields": {
+                          "flags": "MetadataFlags1",
+                          "flags_extended": "MetadataFlags2"
+                        },
+                        "default": "zigzag64"
                       }
-                    }
-                  ]
+                    ],
+                    "vec3f": "vec3f"
+                  }
                 }
               ]
             }
@@ -918,7 +917,7 @@
         },
         {
           "name": "hotbar_slot",
-          "type": "varint"
+          "type": "zigzag32"
         },
         {
           "name": "held_item",
@@ -983,7 +982,7 @@
                             [
                               {
                                 "name": "inventory_id",
-                                "type": "varint"
+                                "type": "zigzag32"
                               }
                             ]
                           ],
@@ -1753,7 +1752,7 @@
         },
         {
           "name": "premium",
-          "type": "string"
+          "type": "bool"
         },
         {
           "name": "persona",
@@ -1933,10 +1932,18 @@
         {
           "name": "verified",
           "type": [
-            "array",
+            "switch",
             {
-              "count": "records_count",
-              "type": "bool"
+              "compareTo": "type",
+              "fields": {
+                "add": [
+                  "array",
+                  {
+                    "count": "records_count",
+                    "type": "bool"
+                  }
+                ]
+              }
             }
           ]
         }
@@ -1984,9 +1991,9 @@
                     "type": [
                       "switch",
                       {
-                        "compareTo": "type",
+                        "compareTo": "../type",
                         "fields": {
-                          "remove": [
+                          "change": [
                             "container",
                             [
                               {
@@ -2706,6 +2713,23 @@
           "122": "hotbar",
           "123": "fixed_inventory",
           "124": "ui",
+          "4294967196": "drop_contents",
+          "4294967272": "beacon",
+          "4294967273": "trading_output",
+          "4294967274": "trading_use_inputs",
+          "4294967275": "trading_input_2",
+          "4294967276": "trading_input_1",
+          "4294967279": "enchant_output",
+          "4294967280": "enchant_material",
+          "4294967281": "enchant_input",
+          "4294967283": "anvil_output",
+          "4294967284": "anvil_result",
+          "4294967285": "anvil_material",
+          "4294967286": "container_input",
+          "4294967291": "crafting_use_ingredient",
+          "4294967292": "crafting_result",
+          "4294967293": "crafting_remove_ingredient",
+          "4294967294": "crafting_add_ingredient",
           "-100": "drop_contents",
           "-24": "beacon",
           "-23": "trading_output",
@@ -2723,7 +2747,8 @@
           "-4": "crafting_result",
           "-3": "crafting_remove_ingredient",
           "-2": "crafting_add_ingredient",
-          "-1": "none"
+          "-1": "none",
+          "4294967295": "none"
         }
       }
     ],
@@ -2993,6 +3018,108 @@
         {
           "name": "pivot",
           "type": "vec3f"
+        }
+      ]
+    ],
+    "TrackedObject": [
+      "container",
+      [
+        {
+          "name": "type",
+          "type": [
+            "mapper",
+            {
+              "type": "li32",
+              "mappings": {
+                "0": "entity",
+                "1": "block"
+              }
+            }
+          ]
+        },
+        {
+          "name": "entity_unique_id",
+          "type": [
+            "switch",
+            {
+              "compareTo": "type",
+              "fields": {
+                "entity": "zigzag64"
+              }
+            }
+          ]
+        },
+        {
+          "name": "block_position",
+          "type": [
+            "switch",
+            {
+              "compareTo": "type",
+              "fields": {
+                "block": "BlockCoordinates"
+              }
+            }
+          ]
+        }
+      ]
+    ],
+    "MapDecoration": [
+      "container",
+      [
+        {
+          "name": "type",
+          "type": [
+            "mapper",
+            {
+              "type": "u8",
+              "mappings": {
+                "0": "marker_white",
+                "1": "marker_green",
+                "2": "marker_red",
+                "3": "marker_blue",
+                "4": "cross_white",
+                "5": "triangle_red",
+                "6": "square_white",
+                "7": "marker_sign",
+                "8": "marker_pink",
+                "9": "marker_orange",
+                "10": "marker_yellow",
+                "11": "marker_teal",
+                "12": "triangle_green",
+                "13": "small_square_white",
+                "14": "mansion",
+                "15": "monument",
+                "16": "no_draw",
+                "17": "village_desert",
+                "18": "village_plains",
+                "19": "village_savanna",
+                "20": "village_snowy",
+                "21": "village_taiga",
+                "22": "jungle_temple",
+                "23": "witch_hut"
+              }
+            }
+          ]
+        },
+        {
+          "name": "rotation",
+          "type": "u8"
+        },
+        {
+          "name": "x",
+          "type": "u8"
+        },
+        {
+          "name": "y",
+          "type": "u8"
+        },
+        {
+          "name": "label",
+          "type": "string"
+        },
+        {
+          "name": "color_abgr",
+          "type": "varint"
         }
       ]
     ],
@@ -3422,8 +3549,25 @@
           "type": "bool"
         },
         {
-          "name": "message",
-          "type": "string"
+          "anon": true,
+          "type": [
+            "switch",
+            {
+              "compareTo": "hide_disconnect_reason",
+              "fields": {
+                "true": "void"
+              },
+              "default": [
+                "container",
+                [
+                  {
+                    "name": "message",
+                    "type": "string"
+                  }
+                ]
+              ]
+            }
+          ]
         }
       ]
     ],
@@ -4359,7 +4503,7 @@
         },
         {
           "name": "coordinates",
-          "type": "BlockCoordinates"
+          "type": "vec3f"
         },
         {
           "name": "direction",
@@ -4818,7 +4962,11 @@
       "container",
       [
         {
-          "name": "health",
+          "name": "cause",
+          "type": "zigzag32"
+        },
+        {
+          "name": "damage",
           "type": "zigzag32"
         }
       ]
@@ -5475,12 +5623,144 @@
         }
       ]
     ],
+    "UpdateMapFlags": [
+      "bitflags",
+      {
+        "type": "varint",
+        "flags": [
+          "void",
+          "texture",
+          "decoration",
+          "initialisation"
+        ]
+      }
+    ],
     "packet_clientbound_map_item_data": [
       "container",
       [
         {
-          "name": "mapinfo",
-          "type": "MapInfo"
+          "name": "map_id",
+          "type": "zigzag64"
+        },
+        {
+          "name": "update_flags",
+          "type": "UpdateMapFlags"
+        },
+        {
+          "name": "dimension",
+          "type": "u8"
+        },
+        {
+          "name": "locked",
+          "type": "bool"
+        },
+        {
+          "name": "included_in",
+          "type": [
+            "switch",
+            {
+              "compareTo": "update_flags.initialisation",
+              "fields": {
+                "true": [
+                  "array",
+                  {
+                    "countType": "varint",
+                    "type": "zigzag64"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "scale",
+          "type": [
+            "switch",
+            {
+              "compareTo": "update_flags.initialisation || update_flags.decoration || update_flags.texture",
+              "fields": {
+                "true": "u8"
+              }
+            }
+          ]
+        },
+        {
+          "name": "tracked",
+          "type": [
+            "switch",
+            {
+              "compareTo": "update_flags.decoration",
+              "fields": {
+                "true": [
+                  "container",
+                  [
+                    {
+                      "name": "objects",
+                      "type": [
+                        "array",
+                        {
+                          "countType": "varint",
+                          "type": "TrackedObject"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "decorations",
+                      "type": [
+                        "array",
+                        {
+                          "countType": "varint",
+                          "type": "MapDecoration"
+                        }
+                      ]
+                    }
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "texture",
+          "type": [
+            "switch",
+            {
+              "compareTo": "update_flags.texture",
+              "fields": {
+                "true": [
+                  "container",
+                  [
+                    {
+                      "name": "width",
+                      "type": "zigzag32"
+                    },
+                    {
+                      "name": "height",
+                      "type": "zigzag32"
+                    },
+                    {
+                      "name": "x_offset",
+                      "type": "zigzag32"
+                    },
+                    {
+                      "name": "y_offset",
+                      "type": "zigzag32"
+                    },
+                    {
+                      "name": "pixels",
+                      "type": [
+                        "array",
+                        {
+                          "countType": "varint",
+                          "type": "varint"
+                        }
+                      ]
+                    }
+                  ]
+                ]
+              }
+            }
+          ]
         }
       ]
     ],
@@ -5603,6 +5883,18 @@
                     {
                       "name": "bar_progress",
                       "type": "lf32"
+                    },
+                    {
+                      "name": "darkness_factor",
+                      "type": "li16"
+                    },
+                    {
+                      "name": "color",
+                      "type": "varint"
+                    },
+                    {
+                      "name": "overlay",
+                      "type": "varint"
                     }
                   ]
                 ],
@@ -5612,6 +5904,14 @@
                     {
                       "name": "darkness_factor",
                       "type": "li16"
+                    },
+                    {
+                      "name": "color",
+                      "type": "varint"
+                    },
+                    {
+                      "name": "overlay",
+                      "type": "varint"
                     }
                   ]
                 ],
@@ -6179,7 +6479,7 @@
         },
         {
           "name": "size",
-          "type": "u8"
+          "type": "zigzag32"
         },
         {
           "name": "entity_id",
@@ -6621,7 +6921,7 @@
         },
         {
           "name": "image_data",
-          "type": "string"
+          "type": "ByteArray"
         },
         {
           "name": "unknown2",
@@ -7185,11 +7485,25 @@
     ],
     "packet_on_screen_texture_animation": [
       "container",
-      []
+      [
+        {
+          "name": "animation_type",
+          "type": "lu32"
+        }
+      ]
     ],
     "packet_map_create_locked_copy": [
       "container",
-      []
+      [
+        {
+          "name": "original_map_id",
+          "type": "zigzag64"
+        },
+        {
+          "name": "new_map_id",
+          "type": "zigzag64"
+        }
+      ]
     ],
     "packet_structure_template_data_export_request": [
       "container",

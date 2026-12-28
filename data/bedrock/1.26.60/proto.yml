@@ -402,7 +402,7 @@ packet_start_game:
    limited_world_length: li32
    is_new_nether: bool
    edu_resource_uri: EducationSharedResourceURI
-   experimental_gameplay_override: bool
+   experimental_gameplay_override?: bool
    # ChatRestrictionLevel specifies the level of restriction on in-game chat.
    chat_restriction_level: u8 =>
       0: none
@@ -997,6 +997,7 @@ packet_entity_event:
       14: fish_hook_tease 
       15: squid_ink_cloud 
       16: zombie_villager_cure 
+      17: play_ambient
       18: respawn 
       19: iron_golem_offer_flower 
       20: iron_golem_withdraw_flower 
@@ -1160,7 +1161,7 @@ packet_hurt_armor:
    !bound: client
    cause: zigzag32
    damage: zigzag32
-   armor_slots: zigzag64
+   armor_slots: varint64
 
 packet_set_entity_data:
    !id: 0x27
@@ -1316,7 +1317,7 @@ packet_inventory_slot:
    !bound: both
    # WindowID is the ID of the window that the packet modifies. It must point to one of the windows that the
    # client currently has opened.
-   window_id: WindowIDVarint
+   window_id: WindowID
    # Slot is the index of the slot that the packet modifies. The new item will be set to the slot at this index.
    slot: varint
    # Container is the protocol.FullContainerName that describes the container that the content is for.
@@ -2047,7 +2048,7 @@ packet_update_equipment:
    window_type: WindowType
    # Size is the size of the horse inventory that should be opened. A bigger size does, in fact, change the
    # amount of slots displayed.
-   size: u8
+   size: zigzag32
    # EntityUniqueID is the unique ID of the entity whose equipment was 'updated' to the player. It is
    # typically the horse entity that had its inventory opened.
    entity_id: zigzag64
@@ -2376,7 +2377,7 @@ packet_photo_transfer:
    image_name: string
    # PhotoData is the raw data of the photo image. The format of this data may vary: Formats such as JPEG or
    # PNG work, as long as PhotoName has the correct extension.
-   image_data: string
+   image_data: ByteArray
    # BookID is the ID of the book that the photo is associated with. If the PhotoName in a book with this ID
    # is set to PhotoName, it will display the photo (provided Education Edition is used).
    # The photo image is downloaded to a sub-folder with this book ID.
@@ -2877,7 +2878,6 @@ packet_structure_template_data_export_request:
       1: export_from_save
       2: export_from_load
       3: query_saved_structure
-      4: import_from_save
 
 # StructureTemplateDataResponse is sent by the server to send data of a structure to the client in response
 # to a StructureTemplateDataRequest packet.
@@ -2893,7 +2893,6 @@ packet_structure_template_data_export_response:
    response_type: u8 =>
       1: export
       2: query
-      3: import
 
 # No longer used.
 packet_update_block_properties:
@@ -2948,7 +2947,6 @@ packet_education_settings:
    has_external_link_settings: bool
    external_link_settings: has_external_link_settings ?
       if true:
-         has: bool
          url: string
          display_name: string
 
@@ -3053,6 +3051,7 @@ packet_network_settings:
    compression_algorithm: lu16 =>
       0: deflate
       1: snappy
+      65535: none
    # ClientThrottle regulates whether the client should throttle players when exceeding of the threshold. Players
    # outside threshold will not be ticked, improving performance on low-end devices.
    client_throttle: bool
@@ -3293,7 +3292,7 @@ packet_player_armor_damage:
    entries:  ArmorDamageEntry[]varint
 
 ArmorDamageEntry:
-   armor_slot: u8 =>
+   armor_slot: zigzag32 =>
       0: helmet
       1: chestplate
       2: leggings
@@ -3545,7 +3544,7 @@ packet_add_volume_entity:
    !bound: client
    # EntityRuntimeID is the runtime ID of the entity. The runtime ID is unique for each world session, and
    # entities are generally identified in packets using this runtime ID.
-   runtime_id: varint64
+   runtime_id: varint
    # EntityMetadata is a map of entity metadata, which includes flags and data properties that alter in
    # particular the way the entity looks.
    nbt: nbt
@@ -3562,7 +3561,9 @@ packet_remove_volume_entity:
    !id: 0xa7
    !bound: client
    # The Runtime Entity ID
-   entity_id: varint64
+   entity_id: varint
+   # Dimension of the volume entity, added in 1.18.30.
+   dimension: zigzag32
 
 # SimulationType is an in-progress packet. We currently do not know the use case.
 packet_simulation_type:
@@ -3581,7 +3582,7 @@ packet_npc_dialogue:
    # ActorUniqueID is the ID of the NPC being requested.
    entity_id: lu64
    # ActionType is the type of action for the packet.
-   action_type: varint =>
+   action_type: zigzag32 =>
       0: open
       1: close
    # Dialogue is the text that the client should see.
@@ -3753,7 +3754,7 @@ packet_agent_action:
    !id: 0xb5
    !bound: client
    request_id: string
-   action_type: zigzag32 =>
+   action_type: li32 =>
    - none
    - attack
    - collect
@@ -3848,7 +3849,7 @@ packet_request_permissions:
    # often used in packets. Most servers send an EntityUniqueID equal to the EntityRuntimeID.
    entity_unique_id: li64
    # PermissionLevel is the current permission level of the player. Same as constants in AdventureSettings packet.
-   permission_level: PermissionLevel
+   permission_level: PermissionLevelZigzag32
    # RequestedPermissions contains the requested permission flags.
    requested_permissions: RequestPermissions
 
@@ -3931,7 +3932,8 @@ packet_editor_network:
    !bound: client
    route_to_manager: bool
    # Payload is a network little endian compound tag holding data relevant to the editor.
-   payload: nbt
+   raw_variant_name: string
+   raw_variant_data: string
 
 # FeatureRegistry is a packet used to notify the client about the world generation features the server is currently
 # using. This is used in combination with the client-side world generation system introduced in v1.19.20, allowing the
@@ -4186,11 +4188,11 @@ packet_set_hud:
    elements: Element[]varint
    # Visibility represents the new visibility of the specified Elements. It can be any of the HudVisibility
    # constants above.
-   visibility: varint =>
+   visibility: zigzag32 =>
       - hide
       - reset
 
-Element: varint =>
+Element: zigzag32 =>
 - PaperDoll
 - Armour
 - ToolTips

@@ -870,11 +870,8 @@
                     "136": "aim_assist_priority_preset_id",
                     "137": "aim_assist_priority_category_id",
                     "138": "aim_assist_priority_actor_id",
-                    "139": "arrow_shooter_id",
-                    "140": "firework_direction",
-                    "141": "firework_shooter_id",
-                    "142": "reserved_139",
-                    "143": "nameplate_render_distance_max"
+                    "139": "flags_extended_2",
+                    "140": "nameplate_render_distance_max"
                   }
                 }
               ]
@@ -908,30 +905,29 @@
               "type": [
                 "switch",
                 {
-                  "compareTo": "key",
+                  "compareTo": "type",
                   "fields": {
-                    "flags": "MetadataFlags1",
-                    "flags_extended": "MetadataFlags2",
-                    "seat_third_person_camera_radius": "lf32",
-                    "seat_camera_relax_distance_smoothing": "lf32"
-                  },
-                  "default": [
-                    "switch",
-                    {
-                      "compareTo": "type",
-                      "fields": {
-                        "byte": "i8",
-                        "short": "li16",
-                        "int": "zigzag32",
-                        "float": "lf32",
-                        "string": "string",
-                        "compound": "nbt",
-                        "vec3i": "vec3i",
-                        "long": "zigzag64",
-                        "vec3f": "vec3f"
+                    "byte": "i8",
+                    "short": "li16",
+                    "int": "zigzag32",
+                    "float": "lf32",
+                    "string": "string",
+                    "compound": "nbt",
+                    "vec3i": "vec3i",
+                    "long": [
+                      "switch",
+                      {
+                        "compareTo": "key",
+                        "fields": {
+                          "flags": "MetadataFlags1",
+                          "flags_extended": "MetadataFlags2",
+                          "flags_extended_2": "MetadataFlags3"
+                        },
+                        "default": "zigzag64"
                       }
-                    }
-                  ]
+                    ],
+                    "vec3f": "vec3f"
+                  }
                 }
               ]
             }
@@ -1008,8 +1004,7 @@
           "laying_egg",
           "rider_can_pick",
           "transition_sitting",
-          "eating",
-          "laying_down"
+          "eating"
         ]
       }
     ],
@@ -1019,6 +1014,7 @@
         "type": "zigzag64",
         "big": true,
         "flags": [
+          "laying_down",
           "sneezing",
           "trusting",
           "rolling",
@@ -1081,7 +1077,16 @@
           "body_rotation_always_follows_head",
           "can_use_vertical_movement_action",
           "rotation_locked_to_vehicle",
-          "uses_legacy_friction",
+          "uses_legacy_friction"
+        ]
+      }
+    ],
+    "MetadataFlags3": [
+      "bitflags",
+      {
+        "type": "zigzag64",
+        "big": true,
+        "flags": [
           "uses_uniform_air_drag",
           "nameplate_depth_tested",
           "not_pickable_from_inside"
@@ -1601,7 +1606,8 @@
                           "type": "zigzag32",
                           "mappings": {
                             "0": "interact",
-                            "1": "attack"
+                            "1": "attack",
+                            "2": "item_interact"
                           }
                         }
                       ]
@@ -2526,7 +2532,8 @@
           "34": "start_flying",
           "35": "stop_flying",
           "36": "received_server_data",
-          "37": "start_using_item"
+          "37": "start_using_item",
+          "38": "internal_update"
         }
       }
     ],
@@ -3085,7 +3092,9 @@
                 "10": "cartography_text",
                 "11": "kick_command",
                 "12": "title_command",
-                "13": "summon_command"
+                "13": "summon_command",
+                "14": "server_form",
+                "15": "data_driven_ui"
               }
             }
           ]
@@ -3107,7 +3116,73 @@
                   "type": "u8",
                   "mappings": {
                     "0": "ok",
-                    "1": "error"
+                    "1": "error",
+                    "2": "invalid_request_action_type",
+                    "3": "action_request_not_allowed",
+                    "4": "screen_handler_end_request_failed",
+                    "5": "item_request_action_handler_commit_failed",
+                    "6": "invalid_request_craft_action_type",
+                    "7": "invalid_craft_request",
+                    "8": "invalid_craft_request_screen",
+                    "9": "invalid_craft_result",
+                    "10": "invalid_craft_result_index",
+                    "11": "invalid_craft_result_item",
+                    "12": "invalid_item_net_id",
+                    "13": "missing_created_output_container",
+                    "14": "failed_to_set_created_item_output_slot",
+                    "15": "request_already_in_progress",
+                    "16": "failed_to_init_sparse_container",
+                    "17": "result_transfer_failed",
+                    "18": "expected_item_slot_not_fully_consumed",
+                    "19": "expected_anywhere_item_not_fully_consumed",
+                    "20": "item_already_consumed_from_slot",
+                    "21": "consumed_too_much_from_slot",
+                    "22": "mismatch_slot_expected_consumed_item",
+                    "23": "mismatch_slot_expected_consumed_item_net_id_variant",
+                    "24": "failed_to_match_expected_slot_consumed_item",
+                    "25": "failed_to_match_expected_allowed_anywhere_consumed_item",
+                    "26": "consumed_item_out_of_allowed_slot_range",
+                    "27": "consumed_item_not_allowed",
+                    "28": "player_not_in_creative_mode",
+                    "29": "invalid_experimental_recipe_request",
+                    "30": "failed_to_craft_creative",
+                    "31": "failed_to_get_level_recipe",
+                    "32": "failed_to_find_recipe_by_net_id",
+                    "33": "mismatched_crafting_size",
+                    "34": "missing_input_sparse_container",
+                    "35": "mismatched_recipe_for_input_grid_items",
+                    "36": "empty_craft_results",
+                    "37": "failed_to_enchant",
+                    "38": "missing_input_item",
+                    "39": "insufficient_player_level_to_enchant",
+                    "40": "missing_material_item",
+                    "41": "missing_actor",
+                    "42": "unknown_primary_effect",
+                    "43": "primary_effect_out_of_range",
+                    "44": "primary_effect_unavailable",
+                    "45": "secondary_effect_out_of_range",
+                    "46": "secondary_effect_unavailable",
+                    "47": "dst_container_equal_to_created_output_container",
+                    "48": "dst_container_and_slot_equal_to_src_container_and_slot",
+                    "49": "failed_to_validate_src_slot",
+                    "50": "failed_to_validate_dst_slot",
+                    "51": "invalid_adjusted_amount",
+                    "52": "invalid_item_set_type",
+                    "53": "invalid_transfer_amount",
+                    "54": "cannot_swap_item",
+                    "55": "cannot_place_item",
+                    "56": "unhandled_item_set_type",
+                    "57": "invalid_removed_amount",
+                    "58": "invalid_region",
+                    "59": "cannot_drop_item",
+                    "60": "cannot_destroy_item",
+                    "61": "invalid_source_container",
+                    "62": "item_not_consumed",
+                    "63": "invalid_num_crafts",
+                    "64": "invalid_craft_result_stack_size",
+                    "65": "cannot_remove_item",
+                    "66": "cannot_consume_item",
+                    "67": "screen_stack_error"
                   }
                 }
               ]
@@ -3505,6 +3580,18 @@
         }
       }
     ],
+    "PermissionLevelZigzag32": [
+      "mapper",
+      {
+        "type": "zigzag32",
+        "mappings": {
+          "0": "visitor",
+          "1": "member",
+          "2": "operator",
+          "3": "custom"
+        }
+      }
+    ],
     "CommandPermissionLevel": [
       "mapper",
       {
@@ -3547,6 +3634,7 @@
           "122": "hotbar",
           "123": "fixed_inventory",
           "124": "ui",
+          "125": "registry",
           "-100": "drop_contents",
           "-24": "beacon",
           "-23": "trading_output",
@@ -3582,6 +3670,24 @@
           "122": "hotbar",
           "123": "fixed_inventory",
           "124": "ui",
+          "125": "registry",
+          "4294967196": "drop_contents",
+          "4294967272": "beacon",
+          "4294967273": "trading_output",
+          "4294967274": "trading_use_inputs",
+          "4294967275": "trading_input_2",
+          "4294967276": "trading_input_1",
+          "4294967279": "enchant_output",
+          "4294967280": "enchant_material",
+          "4294967281": "enchant_input",
+          "4294967283": "anvil_output",
+          "4294967284": "anvil_result",
+          "4294967285": "anvil_material",
+          "4294967286": "container_input",
+          "4294967291": "crafting_use_ingredient",
+          "4294967292": "crafting_result",
+          "4294967293": "crafting_remove_ingredient",
+          "4294967294": "crafting_add_ingredient",
           "-100": "drop_contents",
           "-24": "beacon",
           "-23": "trading_output",
@@ -3599,7 +3705,8 @@
           "-4": "crafting_result",
           "-3": "crafting_remove_ingredient",
           "-2": "crafting_add_ingredient",
-          "-1": "none"
+          "-1": "none",
+          "4294967295": "none"
         }
       }
     ],
@@ -3617,6 +3724,7 @@
           "122": "hotbar",
           "123": "fixed_inventory",
           "124": "ui",
+          "125": "registry",
           "-100": "drop_contents",
           "-24": "beacon",
           "-23": "trading_output",
@@ -3680,6 +3788,7 @@
           "34": "chest_boat",
           "35": "decorated_pot",
           "36": "crafter",
+          "38": "reserved_container",
           "-9": "none",
           "-1": "inventory"
         }
@@ -3754,14 +3863,13 @@
           "61": "smithing_table_template",
           "62": "crafter",
           "63": "dynamic",
-          "64": "registry",
-          "65": "recipe_food",
-          "66": "recipe_blocks",
-          "67": "recipe_furnace_items",
-          "68": "reserved_container_a",
-          "69": "reserved_container_b",
-          "70": "reserved_container_c",
-          "71": "reserved_container_d"
+          "64": "recipe_food",
+          "65": "recipe_blocks",
+          "66": "recipe_furnace_items",
+          "67": "reserved_container_a",
+          "68": "reserved_container_b",
+          "69": "reserved_container_c",
+          "70": "reserved_container_d"
         }
       }
     ],
@@ -4148,7 +4256,7 @@
           "375": "Listening",
           "376": "Heartbeat",
           "377": "HornBreak",
-          "378": "_",
+          "378": "378",
           "379": "SculkSpread",
           "380": "SculkCharge",
           "381": "SculkSensorPlace",
@@ -4193,9 +4301,9 @@
           "420": "GoatBass7",
           "421": "GoatBass8",
           "422": "GoatBass9",
-          "423": "_",
-          "424": "_",
-          "425": "_",
+          "423": "423",
+          "424": "424",
+          "425": "425",
           "426": "ImitateWarden",
           "427": "ListeningAngry",
           "428": "ItemGiven",
@@ -4292,7 +4400,7 @@
           "519": "OminousBottleEndUse",
           "520": "MaceHeavySmashGround",
           "521": "OminousItemSpawnerSpawnItemBegin",
-          "522": "_",
+          "522": "522",
           "523": "ApplyEffectBadOmen",
           "524": "ApplyEffectRaidOmen",
           "525": "ApplyEffectTrialOmen",
@@ -4305,7 +4413,7 @@
           "532": "ImitateCreaking",
           "533": "BundleInsertFailed",
           "534": "SpongeAbsorb",
-          "535": "_",
+          "535": "535",
           "536": "BlockCreakingHeartTrail",
           "537": "CreakingHeartSpawn",
           "538": "Activate",
@@ -4820,20 +4928,8 @@
           "type": "lf32"
         },
         {
-          "name": "has_spline_type",
-          "type": "bool"
-        },
-        {
           "name": "spline_type",
-          "type": [
-            "switch",
-            {
-              "compareTo": "has_spline_type",
-              "fields": {
-                "true": "string"
-              }
-            }
-          ]
+          "type": "u8"
         },
         {
           "name": "curve",
@@ -4851,7 +4947,23 @@
             "array",
             {
               "countType": "varint",
-              "type": "CameraProgressOption"
+              "type": [
+                "container",
+                [
+                  {
+                    "name": "value",
+                    "type": "lf32"
+                  },
+                  {
+                    "name": "time",
+                    "type": "lf32"
+                  },
+                  {
+                    "name": "ease_type",
+                    "type": "string"
+                  }
+                ]
+              ]
             }
           ]
         },
@@ -4861,23 +4973,33 @@
             "array",
             {
               "countType": "varint",
-              "type": "CameraRotationOption"
+              "type": [
+                "container",
+                [
+                  {
+                    "name": "value",
+                    "type": "vec3f"
+                  },
+                  {
+                    "name": "time",
+                    "type": "lf32"
+                  },
+                  {
+                    "name": "ease_type",
+                    "type": "string"
+                  }
+                ]
+              ]
             }
           ]
         },
         {
           "name": "spline_identifier",
-          "type": [
-            "option",
-            "string"
-          ]
+          "type": "string"
         },
         {
           "name": "load_from_json",
-          "type": [
-            "option",
-            "bool"
-          ]
+          "type": "bool"
         }
       ]
     ],
@@ -4923,10 +5045,7 @@
         },
         {
           "name": "spline_type",
-          "type": [
-            "option",
-            "string"
-          ]
+          "type": "string"
         },
         {
           "name": "control_points",
@@ -5260,20 +5379,6 @@
       "container",
       [
         {
-          "name": "experience_name",
-          "type": [
-            "option",
-            "string"
-          ]
-        },
-        {
-          "name": "world_name",
-          "type": [
-            "option",
-            "string"
-          ]
-        },
-        {
           "name": "rich_presence_id",
           "type": [
             "option",
@@ -5442,7 +5547,7 @@
           "117": "deep_link_trying_to_open_demo_world_while_signed_in",
           "118": "async_join_task_denied",
           "119": "realms_timeline_required",
-          "120": "guest_withough_host",
+          "120": "guest_without_host",
           "121": "failed_to_join_experience",
           "122": "nethernet_data_channel_closed",
           "123": "discovery_environment_mismatch",
@@ -5498,7 +5603,8 @@
         "type": "zigzag32",
         "mappings": {
           "0": "GLIDE_BOOST",
-          "1": "GEYSER_BOOST",
+          "1": "DOLPHIN_BOOST",
+          "2": "GEYSER_BOOST",
           "-1": "invalid"
         }
       }
@@ -6327,8 +6433,47 @@
           "28": "InOutBack",
           "29": "InElastic",
           "30": "OutElastic",
-          "31": "InOutElastic",
-          "32": "InverseLerp"
+          "31": "InOutElastic"
+        }
+      }
+    ],
+    "EaseTypeZigzag32": [
+      "mapper",
+      {
+        "type": "zigzag32",
+        "mappings": {
+          "0": "Linear",
+          "1": "Spring",
+          "2": "InQuad",
+          "3": "OutQuad",
+          "4": "InOutQuad",
+          "5": "InCubic",
+          "6": "OutCubic",
+          "7": "InOutCubic",
+          "8": "InQuart",
+          "9": "OutQuart",
+          "10": "InOutQuart",
+          "11": "InQuint",
+          "12": "OutQuint",
+          "13": "InOutQuint",
+          "14": "InSine",
+          "15": "OutSine",
+          "16": "InOutSine",
+          "17": "InExpo",
+          "18": "OutExpo",
+          "19": "InOutExpo",
+          "20": "InCirc",
+          "21": "OutCirc",
+          "22": "InOutCirc",
+          "23": "InBounce",
+          "24": "OutBounce",
+          "25": "InOutBounce",
+          "26": "InBack",
+          "27": "OutBack",
+          "28": "InOutBack",
+          "29": "InElastic",
+          "30": "OutElastic",
+          "31": "InOutElastic"
         }
       }
     ],
@@ -6441,6 +6586,7 @@
                 "2": "int64",
                 "3": "double",
                 "4": "string",
+                "5": "list",
                 "6": "map"
               }
             }
@@ -6458,6 +6604,13 @@
                 "int64": "li64",
                 "double": "lf64",
                 "string": "string",
+                "list": [
+                  "array",
+                  {
+                    "countType": "varint",
+                    "type": "DataStorePropertyValue"
+                  }
+                ],
                 "map": [
                   "array",
                   {
@@ -6776,46 +6929,8 @@
           "type": "li32"
         },
         {
-          "name": "weight_type",
-          "type": [
-            "mapper",
-            {
-              "type": "varint",
-              "mappings": {
-                "0": "float",
-                "1": "string"
-              }
-            }
-          ]
-        },
-        {
-          "anon": true,
-          "type": [
-            "switch",
-            {
-              "compareTo": "weight_type",
-              "fields": {
-                "float": [
-                  "container",
-                  [
-                    {
-                      "name": "float_weight",
-                      "type": "lf32"
-                    }
-                  ]
-                ],
-                "string": [
-                  "container",
-                  [
-                    {
-                      "name": "string_weight",
-                      "type": "string"
-                    }
-                  ]
-                ]
-              }
-            }
-          ]
+          "name": "weight",
+          "type": "lf32"
         },
         {
           "name": "enabled",
@@ -6860,10 +6975,7 @@
                     },
                     {
                       "name": "bool_operation",
-                      "type": [
-                        "option",
-                        "li32"
-                      ]
+                      "type": "string"
                     }
                   ]
                 ],
@@ -6876,10 +6988,7 @@
                     },
                     {
                       "name": "float_operation",
-                      "type": [
-                        "option",
-                        "li32"
-                      ]
+                      "type": "string"
                     },
                     {
                       "name": "float_constraint_min",
@@ -6902,14 +7011,17 @@
                   [
                     {
                       "name": "colour_value",
-                      "type": "li32"
+                      "type": [
+                        "array",
+                        {
+                          "count": 4,
+                          "type": "li32"
+                        }
+                      ]
                     },
                     {
                       "name": "colour_operation",
-                      "type": [
-                        "option",
-                        "li32"
-                      ]
+                      "type": "string"
                     }
                   ]
                 ]
@@ -6977,7 +7089,7 @@
                     },
                     {
                       "name": "ease_type",
-                      "type": "EaseType"
+                      "type": "EaseTypeZigzag32"
                     },
                     {
                       "name": "clock_name",
@@ -7006,7 +7118,7 @@
                     },
                     {
                       "name": "ease_type",
-                      "type": "EaseType"
+                      "type": "EaseTypeZigzag32"
                     },
                     {
                       "name": "clock_name",
@@ -8774,7 +8886,10 @@
         },
         {
           "name": "experimental_gameplay_override",
-          "type": "bool"
+          "type": [
+            "option",
+            "bool"
+          ]
         },
         {
           "name": "chat_restriction_level",
@@ -9628,6 +9743,7 @@
                 "14": "fish_hook_tease",
                 "15": "squid_ink_cloud",
                 "16": "zombie_villager_cure",
+                "17": "play_ambient",
                 "18": "respawn",
                 "19": "iron_golem_offer_flower",
                 "20": "iron_golem_withdraw_flower",
@@ -9937,7 +10053,7 @@
         },
         {
           "name": "armor_slots",
-          "type": "zigzag64"
+          "type": "varint64"
         }
       ]
     ],
@@ -10184,7 +10300,7 @@
       [
         {
           "name": "window_id",
-          "type": "WindowIDVarint"
+          "type": "WindowID"
         },
         {
           "name": "slot",
@@ -11550,7 +11666,7 @@
         },
         {
           "name": "size",
-          "type": "u8"
+          "type": "zigzag32"
         },
         {
           "name": "entity_id",
@@ -12105,7 +12221,7 @@
         },
         {
           "name": "image_data",
-          "type": "string"
+          "type": "ByteArray"
         },
         {
           "name": "book_id",
@@ -12901,8 +13017,7 @@
               "mappings": {
                 "1": "export_from_save",
                 "2": "export_from_load",
-                "3": "query_saved_structure",
-                "4": "import_from_save"
+                "3": "query_saved_structure"
               }
             }
           ]
@@ -12940,8 +13055,7 @@
               "type": "u8",
               "mappings": {
                 "1": "export",
-                "2": "query",
-                "3": "import"
+                "2": "query"
               }
             }
           ]
@@ -13085,10 +13199,6 @@
                 "true": [
                   "container",
                   [
-                    {
-                      "name": "has",
-                      "type": "bool"
-                    },
                     {
                       "name": "url",
                       "type": "string"
@@ -13236,7 +13346,8 @@
               "type": "lu16",
               "mappings": {
                 "0": "deflate",
-                "1": "snappy"
+                "1": "snappy",
+                "65535": "none"
               }
             }
           ]
@@ -13644,7 +13755,7 @@
           "type": [
             "mapper",
             {
-              "type": "u8",
+              "type": "zigzag32",
               "mappings": {
                 "0": "helmet",
                 "1": "chestplate",
@@ -14017,7 +14128,7 @@
       [
         {
           "name": "runtime_id",
-          "type": "varint64"
+          "type": "varint"
         },
         {
           "name": "nbt",
@@ -14062,7 +14173,11 @@
       [
         {
           "name": "entity_id",
-          "type": "varint64"
+          "type": "varint"
+        },
+        {
+          "name": "dimension",
+          "type": "zigzag32"
         }
       ]
     ],
@@ -14098,7 +14213,7 @@
           "type": [
             "mapper",
             {
-              "type": "varint",
+              "type": "zigzag32",
               "mappings": {
                 "0": "open",
                 "1": "close"
@@ -14496,7 +14611,7 @@
           "type": [
             "mapper",
             {
-              "type": "zigzag32",
+              "type": "li32",
               "mappings": {
                 "0": "none",
                 "1": "attack",
@@ -14638,7 +14753,7 @@
         },
         {
           "name": "permission_level",
-          "type": "PermissionLevel"
+          "type": "PermissionLevelZigzag32"
         },
         {
           "name": "requested_permissions",
@@ -14754,8 +14869,12 @@
           "type": "bool"
         },
         {
-          "name": "payload",
-          "type": "nbt"
+          "name": "raw_variant_name",
+          "type": "string"
+        },
+        {
+          "name": "raw_variant_data",
+          "type": "string"
         }
       ]
     ],
@@ -15384,7 +15503,7 @@
           "type": [
             "mapper",
             {
-              "type": "varint",
+              "type": "zigzag32",
               "mappings": {
                 "0": "hide",
                 "1": "reset"
@@ -15397,7 +15516,7 @@
     "Element": [
       "mapper",
       {
-        "type": "varint",
+        "type": "zigzag32",
         "mappings": {
           "0": "PaperDoll",
           "1": "Armour",

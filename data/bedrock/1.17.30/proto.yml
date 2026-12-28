@@ -111,8 +111,11 @@ packet_disconnect:
    # Specifies if the disconnection screen should be hidden when the client is disconnected, 
    # meaning it will be sent directly to the main menu.
    hide_disconnect_reason: bool
-   # An optional message to show when disconnected.
-   message: string
+   _: hide_disconnect_reason ?
+      if true: void
+      default:
+         # An optional message to show when disconnected.
+         message: string
 
 
 packet_resource_packs_info:
@@ -967,7 +970,7 @@ packet_hurt_armor:
    !bound: client
    cause: zigzag32
    damage: zigzag32
-   armor_slots: zigzag64
+   armor_slots: varint64
 
 packet_set_entity_data:
    !id: 0x27
@@ -1822,7 +1825,7 @@ packet_update_equipment:
    window_type: WindowType
    # Size is the size of the horse inventory that should be opened. A bigger size does, in fact, change the
    # amount of slots displayed.
-   size: u8
+   size: zigzag32
    # EntityUniqueID is the unique ID of the entity whose equipment was 'updated' to the player. It is
    # typically the horse entity that had its inventory opened.
    entity_id: zigzag64
@@ -2133,7 +2136,7 @@ packet_photo_transfer:
    image_name: string
    # PhotoData is the raw data of the photo image. The format of this data may vary: Formats such as JPEG or
    # PNG work, as long as PhotoName has the correct extension.
-   image_data: string
+   image_data: ByteArray
    # BookID is the ID of the book that the photo is associated with. If the PhotoName in a book with this ID
    # is set to PhotoName, it will display the photo (provided Education Edition is used).
    # The photo image is downloaded to a sub-folder with this book ID.
@@ -2715,7 +2718,8 @@ packet_education_settings:
    agent_capabilities: has_agent_capabilities ?
       if true:
          has: bool
-         can_modify_blocks: bool
+         can_modify_blocks: has ?
+            if true: bool
    HasOverrideURI: bool
    OverrideURI: HasOverrideURI?
       if true: string
@@ -2724,7 +2728,6 @@ packet_education_settings:
    has_external_link_settings: bool
    external_link_settings: has_external_link_settings ?
       if true:
-         has: bool
          url: string
          display_name: string
 
@@ -3149,7 +3152,7 @@ packet_animate_entity:
    # StopCondition is a MoLang expression that specifies when the animation should be stopped.
    stop_condition: string
    # StopConditionVersion is the MoLang stop condition version.
-   stop_condition_version: li64
+   stop_condition_version: li32
    # Controller is the animation controller that is used to manage animations. These controllers decide when
    # to play which animation.
    controller: string
@@ -3259,7 +3262,7 @@ packet_add_volume_entity:
    !id: 0xa6
    !bound: client
    # The Runtime Entity ID
-   entity_id: varint64
+   entity_id: varint
    nbt: nbt
    engine_version: string
 
@@ -3268,7 +3271,7 @@ packet_remove_volume_entity:
    !id: 0xa7
    !bound: client
    # The Runtime Entity ID
-   entity_id: varint64
+   entity_id: varint
 
 # SimulationType is an in-progress packet. We currently do not know the use case.
 packet_simulation_type:
@@ -3287,7 +3290,7 @@ packet_npc_dialogue:
    # ActorUniqueID is the ID of the NPC being requested.
    entity_id: lu64
    # ActionType is the type of action for the packet.
-   action_type: varint =>
+   action_type: zigzag32 =>
       0: open
       1: close
    # Dialogue is the text that the client should see.
