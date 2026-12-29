@@ -351,11 +351,8 @@ MetadataDictionary: []varint
       136: aim_assist_priority_preset_id
       137: aim_assist_priority_category_id
       138: aim_assist_priority_actor_id
-      139: arrow_shooter_id
-      140: firework_direction
-      141: firework_shooter_id
-      142: reserved_139
-      143: nameplate_render_distance_max
+      139: flags_extended_2
+      140: nameplate_render_distance_max
    type: varint =>
       0: byte
       1: short
@@ -366,21 +363,20 @@ MetadataDictionary: []varint
       6: vec3i
       7: long
       8: vec3f
-   value: key ?
-      if flags: MetadataFlags1
-      if flags_extended: MetadataFlags2
-      if seat_third_person_camera_radius: lf32
-      if seat_camera_relax_distance_smoothing: lf32
-      default: type ?
-         if byte: i8
-         if short: li16
-         if int: zigzag32
-         if float: lf32
-         if string: string
-         if compound: nbt
-         if vec3i: vec3i
-         if long: zigzag64
-         if vec3f: vec3f
+   value: type ?
+      if byte: i8
+      if short: li16
+      if int: zigzag32
+      if float: lf32
+      if string: string
+      if compound: nbt
+      if vec3i: vec3i
+      if long: key ?
+         if flags: MetadataFlags1
+         if flags_extended: MetadataFlags2
+         if flags_extended_2: MetadataFlags3
+         default: zigzag64
+      if vec3f: vec3f
 
 MetadataFlags1: [ "bitflags", {
    "type": "zigzag64", 
@@ -449,8 +445,7 @@ MetadataFlags1: [ "bitflags", {
       "laying_egg",
       "rider_can_pick", #???
       "transition_sitting",
-      "eating",
-      "laying_down"
+      "eating"
    ]
 }]
 
@@ -458,6 +453,7 @@ MetadataFlags2: [ "bitflags", {
    "type": "zigzag64", 
    "big": true,
    "flags": [
+      "laying_down",
       "sneezing",
       "trusting",
       "rolling",
@@ -520,7 +516,14 @@ MetadataFlags2: [ "bitflags", {
       "body_rotation_always_follows_head",
       "can_use_vertical_movement_action",
       "rotation_locked_to_vehicle",
-      "uses_legacy_friction",
+      "uses_legacy_friction"
+   ]
+}]
+
+MetadataFlags3: [ "bitflags", {
+   "type": "zigzag64",
+   "big": true,
+   "flags": [
       "uses_uniform_air_drag",
       "nameplate_depth_tested"
    ]
@@ -1105,7 +1108,10 @@ ItemStackRequest:
          # crafting, where the old item is consumed.
          - results_deprecated
       _: type_id ?
-         if take or place or place_in_container or take_out_container:
+         # Since 1.21.20 these deprecated tags consume no payload. The game
+         # reader returns a null action; its writer omits it.
+         if place_in_container or take_out_container: void
+         if take or place:
             count: u8
             source: StackRequestSlotInfo
             destination: StackRequestSlotInfo
@@ -1420,14 +1426,18 @@ MaterialReducer:
       network_id: zigzag32
       count: zigzag32
 
-## Permissions
-
-# The permission level of a player, for example whether they are an Server Operator or not.
-PermissionLevel: u8 =>
+PermissionLevel_: =>
    0: visitor
    1: member
    2: operator
    3: custom
+
+## Permissions
+
+# The permission level of a player, for example whether they are an Server Operator or not.
+PermissionLevel: u8 => PermissionLevel_
+
+PermissionLevelZigzag32: zigzag32 => PermissionLevel_
 
 # The command permission level, for example if being run by a Player, an Op, or a Command Block.
 CommandPermissionLevel: u8 =>
@@ -1478,9 +1488,57 @@ WindowID_: =>
    122: hotbar
    123: fixed_inventory
    124: ui
+   125: registry
 
 WindowID: i8 => WindowID_
-WindowIDVarint: varint => WindowID_
+WindowIDVarint: varint =>
+   -100: drop_contents
+   -24: beacon
+   -23: trading_output
+   -22: trading_use_inputs
+   -21: trading_input_2
+   -20: trading_input_1
+   -17: enchant_output
+   -16: enchant_material
+   -15: enchant_input
+   -13: anvil_output
+   -12: anvil_result
+   -11: anvil_material
+   -10: container_input
+   -5: crafting_use_ingredient
+   -4: crafting_result
+   -3: crafting_remove_ingredient
+   -2: crafting_add_ingredient
+   -1: none
+   0: inventory
+   1: first
+   100: last
+   119: offhand
+   120: armor
+   121: creative
+   122: hotbar
+   123: fixed_inventory
+   124: ui
+   125: registry
+   # Unsigned wire keys; keep signed aliases for legacy VarInt readers.
+   4294967196: drop_contents
+   4294967272: beacon
+   4294967273: trading_output
+   4294967274: trading_use_inputs
+   4294967275: trading_input_2
+   4294967276: trading_input_1
+   4294967279: enchant_output
+   4294967280: enchant_material
+   4294967281: enchant_input
+   4294967283: anvil_output
+   4294967284: anvil_result
+   4294967285: anvil_material
+   4294967286: container_input
+   4294967291: crafting_use_ingredient
+   4294967292: crafting_result
+   4294967293: crafting_remove_ingredient
+   4294967294: crafting_add_ingredient
+   4294967295: none
 WindowIDZigzag32: zigzag32 => WindowID_
 
 WindowType: i8 =>
@@ -1590,7 +1648,6 @@ ContainerSlotType: u8 =>
    - smithing_table_template
    - crafter
    - dynamic
-   - registry # 125
    - recipe_food
    - recipe_blocks
    - recipe_furnace_items
@@ -1974,7 +2031,7 @@ SoundType: varint =>
    - Listening
    - Heartbeat
    - HornBreak
-   - _
+   - '378'
    - SculkSpread
    - SculkCharge
    - SculkSensorPlace
@@ -2019,9 +2076,9 @@ SoundType: varint =>
    - GoatBass7
    - GoatBass8
    - GoatBass9
-   - _
-   - _
-   - _
+   - '423'
+   - '424'
+   - '425'
    - ImitateWarden
    - ListeningAngry
    - ItemGiven
@@ -2118,7 +2175,7 @@ SoundType: varint =>
    - OminousBottleEndUse
    - MaceHeavySmashGround
    - OminousItemSpawnerSpawnItemBegin
-   - _
+   - '522'
    - ApplyEffectBadOmen
    - ApplyEffectRaidOmen
    - ApplyEffectTrialOmen
@@ -2131,7 +2188,7 @@ SoundType: varint =>
    - ImitateCreaking
    - BundleInsertFailed
    - SpongeAbsorb
-   - _
+   - '535'
    - BlockCreakingHeartTrail
    - CreakingHeartSpawn
    - Activate
@@ -2437,17 +2494,21 @@ CameraRotationOption:
 CameraSplineInstruction:
    # TotalTime is the total time for the spline animation.
    total_time: lf32
-   has_spline_type: bool
-   spline_type: has_spline_type ?
-      if true: string
+   spline_type: u8
    # Curve is the list of curve points defining the spline.
    curve: vec3f[]varint
    # ProgressKeyFrames is a list of key frames for the spline progress.
-   progress_key_frames: CameraProgressOption[]varint
+   progress_key_frames: []varint
+      value: lf32
+      time: lf32
+      ease_type: string
    # RotationOptions is a list of rotation keyframes for the spline.
-   rotation_options: CameraRotationOption[]varint
-   spline_identifier?: string
-   load_from_json?: bool
+   rotation_options: []varint
+      value: vec3f
+      time: lf32
+      ease_type: string
+   spline_identifier: string
+   load_from_json: bool
 
 CameraProgressOption:
    value: lf32
@@ -2459,7 +2520,7 @@ CameraProgressOption:
 CameraSplineDefinition:
    name: string
    total_time: lf32
-   spline_type?: string
+   spline_type: string
    control_points: vec3f[]varint
    progress_key_frames: CameraProgressOption[]varint
    rotation_key_frames: CameraRotationOption[]varint
@@ -2532,6 +2593,7 @@ MemoryCategoryCounter:
       - render_chunk_index_buffer
       - render_chunk_vertex_buffer
       - rendering
+      - rendering_render_registry
       - rendering_library
       - request_log
       - resource_packs
@@ -2540,7 +2602,6 @@ MemoryCategoryCounter:
       - sub_chunk_block_data
       - sub_chunk_light_data
       - textures
-      - vr
       - weather_renderer
       - world_generator
       - tasks
@@ -2730,8 +2791,11 @@ DisconnectFailReason: zigzag32 =>
    - deep_link_trying_to_open_demo_world_while_signed_in
    - async_join_task_denied
    - realms_timeline_required
-   - guest_withough_host
+   - guest_without_host
    - failed_to_join_experience
+   - nethernet_data_channel_closed
+   - discovery_environment_mismatch
+   - host_without_keys
    - host_signed_out
    - script_watchdog_exception
    - script_memory_limit_exceeded
@@ -2755,6 +2819,7 @@ FullContainerName:
 MovementEffectType: zigzag32 =>
    -1: invalid
    0: GLIDE_BOOST
+   1: DOLPHIN_BOOST
 
 # BiomeDefinition represents a biome definition in the game. This can be a vanilla biome or a completely
 # custom biome.
@@ -3089,7 +3154,6 @@ EaseType: u8 =>
    - InElastic
    - OutElastic
    - InOutElastic
-   - InverseLerp
 
 ParameterKeyframeValue:
    # Time is the time of the keyframe.
@@ -3162,13 +3226,17 @@ DataStorePropertyValue:
       0: none
       1: bool
       2: int64
+      3: double
       4: string
+      5: list
       6: map
    value: type ?
       if none: void
       if bool: bool
       if int64: li64
+      if double: lf64
       if string: string
+      if list: DataStorePropertyValue[]varint
       if map: DataStoreMapEntry[]varint
 
 DataStoreMapEntry:
@@ -3176,7 +3244,7 @@ DataStoreMapEntry:
    value: DataStorePropertyValue
 
 DataStoreChangeEntry:
-   change_type: lu32 =>
+   change_type: varint =>
       0: update
       1: change
       2: removal
@@ -3185,7 +3253,7 @@ DataStoreChangeEntry:
          name: string
          property: string
          path: string
-         data_type: lu32 =>
+         data_type: varint =>
             0: double
             1: bool
             2: string
@@ -3246,14 +3314,7 @@ WorldClockData:
 
 AttributeLayerSettings:
    priority: li32
-   weight_type: varint =>
-      0: float
-      1: string
-   _: weight_type ?
-      if float:
-         float_weight: lf32
-      if string:
-         string_weight: string
+   weight: lf32
    enabled: bool
    transitions_paused: bool
 
@@ -3265,15 +3326,15 @@ AttributeData:
    _: type ?
       if bool:
          bool_value: bool
-         bool_operation?: li32
+         bool_operation: string
       if float:
          float_value: lf32
-         float_operation?: li32
+         float_operation: string
          float_constraint_min?: lf32
          float_constraint_max?: lf32
       if colour:
-         colour_value: li32
-         colour_operation?: li32
+         colour_value: '["array", { "count": 4, "type": "li32" }]'
+         colour_operation: string
 
 EnvironmentAttributeData:
    attribute_name: string
@@ -3282,7 +3343,7 @@ EnvironmentAttributeData:
    to_attribute?: AttributeData
    current_transition_ticks: lu32
    total_transition_ticks: lu32
-   ease_type: li32
+   ease_type: string
 
 AttributeLayerData:
    name: string

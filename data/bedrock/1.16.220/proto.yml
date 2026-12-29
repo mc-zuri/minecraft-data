@@ -111,8 +111,11 @@ packet_disconnect:
    # Specifies if the disconnection screen should be hidden when the client is disconnected, 
    # meaning it will be sent directly to the main menu.
    hide_disconnect_reason: bool
-   # An optional message to show when disconnected.
-   message: string
+   _: hide_disconnect_reason ?
+      if true: void
+      default:
+         # An optional message to show when disconnected.
+         message: string
 
 
 packet_resource_packs_info:
@@ -878,7 +881,8 @@ packet_player_action:
 packet_hurt_armor:
    !id: 0x26
    !bound: client
-   health: zigzag32
+   cause: zigzag32
+   damage: zigzag32
 
 packet_set_entity_data:
    !id: 0x27
@@ -1724,7 +1728,7 @@ packet_update_equipment:
    window_type: WindowType
    # Size is the size of the horse inventory that should be opened. A bigger size does, in fact, change the
    # amount of slots displayed.
-   size: u8
+   size: zigzag32
    # EntityUniqueID is the unique ID of the entity whose equipment was 'updated' to the player. It is
    # typically the horse entity that had its inventory opened.
    entity_id: zigzag64
@@ -2021,7 +2025,7 @@ packet_photo_transfer:
    image_name: string
    # PhotoData is the raw data of the photo image. The format of this data may vary: Formats such as JPEG or
    # PNG work, as long as PhotoName has the correct extension.
-   image_data: string
+   image_data: ByteArray
    # BookID is the ID of the book that the photo is associated with. If the PhotoName in a book with this ID
    # is set to PhotoName, it will display the photo (provided Education Edition is used).
    # The photo image is downloaded to a sub-folder with this book ID.

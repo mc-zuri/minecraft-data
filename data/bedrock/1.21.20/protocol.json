@@ -887,28 +887,28 @@
               "type": [
                 "switch",
                 {
-                  "compareTo": "key",
+                  "compareTo": "type",
                   "fields": {
-                    "flags": "MetadataFlags1",
-                    "flags_extended": "MetadataFlags2"
-                  },
-                  "default": [
-                    "switch",
-                    {
-                      "compareTo": "type",
-                      "fields": {
-                        "byte": "i8",
-                        "short": "li16",
-                        "int": "zigzag32",
-                        "float": "lf32",
-                        "string": "string",
-                        "compound": "nbt",
-                        "vec3i": "vec3i",
-                        "long": "zigzag64",
-                        "vec3f": "vec3f"
+                    "byte": "i8",
+                    "short": "li16",
+                    "int": "zigzag32",
+                    "float": "lf32",
+                    "string": "string",
+                    "compound": "nbt",
+                    "vec3i": "vec3i",
+                    "long": [
+                      "switch",
+                      {
+                        "compareTo": "key",
+                        "fields": {
+                          "flags": "MetadataFlags1",
+                          "flags_extended": "MetadataFlags2"
+                        },
+                        "default": "zigzag64"
                       }
-                    }
-                  ]
+                    ],
+                    "vec3f": "vec3f"
+                  }
                 }
               ]
             }
@@ -985,8 +985,7 @@
           "laying_egg",
           "rider_can_pick",
           "transition_sitting",
-          "eating",
-          "laying_down"
+          "eating"
         ]
       }
     ],
@@ -996,6 +995,7 @@
         "type": "zigzag64",
         "big": true,
         "flags": [
+          "laying_down",
           "sneezing",
           "trusting",
           "rolling",
@@ -2707,6 +2707,8 @@
                       {
                         "compareTo": "type_id",
                         "fields": {
+                          "place_in_container": "void",
+                          "take_out_container": "void",
                           "take": [
                             "container",
                             [
@@ -2725,40 +2727,6 @@
                             ]
                           ],
                           "place": [
-                            "container",
-                            [
-                              {
-                                "name": "count",
-                                "type": "u8"
-                              },
-                              {
-                                "name": "source",
-                                "type": "StackRequestSlotInfo"
-                              },
-                              {
-                                "name": "destination",
-                                "type": "StackRequestSlotInfo"
-                              }
-                            ]
-                          ],
-                          "place_in_container": [
-                            "container",
-                            [
-                              {
-                                "name": "count",
-                                "type": "u8"
-                              },
-                              {
-                                "name": "source",
-                                "type": "StackRequestSlotInfo"
-                              },
-                              {
-                                "name": "destination",
-                                "type": "StackRequestSlotInfo"
-                              }
-                            ]
-                          ],
-                          "take_out_container": [
                             "container",
                             [
                               {
@@ -3520,6 +3488,18 @@
         }
       }
     ],
+    "PermissionLevelZigzag32": [
+      "mapper",
+      {
+        "type": "zigzag32",
+        "mappings": {
+          "0": "visitor",
+          "1": "member",
+          "2": "operator",
+          "3": "custom"
+        }
+      }
+    ],
     "CommandPermissionLevel": [
       "mapper",
       {
@@ -3597,6 +3577,23 @@
           "122": "hotbar",
           "123": "fixed_inventory",
           "124": "ui",
+          "4294967196": "drop_contents",
+          "4294967272": "beacon",
+          "4294967273": "trading_output",
+          "4294967274": "trading_use_inputs",
+          "4294967275": "trading_input_2",
+          "4294967276": "trading_input_1",
+          "4294967279": "enchant_output",
+          "4294967280": "enchant_material",
+          "4294967281": "enchant_input",
+          "4294967283": "anvil_output",
+          "4294967284": "anvil_result",
+          "4294967285": "anvil_material",
+          "4294967286": "container_input",
+          "4294967291": "crafting_use_ingredient",
+          "4294967292": "crafting_result",
+          "4294967293": "crafting_remove_ingredient",
+          "4294967294": "crafting_add_ingredient",
           "-100": "drop_contents",
           "-24": "beacon",
           "-23": "trading_output",
@@ -3614,7 +3611,8 @@
           "-4": "crafting_result",
           "-3": "crafting_remove_ingredient",
           "-2": "crafting_add_ingredient",
-          "-1": "none"
+          "-1": "none",
+          "4294967295": "none"
         }
       }
     ],
@@ -4200,9 +4198,9 @@
           "420": "goat_bass_7",
           "421": "goat_bass_8",
           "422": "goat_bass_9",
-          "423": "_",
-          "424": "_",
-          "425": "_",
+          "423": "423",
+          "424": "424",
+          "425": "425",
           "426": "ImitateWarden",
           "427": "ListeningAngry",
           "428": "ItemGiven",
@@ -4287,7 +4285,7 @@
           "507": "vault_deactivate",
           "508": "hurt_reduced",
           "509": "wind_charge_burst",
-          "510": "_",
+          "510": "510",
           "511": "armor_crack_wolf",
           "512": "armor_break_wolf",
           "513": "armor_repair_wolf",
@@ -4299,7 +4297,7 @@
           "519": "ominous_bottle_end_use",
           "520": "mace_smash_heavy_ground",
           "521": "ominous_item_spawner_spawn_item_begin",
-          "522": "_",
+          "522": "522",
           "523": "apply_effect_bad_omen",
           "524": "apply_effect_raid_omen",
           "525": "apply_effect_trial_omen",
@@ -5740,7 +5738,7 @@
         },
         {
           "name": "permission_level",
-          "type": "PermissionLevel"
+          "type": "PermissionLevelZigzag32"
         },
         {
           "name": "server_chunk_tick_range",
@@ -6921,7 +6919,7 @@
         },
         {
           "name": "armor_slots",
-          "type": "zigzag64"
+          "type": "varint64"
         }
       ]
     ],
@@ -7412,6 +7410,7 @@
             {
               "compareTo": "sub_chunk_count",
               "fields": {
+                "4294967294": "lu16",
                 "-2": "lu16"
               }
             }
@@ -8355,7 +8354,7 @@
         },
         {
           "name": "version",
-          "type": "varint"
+          "type": "zigzag32"
         }
       ]
     ],
@@ -8574,7 +8573,7 @@
         },
         {
           "name": "size",
-          "type": "u8"
+          "type": "zigzag32"
         },
         {
           "name": "entity_id",
@@ -9093,7 +9092,7 @@
         },
         {
           "name": "image_data",
-          "type": "string"
+          "type": "ByteArray"
         },
         {
           "name": "book_id",
@@ -10050,7 +10049,15 @@
                     },
                     {
                       "name": "can_modify_blocks",
-                      "type": "bool"
+                      "type": [
+                        "switch",
+                        {
+                          "compareTo": "has",
+                          "fields": {
+                            "true": "bool"
+                          }
+                        }
+                      ]
                     }
                   ]
                 ]
@@ -10092,10 +10099,6 @@
                 "true": [
                   "container",
                   [
-                    {
-                      "name": "has",
-                      "type": "bool"
-                    },
                     {
                       "name": "url",
                       "type": "string"
@@ -11148,7 +11151,7 @@
       [
         {
           "name": "runtime_id",
-          "type": "varint64"
+          "type": "varint"
         },
         {
           "name": "nbt",
@@ -11193,7 +11196,11 @@
       [
         {
           "name": "entity_id",
-          "type": "varint64"
+          "type": "varint"
+        },
+        {
+          "name": "dimension",
+          "type": "zigzag32"
         }
       ]
     ],
@@ -11229,7 +11236,7 @@
           "type": [
             "mapper",
             {
-              "type": "varint",
+              "type": "zigzag32",
               "mappings": {
                 "0": "open",
                 "1": "close"
@@ -11709,7 +11716,7 @@
           "type": [
             "mapper",
             {
-              "type": "zigzag32",
+              "type": "li32",
               "mappings": {
                 "0": "none",
                 "1": "attack",
@@ -11851,7 +11858,7 @@
         },
         {
           "name": "permission_level",
-          "type": "PermissionLevel"
+          "type": "PermissionLevelZigzag32"
         },
         {
           "name": "requested_permissions",

@@ -340,21 +340,19 @@ MetadataDictionary: []varint
       6: vec3i
       7: long
       8: vec3f
-   value: key ?
-      if flags: MetadataFlags1
-      if flags_extended: MetadataFlags2
-      if seat_third_person_camera_radius: lf32
-      if seat_camera_relax_distance_smoothing: lf32
-      default: type ?
-         if byte: i8
-         if short: li16
-         if int: zigzag32
-         if float: lf32
-         if string: string
-         if compound: nbt
-         if vec3i: vec3i
-         if long: zigzag64
-         if vec3f: vec3f
+   value: type ?
+      if byte: i8
+      if short: li16
+      if int: zigzag32
+      if float: lf32
+      if string: string
+      if compound: nbt
+      if vec3i: vec3i
+      if long: key ?
+         if flags: MetadataFlags1
+         if flags_extended: MetadataFlags2
+         default: zigzag64
+      if vec3f: vec3f
 
 MetadataFlags1: [ "bitflags", {
    "type": "zigzag64", 
@@ -423,8 +421,7 @@ MetadataFlags1: [ "bitflags", {
       "laying_egg",
       "rider_can_pick", #???
       "transition_sitting",
-      "eating",
-      "laying_down"
+      "eating"
    ]
 }]
 
@@ -432,6 +429,7 @@ MetadataFlags2: [ "bitflags", {
    "type": "zigzag64", 
    "big": true,
    "flags": [
+      "laying_down",
       "sneezing",
       "trusting",
       "rolling",
@@ -1073,7 +1071,10 @@ ItemStackRequest:
          # crafting, where the old item is consumed.
          - results_deprecated
       _: type_id ?
-         if take or place or place_in_container or take_out_container:
+         # Since 1.21.20 these deprecated tags consume no payload. The game
+         # reader returns a null action; its writer omits it.
+         if place_in_container or take_out_container: void
+         if take or place:
             count: u8
             source: StackRequestSlotInfo
             destination: StackRequestSlotInfo
@@ -1388,14 +1389,18 @@ MaterialReducer:
       network_id: zigzag32
       count: zigzag32
 
-## Permissions
-
-# The permission level of a player, for example whether they are an Server Operator or not.
-PermissionLevel: u8 =>
+PermissionLevel_: =>
    0: visitor
    1: member
    2: operator
    3: custom
+
+## Permissions
+
+# The permission level of a player, for example whether they are an Server Operator or not.
+PermissionLevel: u8 => PermissionLevel_
+
+PermissionLevelZigzag32: zigzag32 => PermissionLevel_
 
 # The command permission level, for example if being run by a Player, an Op, or a Command Block.
 CommandPermissionLevel: u8 =>
@@ -1446,9 +1451,57 @@ WindowID_: =>
    122: hotbar
    123: fixed_inventory
    124: ui
+   125: registry
 
 WindowID: i8 => WindowID_
-WindowIDVarint: varint => WindowID_
+WindowIDVarint: varint =>
+   -100: drop_contents
+   -24: beacon
+   -23: trading_output
+   -22: trading_use_inputs
+   -21: trading_input_2
+   -20: trading_input_1
+   -17: enchant_output
+   -16: enchant_material
+   -15: enchant_input
+   -13: anvil_output
+   -12: anvil_result
+   -11: anvil_material
+   -10: container_input
+   -5: crafting_use_ingredient
+   -4: crafting_result
+   -3: crafting_remove_ingredient
+   -2: crafting_add_ingredient
+   -1: none
+   0: inventory
+   1: first
+   100: last
+   119: offhand
+   120: armor
+   121: creative
+   122: hotbar
+   123: fixed_inventory
+   124: ui
+   125: registry
+   # Unsigned wire keys; keep signed aliases for legacy VarInt readers.
+   4294967196: drop_contents
+   4294967272: beacon
+   4294967273: trading_output
+   4294967274: trading_use_inputs
+   4294967275: trading_input_2
+   4294967276: trading_input_1
+   4294967279: enchant_output
+   4294967280: enchant_material
+   4294967281: enchant_input
+   4294967283: anvil_output
+   4294967284: anvil_result
+   4294967285: anvil_material
+   4294967286: container_input
+   4294967291: crafting_use_ingredient
+   4294967292: crafting_result
+   4294967293: crafting_remove_ingredient
+   4294967294: crafting_add_ingredient
+   4294967295: none
 WindowIDZigzag32: zigzag32 => WindowID_
 
 WindowType: i8 =>
@@ -1939,7 +1992,7 @@ SoundType: varint =>
    - Listening
    - Heartbeat
    - HornBreak
-   - _
+   - '378'
    - SculkSpread
    - SculkCharge
    - SculkSensorPlace
@@ -1984,9 +2037,9 @@ SoundType: varint =>
    - GoatBass7
    - GoatBass8
    - GoatBass9
-   - _
-   - _
-   - _
+   - '423'
+   - '424'
+   - '425'
    - ImitateWarden
    - ListeningAngry
    - ItemGiven
@@ -2083,7 +2136,7 @@ SoundType: varint =>
    - OminousBottleEndUse
    - MaceHeavySmashGround
    - OminousItemSpawnerSpawnItemBegin
-   - _
+   - '522'
    - ApplyEffectBadOmen
    - ApplyEffectRaidOmen
    - ApplyEffectTrialOmen
@@ -2096,7 +2149,7 @@ SoundType: varint =>
    - ImitateCreaking
    - BundleInsertFailed
    - SpongeAbsorb
-   - _
+   - '535'
    - BlockCreakingHeartTrail
    - CreakingHeartSpawn
    - Activate
@@ -2398,15 +2451,21 @@ CameraRotationOption:
 CameraSplineInstruction:
    # TotalTime is the total time for the spline animation.
    total_time: lf32
-   has_spline_type: bool
-   spline_type: has_spline_type ?
-      if true: u8
+   spline_type: u8
    # Curve is the list of curve points defining the spline.
    curve: vec3f[]varint
    # ProgressKeyFrames is a list of key frames for the spline progress.
-   progress_key_frames: CameraProgressOption[]varint
+   progress_key_frames: []varint
+      value: lf32
+      time: lf32
+      ease_type: u8
    # RotationOptions is a list of rotation keyframes for the spline.
-   rotation_options: CameraRotationOption[]varint
+   rotation_options: []varint
+      value: vec3f
+      time: lf32
+      ease_type: u8
+   spline_identifier: string
+   load_from_json: bool
 
 CameraProgressOption:
    value: lf32
@@ -2417,7 +2476,21 @@ CameraProgressOption:
 
 CameraSplineDefinition:
    name: string
-   instruction: CameraSplineInstruction
+   total_time: lf32
+   spline_type: string
+   control_points: vec3f[]varint
+   progress_key_frames: []varint
+      value: lf32
+      time: lf32
+      has_ease_type: bool
+      ease_type: has_ease_type ?
+         if true: string
+   rotation_key_frames: []varint
+      value: vec3f
+      time: lf32
+      has_ease_type: bool
+      ease_type: has_ease_type ?
+         if true: string
 
 CameraAimAssistActorPriorityData:
    preset_index: li32
@@ -2662,8 +2735,11 @@ DisconnectFailReason: zigzag32 =>
    - deep_link_trying_to_open_demo_world_while_signed_in
    - async_join_task_denied
    - realms_timeline_required
-   - guest_withough_host
+   - guest_without_host
    - failed_to_join_experience
+   - nethernet_data_channel_closed
+   - discovery_environment_mismatch
+   - host_without_keys
    - host_signed_out
    - script_watchdog_exception
    - script_memory_limit_exceeded
@@ -2683,6 +2759,7 @@ FullContainerName:
 MovementEffectType: zigzag32 =>
    -1: invalid
    0: GLIDE_BOOST
+   1: DOLPHIN_BOOST
 
 # BiomeDefinition represents a biome definition in the game. This can be a vanilla biome or a completely
 # custom biome.
@@ -3044,3 +3121,26 @@ DebugMarkerData:
    position: vec3f
    color: lu32
    duration: lu64
+
+DataStorePropertyValue:
+   type: li32 =>
+      0: none
+      1: bool
+      2: int64
+      3: double
+      4: string
+      5: list
+      6: map
+   value: type ?
+      if none: void
+      if bool: bool
+      if int64: li64
+      if double: lf64
+      if string: string
+      if list: DataStorePropertyValue[]varint
+      if map: DataStoreMapEntry[]varint
+
+DataStoreMapEntry:
+   key: string
+   value: DataStorePropertyValue
+

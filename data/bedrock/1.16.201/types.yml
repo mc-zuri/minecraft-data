@@ -245,19 +245,19 @@ MetadataDictionary: []varint
       6: vec3i
       7: long
       8: vec3f
-   value: key ?
-      if flags: MetadataFlags1
-      if flags_extended: MetadataFlags2
-      default: type ?
-         if byte: i8
-         if short: li16
-         if int: zigzag32
-         if float: lf32
-         if string: string
-         if compound: nbt
-         if vec3i: vec3i
-         if long: zigzag64
-         if vec3f: vec3f
+   value: type?
+      if byte: i8
+      if short: li16
+      if int: zigzag32
+      if float: lf32
+      if string: string
+      if compound: nbt
+      if vec3i: vec3i
+      if long: key ?
+         if flags: MetadataFlags1
+         if flags_extended: MetadataFlags2
+         default: zigzag64
+      if vec3f: vec3f
 
 MetadataFlags1: [ "bitflags", {
    "type": "zigzag64",
@@ -442,8 +442,8 @@ Transaction:
          100: craft_slot
          99999: craft
       _: source_type?
-         if container:
-            inventory_id: varint
+         if container or craft:
+            inventory_id: zigzag32
          if world_interaction:
             flags: varint
          if craft or craft_slot:
@@ -474,7 +474,7 @@ Transaction:
          face: zigzag32
          # HotBarSlot is the hot bar slot that the player was holding while clicking the block. It should be used
          # to ensure that the hot bar slot and held item are correctly synchronised with the server.
-         hotbar_slot: varint
+         hotbar_slot: zigzag32
          # HeldItem is the item that was held to interact with the block. The server should check if this item
          # is actually present in the HotBarSlot.
          held_item: Item
@@ -630,7 +630,7 @@ Skin:
    cape_data: SkinImage
    geometry_data: string
    animation_data: string
-   premium: string
+   premium: bool
    persona: bool
    cape_on_classic: bool
    cape_id: string
@@ -666,7 +666,8 @@ PlayerRecords:
             is_host: bool
          if remove:
             uuid: uuid
-   verified: bool[]$records_count
+   verified: type ?
+      if add: bool[]$records_count
 
 ScoreEntries:
    type: u8 =>
@@ -676,8 +677,8 @@ ScoreEntries:
       scoreboard_id: zigzag64
       objective_name: string
       score: li32
-      _: type?
-         if remove:
+      _: ../type?
+         if change:
             entry_type: i8 =>
                1: player
                2: entity
@@ -710,9 +711,70 @@ EnchantOptions: []varint
    name: string
    option_id: varint
 
+ContainerSlotType: u8 =>
+   - anvil_input
+   - anvil_material
+   - anvil_result
+   - smithing_table_input
+   - smithing_table_material
+   - smithing_table_result
+   - armor
+   - container
+   - beacon_payment
+   - brewing_input
+   - brewing_result
+   - brewing_fuel
+   - hotbar_and_inventory
+   - crafting_input
+   - crafting_output
+   - recipe_construction
+   - recipe_nature
+   - recipe_items
+   - recipe_search
+   - recipe_search_bar
+   - recipe_equipment
+   - enchanting_input
+   - enchanting_lapis
+   - furnace_fuel
+   - furnace_ingredient
+   - furnace_output
+   - horse_equip
+   - hotbar
+   - inventory
+   - shulker
+   - trade_ingredient1
+   - trade_ingredient2
+   - trade_result
+   - offhand
+   - compcreate_input
+   - compcreate_output
+   - elemconstruct_output
+   - matreduce_input
+   - matreduce_output
+   - labtable_input
+   - loom_input
+   - loom_dye
+   - loom_material
+   - loom_result
+   - blast_furnace_ingredient
+   - smoker_ingredient
+   - trade2_ingredient1
+   - trade2_ingredient2
+   - trade2_result
+   - grindstone_input
+   - grindstone_additional
+   - grindstone_result
+   - stonecutter_input
+   - stonecutter_result
+   - cartography_input
+   - cartography_additional
+   - cartography_result
+   - barrel
+   - cursor
+   - creative_output
 
 StackRequestSlotInfo:
-   container_id: u8
+   container_id: ContainerSlotType
    slot_id: u8
    stack_id: zigzag32
 
@@ -840,12 +902,15 @@ ItemStackRequests: []varint
    custom_names: string[]varint
 
 ItemStackResponses: []varint
-   result: u8
+   result: u8 =>
+      0: ok
+      1: error
    request_id: zigzag32
+   # a refused request's response names no containers
    _: result ?
-      if 0:
+      if ok:
          containers: []varint
-            container_id: u8
+            container_id: ContainerSlotType
             slots: []varint
                slot: u8
                hotbar_slot: u8
@@ -951,8 +1016,29 @@ WindowIDVarint: varint =>
    122: hotbar
    123: fixed_inventory
    124: ui
+   # Unsigned wire keys; keep signed aliases for legacy VarInt readers.
+   4294967196: drop_contents
+   4294967272: beacon
+   4294967273: trading_output
+   4294967274: trading_use_inputs
+   4294967275: trading_input_2
+   4294967276: trading_input_1
+   4294967279: enchant_output
+   4294967280: enchant_material
+   4294967281: enchant_input
+   4294967283: anvil_output
+   4294967284: anvil_result
+   4294967285: anvil_material
+   4294967286: container_input
+   4294967291: crafting_use_ingredient
+   4294967292: crafting_result
+   4294967293: crafting_remove_ingredient
+   4294967294: crafting_add_ingredient
+   4294967295: none
 
-WindowType: u8 =>
+WindowType: i8 =>
+   -9: none
+   -1: inventory
    0: container
    1: workbench
    2: furnace
@@ -1125,3 +1211,57 @@ StructureBlockSettings:
    seed: lu32
    # Pivot is the pivot around which the structure may be rotated.
    pivot: vec3f
+
+TrackedObject:
+   # Type is the type of the tracked object. It is either MapObjectTypeEntity or MapObjectTypeBlock.
+   type: li32 =>
+      0: entity
+      1: block
+   # EntityUniqueID is the unique ID of the entity, if the tracked object was an entity. It needs not to be
+   # filled out if Type is not MapObjectTypeEntity.
+   entity_unique_id: type ?
+      if entity: zigzag64
+   # BlockPosition is the position of the block, if the tracked object was a block. It needs not to be
+   # filled out if Type is not MapObjectTypeBlock.
+   block_position: type ?
+      if block: BlockCoordinates
+
+MapDecoration:
+   type: u8 =>
+   - marker_white
+   - marker_green
+   - marker_red
+   - marker_blue
+   - cross_white
+   - triangle_red
+   - square_white
+   - marker_sign
+   - marker_pink
+   - marker_orange
+   - marker_yellow
+   - marker_teal
+   - triangle_green
+   - small_square_white
+   - mansion
+   - monument
+   - no_draw
+   - village_desert
+   - village_plains
+   - village_savanna
+   - village_snowy
+   - village_taiga
+   - jungle_temple
+   - witch_hut
+   # Rotation is the rotation of the map decoration. It is byte due to the 16 fixed directions that the
+   # map decoration may face.
+   rotation: u8
+   # X is the offset on the X axis in pixels of the decoration.
+   x: u8
+   # Y is the offset on the Y axis in pixels of the decoration.
+   y: u8
+   # Label is the name of the map decoration. This name may be of any value.
+   label: string
+   # Colour is the colour of the map decoration. Some map decoration types have a specific colour set
+   # automatically, whereas others may be changed.
+   color_abgr: varint
+
