@@ -12501,7 +12501,7 @@
         },
         {
           "name": "position",
-          "type": "vec3i"
+          "type": "BlockCoordinates"
         }
       ]
     ],

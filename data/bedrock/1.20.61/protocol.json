@@ -9537,7 +9537,7 @@
         },
         {
           "name": "position",
-          "type": "vec3i"
+          "type": "BlockCoordinates"
         },
         {
           "name": "drop_book",

@@ -2831,7 +2831,7 @@ packet_lectern_update:
    page_count: u8
    # Position is the position of the lectern that was updated. If no lectern is at the block position,
    # the packet should be ignored.
-   position: vec3i
+   position: BlockCoordinates
 
 # This packet was removed.
 packet_video_stream_connect:
