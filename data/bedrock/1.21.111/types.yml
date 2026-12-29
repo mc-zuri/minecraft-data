@@ -1296,31 +1296,8 @@ MapDecoration:
    - village_snowy
    - village_taiga
    - jungle_temple
-   - witch_hut =>
-   - marker_white
-   - marker_green
-   - marker_red
-   - marker_blue
-   - cross_white
-   - triangle_red
-   - square_white
-   - marker_sign
-   - marker_pink
-   - marker_orange
-   - marker_yellow
-   - marker_teal
-   - triangle_green
-   - small_square_white
-   - mansion
-   - monument
-   - no_draw
-   - village_desert
-   - village_plains
-   - village_savanna
-   - village_snowy
-   - village_taiga
-   - jungle_temple
    - witch_hut
+   - trial_chambers
    # Rotation is the rotation of the map decoration. It is byte due to the 16 fixed directions that the
    # map decoration may face.
    rotation: u8
@@ -1333,7 +1310,6 @@ MapDecoration:
    # Colour is the colour of the map decoration. Some map decoration types have a specific colour set
    # automatically, whereas others may be changed.
    color_abgr: varint
-
 
 StructureBlockSettings:
    # PaletteName is the name of the palette used in the structure. Currently, it seems that this field is

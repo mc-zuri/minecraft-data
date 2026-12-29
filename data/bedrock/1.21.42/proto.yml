@@ -1872,11 +1872,10 @@ packet_available_commands:
 # with enums that have a big amount of options. To illustrate, it can make
 # <false|true|yes|no> <$Name: bool>.
 CommandFlags: [ "bitfield", [
-   { "name": "unused", "size": 1, "signed": false },
-   { "name": "collapse_enum", "size": 1, "signed": false },
-   { "name": "has_semantic_constraint", "size": 1, "signed": false },
+   { "name": "unused", "size": 5, "signed": false },
    { "name": "as_chained_command", "size": 1, "signed": false },
-   { "name": "unknown2", "size": 4, "signed": false }, # 4 unused upper bits
+   { "name": "has_semantic_constraint", "size": 1, "signed": false },
+   { "name": "collapse_enum", "size": 1, "signed": false },
 ]]
 
 # enum_size_based_on_values_len: native
@@ -3207,6 +3206,7 @@ InputFlag: [ "bitflags", {
       "vertical_collision",
       "down_left",
       "down_right",
+      "start_using_item",
       "camera_relative_movement_enabled",
       "rot_controlled_by_move_direction",
       "start_spin_attack",

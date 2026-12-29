@@ -1896,11 +1896,10 @@ packet_available_commands:
 # with enums that have a big amount of options. To illustrate, it can make
 # <false|true|yes|no> <$Name: bool>.
 CommandFlags: [ "bitfield", [
-   { "name": "unused", "size": 1, "signed": false },
-   { "name": "collapse_enum", "size": 1, "signed": false },
-   { "name": "has_semantic_constraint", "size": 1, "signed": false },
+   { "name": "unused", "size": 5, "signed": false },
    { "name": "as_chained_command", "size": 1, "signed": false },
-   { "name": "unknown2", "size": 4, "signed": false }, # 4 unused upper bits
+   { "name": "has_semantic_constraint", "size": 1, "signed": false },
+   { "name": "collapse_enum", "size": 1, "signed": false },
 ]]
 
 # enum_size_based_on_values_len: native
@@ -4504,9 +4503,8 @@ packet_player_video_capture:
 packet_player_update_entity_overrides:
    !id: 0x145
    !bound: client
-   # EntityRuntimeID is the runtime ID of the entity. The runtime ID is unique for each world session, and
-   # entities are generally identified in packets using this runtime ID.
-   runtime_id: varint64
+   # The persistent unique ID of the target entity.
+   entity_unique_id: zigzag64
    # PropertyIndex is the index of the property to modify. The index is unique for each property of an entity.
    property_index: varint
    # Type is the type of action to perform with the property. It is one of the constants above.
@@ -4548,7 +4546,7 @@ packet_clientbound_controls_scheme:
 # ServerScriptDebugDrawer instructs the client to render debug shapes for development visualisations.
 packet_server_script_debug_drawer:
    !id: 0x148
-   !bound: server
+   !bound: client
    shapes: []varint
       network_id: varint64
       shape_type?: u8 =>
@@ -4563,12 +4561,29 @@ packet_server_script_debug_drawer:
       rotation?: vec3f
       time_left?: lf32
       color?: li32
-      text?: string
-      box_bound?: vec3f
-      line_end_location?: vec3f
-      arrow_head_length?: lf32
-      arrow_head_radius?: lf32
-      segment_count?: u8
+      dimension_id: zigzag32
+      extra_shape_data_type: varint =>
+         0: none
+         1: arrow
+         2: text
+         3: box
+         4: line
+         5: sphere
+      extra_shape_data: extra_shape_data_type ?
+         if none: void
+         if arrow:
+            end_location?: vec3f
+            head_length?: lf32
+            head_radius?: lf32
+            segment_count?: u8
+         if text:
+            text: string
+         if box:
+            bound: vec3f
+         if line:
+            end_location: vec3f
+         if sphere:
+            segment_count: u8
 
 # ServerBoundPackSettingChange
 packet_serverbound_pack_setting_change:

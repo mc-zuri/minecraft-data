@@ -3280,31 +3280,8 @@
                 "20": "village_snowy",
                 "21": "village_taiga",
                 "22": "jungle_temple",
-                "23": "witch_hut =>",
-                "24": "marker_white",
-                "25": "marker_green",
-                "26": "marker_red",
-                "27": "marker_blue",
-                "28": "cross_white",
-                "29": "triangle_red",
-                "30": "square_white",
-                "31": "marker_sign",
-                "32": "marker_pink",
-                "33": "marker_orange",
-                "34": "marker_yellow",
-                "35": "marker_teal",
-                "36": "triangle_green",
-                "37": "small_square_white",
-                "38": "mansion",
-                "39": "monument",
-                "40": "no_draw",
-                "41": "village_desert",
-                "42": "village_plains",
-                "43": "village_savanna",
-                "44": "village_snowy",
-                "45": "village_taiga",
-                "46": "jungle_temple",
-                "47": "witch_hut"
+                "23": "witch_hut",
+                "24": "trial_chambers"
               }
             }
           ]
@@ -9828,11 +9805,11 @@
       [
         {
           "name": "unused",
-          "size": 1,
+          "size": 5,
           "signed": false
         },
         {
-          "name": "collapse_enum",
+          "name": "as_chained_command",
           "size": 1,
           "signed": false
         },
@@ -9842,13 +9819,8 @@
           "signed": false
         },
         {
-          "name": "as_chained_command",
+          "name": "collapse_enum",
           "size": 1,
-          "signed": false
-        },
-        {
-          "name": "unknown2",
-          "size": 4,
           "signed": false
         }
       ]
@@ -14774,8 +14746,8 @@
       "container",
       [
         {
-          "name": "runtime_id",
-          "type": "varint64"
+          "name": "entity_unique_id",
+          "type": "zigzag64"
         },
         {
           "name": "property_index",
@@ -14938,45 +14910,115 @@
                     ]
                   },
                   {
-                    "name": "text",
+                    "name": "dimension_id",
                     "type": [
                       "option",
-                      "string"
+                      "zigzag32"
                     ]
                   },
                   {
-                    "name": "box_bound",
+                    "name": "attached_to_entity_id",
                     "type": [
                       "option",
-                      "vec3f"
+                      "varint64"
                     ]
                   },
                   {
-                    "name": "line_end_location",
+                    "name": "extra_shape_data_type",
                     "type": [
-                      "option",
-                      "vec3f"
+                      "mapper",
+                      {
+                        "type": "varint",
+                        "mappings": {
+                          "0": "none",
+                          "1": "arrow",
+                          "2": "text",
+                          "3": "box",
+                          "4": "line",
+                          "5": "sphere"
+                        }
+                      }
                     ]
                   },
                   {
-                    "name": "arrow_head_length",
+                    "name": "extra_shape_data",
                     "type": [
-                      "option",
-                      "lf32"
-                    ]
-                  },
-                  {
-                    "name": "arrow_head_radius",
-                    "type": [
-                      "option",
-                      "lf32"
-                    ]
-                  },
-                  {
-                    "name": "segment_count",
-                    "type": [
-                      "option",
-                      "u8"
+                      "switch",
+                      {
+                        "compareTo": "extra_shape_data_type",
+                        "fields": {
+                          "none": "void",
+                          "arrow": [
+                            "container",
+                            [
+                              {
+                                "name": "end_location",
+                                "type": [
+                                  "option",
+                                  "vec3f"
+                                ]
+                              },
+                              {
+                                "name": "head_length",
+                                "type": [
+                                  "option",
+                                  "lf32"
+                                ]
+                              },
+                              {
+                                "name": "head_radius",
+                                "type": [
+                                  "option",
+                                  "lf32"
+                                ]
+                              },
+                              {
+                                "name": "segment_count",
+                                "type": [
+                                  "option",
+                                  "u8"
+                                ]
+                              }
+                            ]
+                          ],
+                          "text": [
+                            "container",
+                            [
+                              {
+                                "name": "text",
+                                "type": "string"
+                              }
+                            ]
+                          ],
+                          "box": [
+                            "container",
+                            [
+                              {
+                                "name": "bound",
+                                "type": "vec3f"
+                              }
+                            ]
+                          ],
+                          "line": [
+                            "container",
+                            [
+                              {
+                                "name": "end_location",
+                                "type": "vec3f"
+                              }
+                            ]
+                          ],
+                          "sphere": [
+                            "container",
+                            [
+                              {
+                                "name": "segment_count",
+                                "type": "u8"
+                              }
+                            ]
+                          ]
+                        }
+                      }
                     ]
                   }
                 ]
@@ -15201,11 +15243,17 @@
         },
         {
           "name": "float_value",
-          "type": "lf32"
+          "type": [
+            "option",
+            "lf32"
+          ]
         },
         {
           "name": "vec3_value",
-          "type": "vec3f"
+          "type": [
+            "option",
+            "vec3f"
+          ]
         },
         {
           "name": "biome_identifier",
