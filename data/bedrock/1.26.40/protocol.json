@@ -5409,7 +5409,7 @@
     "MovementEffectType": [
       "mapper",
       {
-        "type": "varint",
+        "type": "zigzag32",
         "mappings": {
           "0": "GLIDE_BOOST",
           "1": "GEYSER_BOOST",
@@ -14697,20 +14697,34 @@
               "container",
               [
                 {
-                  "name": "fade_in_duration",
-                  "type": "lf32"
+                  "name": "time",
+                  "type": [
+                    "option",
+                    [
+                      "container",
+                      [
+                        {
+                          "name": "fade_in_duration",
+                          "type": "lf32"
+                        },
+                        {
+                          "name": "wait_duration",
+                          "type": "lf32"
+                        },
+                        {
+                          "name": "fade_out_duration",
+                          "type": "lf32"
+                        }
+                      ]
+                    ]
+                  ]
                 },
                 {
-                  "name": "wait_duration",
-                  "type": "lf32"
-                },
-                {
-                  "name": "fade_out_duration",
-                  "type": "lf32"
-                },
-                {
-                  "name": "color_rgb",
-                  "type": "vec3f"
+                  "name": "color",
+                  "type": [
+                    "option",
+                    "vec3f"
+                  ]
                 }
               ]
             ]
@@ -14762,7 +14776,7 @@
                 },
                 {
                   "name": "ease_type",
-                  "type": "EaseType"
+                  "type": "string"
                 },
                 {
                   "name": "clear",
@@ -15256,7 +15270,7 @@
         },
         {
           "name": "effect_duration",
-          "type": "varint"
+          "type": "zigzag32"
         },
         {
           "name": "tick",
