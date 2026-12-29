@@ -711,6 +711,7 @@ packet_level_event:
       3509: cauldron_clean_banner  
       3600: block_start_break  
       3601: block_stop_break  
+      3602: block_break_speed
       4000: set_data
       9800: players_sleeping
       9801: sleeping_players
@@ -2347,7 +2348,7 @@ packet_update_block_synced:
    # entity transitions from.
    # Note that for both possible values for TransitionType, the EntityUniqueID should point to the falling
    # block entity involved.
-   entity_unique_id: zigzag64
+   entity_unique_id: varint64
    # TransitionType is the type of the transition that happened. It is either BlockToEntityTransition, when
    # a block placed becomes a falling entity, or EntityToBlockTransition, when a falling entity hits the
    # ground and becomes a solid block again.
@@ -3376,7 +3377,7 @@ packet_update_subchunk_blocks:
    !bound: client
    # SubChunkX, SubChunkY, and SubChunkZ help identify the sub chunk.
    x: zigzag32
-   y: zigzag32
+   y: varint
    z: zigzag32
    # Blocks contains each updated block change entry.
    blocks: BlockUpdate[]varint

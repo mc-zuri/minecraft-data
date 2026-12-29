@@ -2909,7 +2909,7 @@
         },
         {
           "name": "entity_unique_id",
-          "type": "zigzag64"
+          "type": "varint64"
         },
         {
           "name": "transition_type",
@@ -5148,6 +5148,7 @@
                 "3509": "cauldron_clean_banner",
                 "3600": "block_start_break",
                 "3601": "block_stop_break",
+                "3602": "block_break_speed",
                 "4000": "set_data",
                 "9800": "players_sleeping",
                 "16384": "add_particle_mask",
@@ -7862,7 +7863,7 @@
         },
         {
           "name": "entity_unique_id",
-          "type": "zigzag64"
+          "type": "varint64"
         },
         {
           "name": "transition_type",
@@ -9556,7 +9557,7 @@
         },
         {
           "name": "y",
-          "type": "zigzag32"
+          "type": "varint"
         },
         {
           "name": "z",

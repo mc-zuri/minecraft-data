@@ -3462,7 +3462,7 @@
         },
         {
           "name": "entity_unique_id",
-          "type": "zigzag64"
+          "type": "varint64"
         },
         {
           "name": "transition_type",
@@ -9579,7 +9579,7 @@
         },
         {
           "name": "entity_unique_id",
-          "type": "zigzag64"
+          "type": "varint64"
         },
         {
           "name": "transition_type",
@@ -10572,30 +10572,6 @@
           ]
         },
         {
-          "anon": true,
-          "type": [
-            "switch",
-            {
-              "compareTo": "input_data.client_predicted_vehicle",
-              "fields": {
-                "true": [
-                  "container",
-                  [
-                    {
-                      "name": "vehicle_rotation",
-                      "type": "vec2f"
-                    },
-                    {
-                      "name": "predicted_vehicle",
-                      "type": "zigzag64"
-                    }
-                  ]
-                ]
-              }
-            }
-          ]
-        },
-        {
           "name": "block_action",
           "type": [
             "switch",
@@ -10692,6 +10668,30 @@
                       ]
                     ]
                   }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "anon": true,
+          "type": [
+            "switch",
+            {
+              "compareTo": "input_data.client_predicted_vehicle",
+              "fields": {
+                "true": [
+                  "container",
+                  [
+                    {
+                      "name": "vehicle_rotation",
+                      "type": "vec2f"
+                    },
+                    {
+                      "name": "predicted_vehicle",
+                      "type": "zigzag64"
+                    }
+                  ]
                 ]
               }
             }
@@ -11528,7 +11528,7 @@
         },
         {
           "name": "y",
-          "type": "zigzag32"
+          "type": "varint"
         },
         {
           "name": "z",

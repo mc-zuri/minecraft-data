@@ -3471,7 +3471,7 @@
         },
         {
           "name": "entity_unique_id",
-          "type": "zigzag64"
+          "type": "varint64"
         },
         {
           "name": "transition_type",
@@ -11806,7 +11806,10 @@
         },
         {
           "name": "filtered_structure_name",
-          "type": "string"
+          "type": [
+            "option",
+            "string"
+          ]
         },
         {
           "name": "data_field",
@@ -12420,7 +12423,7 @@
         },
         {
           "name": "entity_unique_id",
-          "type": "zigzag64"
+          "type": "varint64"
         },
         {
           "name": "transition_type",

@@ -2486,7 +2486,7 @@ packet_update_block_synced:
    # entity transitions from.
    # Note that for both possible values for TransitionType, the EntityUniqueID should point to the falling
    # block entity involved.
-   entity_unique_id: zigzag64
+   entity_unique_id: varint64
    # TransitionType is the type of the transition that happened. It is either BlockToEntityTransition, when
    # a block placed becomes a falling entity, or EntityToBlockTransition, when a falling entity hits the
    # ground and becomes a solid block again.
@@ -3553,7 +3553,7 @@ packet_update_subchunk_blocks:
    !bound: client
    # SubChunkX, SubChunkY, and SubChunkZ help identify the sub chunk.
    x: zigzag32
-   y: zigzag32
+   y: varint
    z: zigzag32
    # Blocks contains each updated block change entry.
    blocks: BlockUpdate[]varint
@@ -4019,7 +4019,7 @@ packet_compressed_biome_definitions:
    # generation.
    # 
    # The data is compressed with a cursed home-brewed compression format, and it's a miracle it even works.
-   raw_payload: string
+   raw_payload: ByteArray
 
 packet_trim_data:
    !id: 0x12e
