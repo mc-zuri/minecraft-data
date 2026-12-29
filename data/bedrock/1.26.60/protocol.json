@@ -6457,6 +6457,7 @@
                 "0": "none",
                 "1": "bool",
                 "2": "int64",
+                "3": "double",
                 "4": "string",
                 "6": "map"
               }
@@ -6473,6 +6474,7 @@
                 "none": "void",
                 "bool": "bool",
                 "int64": "li64",
+                "double": "lf64",
                 "string": "string",
                 "map": [
                   "array",
@@ -6508,7 +6510,7 @@
           "type": [
             "mapper",
             {
-              "type": "lu32",
+              "type": "varint",
               "mappings": {
                 "0": "update",
                 "1": "change",
@@ -6544,7 +6546,7 @@
                       "type": [
                         "mapper",
                         {
-                          "type": "lu32",
+                          "type": "varint",
                           "mappings": {
                             "0": "double",
                             "1": "bool",
@@ -16347,7 +16349,7 @@
           "type": [
             "mapper",
             {
-              "type": "lu32",
+              "type": "varint",
               "mappings": {
                 "0": "double",
                 "1": "bool",
@@ -16566,10 +16568,7 @@
       [
         {
           "name": "form_id",
-          "type": [
-            "option",
-            "lu32"
-          ]
+          "type": "lu32"
         },
         {
           "name": "close_reason",
@@ -17017,7 +17016,7 @@
         },
         {
           "name": "recipe_index",
-          "type": "varint"
+          "type": "zigzag32"
         }
       ]
     ],

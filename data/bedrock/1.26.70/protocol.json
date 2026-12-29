@@ -16580,10 +16580,7 @@
       [
         {
           "name": "form_id",
-          "type": [
-            "option",
-            "lu32"
-          ]
+          "type": "lu32"
         },
         {
           "name": "close_reason",
@@ -17031,7 +17028,7 @@
         },
         {
           "name": "recipe_index",
-          "type": "varint"
+          "type": "zigzag32"
         }
       ]
     ],

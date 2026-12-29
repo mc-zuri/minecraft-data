@@ -4550,7 +4550,7 @@ packet_serverbound_data_store:
    name: string
    property: string
    path: string
-   data_type: lu32 =>
+   data_type: varint =>
       0: double
       1: bool
       2: string
@@ -4628,7 +4628,7 @@ packet_party_changed:
 packet_serverbound_data_driven_screen_closed:
    !id: 0x157
    !bound: server
-   form_id?: lu32
+   form_id: lu32
    # Options:
 	# "programmaticclose"
 	# "programmaticcloseall"
@@ -4768,7 +4768,7 @@ packet_serverbound_stonecutter_set_recipe:
    !id: 0x162
    !bound: server
    container_id: u8
-   recipe_index: varint
+   recipe_index: zigzag32
 
 packet_clientbound_stonecutter_set_recipe:
    !id: 0x163
